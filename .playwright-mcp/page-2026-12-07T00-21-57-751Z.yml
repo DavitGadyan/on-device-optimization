@@ -1,0 +1,430 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - link "David Gadyan — home" [ref=e4] [cursor=pointer]:
+      - /url: /
+    - navigation "Main navigation":
+      - list:
+        - listitem:
+          - link "Home":
+            - /url: /#home
+        - listitem:
+          - link "About me":
+            - /url: /#about
+        - listitem:
+          - link "Services":
+            - /url: /#services
+        - listitem:
+          - link "Portfolio":
+            - /url: /#portfolio
+        - listitem:
+          - link "Testimonials":
+            - /url: /#testimonials
+        - listitem:
+          - link "Contact":
+            - /url: /#contact
+        - listitem:
+          - link "Blog":
+            - /url: /blog/
+        - listitem:
+          - link "Download my CV":
+            - /url: /David_Gadyan_Resume.pdf
+    - generic [ref=e5]:
+      - navigation "Switch language" [ref=e6]:
+        - generic [ref=e7]:
+          - text: EN
+          - generic [ref=e14]: – English
+        - link "ES – Español" [ref=e15] [cursor=pointer]:
+          - /url: /es/
+          - text: ES
+          - generic [ref=e19]: – Español
+      - button "Open menu" [ref=e20] [cursor=pointer]
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - img "David Gadyan — EXPERT-VETTED AI Engineer | Data Scientist | AI Agent | Generative AI | SaaS" [ref=e27]
+      - generic [ref=e29]:
+        - heading "David Gadyan" [level=1] [ref=e30]
+        - paragraph [ref=e31]:
+          - generic [ref=e32]: Data Scientist, Machine Learning, Deep Learning, Generative AI, Forward Deployed Engineer, Computer Vision, Full Stack, UX/UI Designer, Database Management, DevOps + MLOps + AIOps + LLMOps, Algorithmic Trading, Security & Compliance, Marketing
+          - generic [ref=e33]: Data Scientist
+        - list [ref=e35]:
+          - listitem [ref=e36]: Upwork Expert-Vetted · top 1%
+          - listitem [ref=e38]: Toptal
+          - listitem [ref=e40]: 9+ years of experience
+          - listitem [ref=e42]: 190+ projects
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - heading "About me" [level=2] [ref=e48]
+          - generic [ref=e51]:
+            - paragraph [ref=e52]:
+              - text: I solve your business problems using AI tools, my wide skillset & experience. I build AI agents, generative AI and machine learning products
+              - strong [ref=e53]: end to end
+              - text: ": UX/UI, full-stack SaaS and ERP, databases, computer vision, algorithmic trading systems, DevOps with MLOps and LLMOps, security and compliance, and the marketing analytics that prove the result. One person from the idea to a product that moves a business number, for"
+              - strong [ref=e54]: mutual success
+              - text: .
+            - paragraph [ref=e55]:
+              - text: That
+              - strong [ref=e56]: end-to-end
+              - text: scope is the point. There is no hand-off between a designer, an ML team, a DevOps contractor and a marketing agency, so nothing gets lost and nothing is anyone else's fault.
+            - paragraph [ref=e57]:
+              - strong [ref=e58]: 190+ delivered projects
+              - text: ","
+              - strong [ref=e59]: 50+ long-term clients
+              - text: ","
+              - strong [ref=e60]: 10,000+ hours
+              - text: ","
+              - strong [ref=e61]: Upwork Expert-Vetted (top 1%)
+              - text: ","
+              - strong [ref=e62]: Toptal
+              - text: ","
+              - strong [ref=e63]: 9+ years of experience
+              - text: . MSc Data Science (honours) from Barcelona School of Economics, MBA from the American University of Armenia.
+          - link "Download my CV" [ref=e64] [cursor=pointer]:
+            - /url: /David_Gadyan_Resume.pdf
+        - figure [ref=e66]:
+          - img "David Gadyan, Data Scientist & AI SaaS Engineer in Barcelona" [ref=e67]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "Study & experience" [level=3] [ref=e70]
+          - list [ref=e73]:
+            - listitem [ref=e74]:
+              - heading "Data Scientist & AI SaaS Engineer" [level=4] [ref=e75]
+              - paragraph [ref=e76]:
+                - text: Freelance · Upwork Expert-Vetted · Toptal ·
+                - time [ref=e77]: 2018 – present
+              - paragraph [ref=e78]: "190+ projects for 50+ long-term clients: AI integration, agentic systems, full-stack products, databases, deployment, security and marketing measurement."
+            - listitem [ref=e79]:
+              - heading "AI Engineer" [level=4] [ref=e80]
+              - paragraph [ref=e81]:
+                - text: Audit Pro CJSC ·
+                - time [ref=e82]: 2025 – present
+              - paragraph [ref=e83]: "Contract, advisory role bringing AI into an audit firm’s automation cycle: AI-prepared draft reports (report generation time cut by 33%), automated business processes and transaction monitoring that flags non-compliant entries and errors."
+            - listitem [ref=e84]:
+              - heading "MSc Data Science for Decision Making" [level=4] [ref=e85]
+              - paragraph [ref=e86]:
+                - text: Barcelona School of Economics ·
+                - time [ref=e87]: 2022 – 2023
+              - paragraph [ref=e88]: Graduated with honours; degree awarded by UPF and UAB.
+            - listitem [ref=e89]:
+              - heading "MBA (Finance & Data Science)" [level=4] [ref=e90]
+              - paragraph [ref=e91]:
+                - text: American University of Armenia ·
+                - time [ref=e92]: 2017 – 2020
+              - paragraph [ref=e93]: Professional MBA with a data science focus, where the move from finance into engineering started.
+            - listitem [ref=e94]:
+              - heading "Tax Accountant" [level=4] [ref=e95]
+              - paragraph [ref=e96]:
+                - text: Ernst & Young ·
+                - time [ref=e97]: 2017 – 2018
+              - paragraph [ref=e98]: Started in a Big Four firm; learned how businesses actually measure themselves, then moved to software.
+          - heading "Languages" [level=3] [ref=e99]
+          - list [ref=e102]:
+            - listitem [ref=e103]:
+              - generic [ref=e110]: English
+              - generic [ref=e111]: Native
+            - listitem [ref=e112]:
+              - generic [ref=e117]: Russian
+              - generic [ref=e118]: Native
+            - listitem [ref=e119]:
+              - generic [ref=e123]: Spanish
+              - generic [ref=e124]: Conversational
+        - generic [ref=e125]:
+          - heading "Skills" [level=3] [ref=e127]
+          - list [ref=e130]:
+            - listitem [ref=e131]:
+              - generic [ref=e132]: AI Integration & Agentic Systems
+              - 'meter "AI Integration & Agentic Systems: 95 percent" [ref=e135]'
+            - listitem [ref=e136]:
+              - generic [ref=e137]: Generative AI & LLMs
+              - 'meter "Generative AI & LLMs: 95 percent" [ref=e140]'
+            - listitem [ref=e141]:
+              - generic [ref=e142]: Data Science & Machine Learning
+              - 'meter "Data Science & Machine Learning: 95 percent" [ref=e145]'
+            - listitem [ref=e146]:
+              - generic [ref=e147]: Full-Stack Development
+              - 'meter "Full-Stack Development: 90 percent" [ref=e150]'
+            - listitem [ref=e151]:
+              - generic [ref=e152]: Web Scraping & Data Pipelines
+              - 'meter "Web Scraping & Data Pipelines: 90 percent" [ref=e155]'
+            - listitem [ref=e156]:
+              - generic [ref=e157]: Databases & Data Engineering
+              - 'meter "Databases & Data Engineering: 85 percent" [ref=e160]'
+            - listitem [ref=e161]:
+              - generic [ref=e162]: AI Marketing & Analytics
+              - 'meter "AI Marketing & Analytics: 85 percent" [ref=e165]'
+            - listitem [ref=e166]:
+              - generic [ref=e167]: UI/UX & Interactive Dashboards
+              - 'meter "UI/UX & Interactive Dashboards: 80 percent" [ref=e170]'
+            - listitem [ref=e171]:
+              - generic [ref=e172]: Deep Learning & Computer Vision
+              - 'meter "Deep Learning & Computer Vision: 80 percent" [ref=e175]'
+            - listitem [ref=e176]:
+              - generic [ref=e177]: Cloud, Deployment & DevOps
+              - 'meter "Cloud, Deployment & DevOps: 80 percent" [ref=e180]'
+            - listitem [ref=e181]:
+              - generic [ref=e182]: AIOps & LLMOps
+              - 'meter "AIOps & LLMOps: 75 percent" [ref=e185]'
+            - listitem [ref=e186]:
+              - generic [ref=e187]: Security & Compliance
+              - 'meter "Security & Compliance: 70 percent" [ref=e190]'
+    - region "Value Proposition & Tech Stack" [ref=e191]:
+      - generic [ref=e192]:
+        - generic [ref=e193]:
+          - heading "Value Proposition & Tech Stack" [level=2] [ref=e194]
+          - paragraph [ref=e197]: A unique mix of skills that guarantees end-to-end, SaaS-level AI application development.
+          - list [ref=e198]:
+            - listitem [ref=e199]:
+              - generic [ref=e202]: Speed up development 3x
+            - listitem [ref=e203]:
+              - generic [ref=e206]: Weekly sprints with two calls per week
+            - listitem [ref=e207]:
+              - generic [ref=e210]: 24/7 support for high-priority cases
+            - listitem [ref=e211]:
+              - generic [ref=e214]: Continuous feedback integration
+            - listitem [ref=e215]:
+              - generic [ref=e218]: No need to hire and manage a team of developers
+            - listitem [ref=e219]:
+              - generic [ref=e222]: Reasonable pricing, no agency rates
+        - group "Capability graph" [ref=e224]:
+          - 'button "New: Frontier AI Engineering" [ref=e240] [cursor=pointer]':
+            - generic [aria-hidden] [ref=e241]: New
+            - generic [aria-hidden] [ref=e242]: Frontier AI
+          - button "Product & UI/UX" [ref=e243] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e244]: UI/UX
+          - button "Full-Stack Build" [ref=e245] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e246]: Full-Stack
+          - button "AI Integration & Agents" [ref=e247] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e248]: AI Agents
+          - button "Data & Databases" [ref=e249] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e250]: Data Science
+          - button "Deployment, DevOps, MLOps, AIOps & LLMOps" [ref=e251] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e252]: DevOps/MLOps
+          - button "Security & Compliance" [ref=e253] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e254]: Security
+          - button "AI Marketing & Growth" [ref=e255] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e256]: Marketing
+          - button "Algorithmic Trading & Finance" [ref=e257] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e258]: Trading
+    - generic [ref=e260]:
+      - generic [ref=e261]:
+        - heading "Services" [level=2] [ref=e262]
+        - paragraph [ref=e265]: Ten services, one engineer. Each one is delivered end to end, from the first wireframe to the tracking that shows it worked.
+      - list [ref=e266]:
+        - listitem [ref=e267]:
+          - heading [level=3] [ref=e269]:
+            - button "AI Integration for Websites & Products" [ref=e270] [cursor=pointer]
+        - listitem [ref=e284]:
+          - heading [level=3] [ref=e286]:
+            - button "Agentic AI Systems & Automation" [ref=e287] [cursor=pointer]
+        - listitem [ref=e294]:
+          - heading [level=3] [ref=e296]:
+            - button "Full-Stack Web & App Development" [ref=e297] [cursor=pointer]
+        - listitem [ref=e304]:
+          - heading [level=3] [ref=e306]:
+            - button "UI/UX Design & Interactive Dashboards" [ref=e307] [cursor=pointer]
+        - listitem [ref=e315]:
+          - heading [level=3] [ref=e317]:
+            - button "AI ERP & SaaS Development" [ref=e318] [cursor=pointer]
+        - listitem [ref=e331]:
+          - heading [level=3] [ref=e333]:
+            - button "Data Science, ML & Computer Vision" [ref=e334] [cursor=pointer]
+        - listitem [ref=e344]:
+          - heading [level=3] [ref=e346]:
+            - button "Databases & Data Engineering" [ref=e347] [cursor=pointer]
+        - listitem [ref=e354]:
+          - heading [level=3] [ref=e356]:
+            - button "Deployment, DevOps, AIOps & LLMOps" [ref=e357] [cursor=pointer]
+        - listitem [ref=e371]:
+          - heading [level=3] [ref=e373]:
+            - button "Security & Compliance" [ref=e374] [cursor=pointer]
+        - listitem [ref=e380]:
+          - heading [level=3] [ref=e382]:
+            - button "AI Marketing & Growth" [ref=e383] [cursor=pointer]
+    - generic [ref=e391]:
+      - heading "Have an idea that needs AI, or a product that needs to ship?" [level=2] [ref=e392]
+      - generic [ref=e395]:
+        - paragraph [ref=e396]: Fifteen minutes, no charge. Bring the problem, not a specification.
+        - link "Book a 15-min call" [ref=e397] [cursor=pointer]:
+          - /url: "#book"
+    - generic [ref=e399]:
+      - heading "Portfolio" [level=2] [ref=e401]
+      - generic [ref=e405]:
+        - generic [ref=e406]:
+          - article [ref=e408]:
+            - 'link "View project: Virgil.ai: Agentic Health-Insurance Assistant" [ref=e409] [cursor=pointer]':
+              - /url: /portfolio/virgil-ai-health-insurance-agent/
+              - 'img "Virgil.ai onboarding assistant: chat-style enrolment screen for US health-insurance plans" [ref=e410]'
+            - heading [level=3] [ref=e412]:
+              - 'link "Virgil.ai: Agentic Health-Insurance Assistant" [ref=e413] [cursor=pointer]':
+                - /url: /portfolio/virgil-ai-health-insurance-agent/
+          - article [ref=e415]:
+            - 'link "View project: Audit Pro: Inference-Optimized LLM for IFRS Audit Review" [ref=e416] [cursor=pointer]':
+              - /url: /portfolio/auditpro-ifrs-audit-review-llm/
+              - 'img "Audit Pro cover on a light background: the kicker vLLM, one RTX 4090, the title Audit Pro, the line Inference optimization on the firm''s own GPU server for an IFRS audit LLM, three points (76 model setups of 19 open models; quantization, KV cache, speculative decoding; suffix decoding 44.0 s to 23.5 s per audit), a window with the example result on a synthetic report, and a panel with the measured result: Qwen3-14B AWQ time per audit 44.0 s to 23.5 s (−47%), $1.41 to $0.69 per 1,000 audits in GPU rental, about 245 audits an hour on one card through the live API" [ref=e417]'
+            - heading [level=3] [ref=e419]:
+              - 'link "Audit Pro: Inference-Optimized LLM for IFRS Audit Review" [ref=e420] [cursor=pointer]':
+                - /url: /portfolio/auditpro-ifrs-audit-review-llm/
+          - article [ref=e422]:
+            - 'link "View project: ImprovTalk: React Native AI Coach for Charisma and Rapport" [ref=e423] [cursor=pointer]':
+              - /url: /portfolio/ai-video-ads-improvtalk/
+              - 'img "ImprovTalk on two phones: the welcome screen with a couple talking on a beach and the home screen with Simulate, Practice, Learn and Solo Drills" [ref=e424]'
+            - heading [level=3] [ref=e426]:
+              - 'link "ImprovTalk: React Native AI Coach for Charisma and Rapport" [ref=e427] [cursor=pointer]':
+                - /url: /portfolio/ai-video-ads-improvtalk/
+          - article [ref=e429]:
+            - 'link "View project: Pragma LLM Encoder for Fintech & Banking" [ref=e430] [cursor=pointer]':
+              - /url: /portfolio/pragma-ai-engine-banking-foundation-model/
+              - 'img "Pragma LLM Encoder cover on a light background: the Pragma icon and the Revolut logo, the kicker Fintech & Banking, the title Pragma LLM Encoder, the line One foundation model over raw customer histories, six banking applications, a window with the live 3D view of the model, and four measured results: 18 of 19 bank and task tests beat the baseline, 119 of 120 documented banking rules respected, +50% on recurring payments as the average of three banks, 4.1M parameters trained with federated learning and LoRA" [ref=e431]'
+            - heading [level=3] [ref=e433]:
+              - link "Pragma LLM Encoder for Fintech & Banking" [ref=e434] [cursor=pointer]:
+                - /url: /portfolio/pragma-ai-engine-banking-foundation-model/
+          - article [ref=e436]:
+            - 'link "View project: LexDistill: Claude Distilled into Small Local Models for Law and Tax" [ref=e437] [cursor=pointer]':
+              - /url: /portfolio/lexdistill-llm-distillation-edge/
+              - 'img "LexDistill score vs latency chart: held-out test score against median latency per answer for every run, one line per model from its untuned base (small marker) to its Claude-distilled versions (large marker): Qwen3-14B 71.9% and Mistral-Nemo 12B 70.9% on top at about 27 s, then Qwen3-4B KD 60.1%, Qwen3-8B 57.9%, Phi-4 14B 56.2%, Granite-3.3 8B 55.4%, Qwen3-4B 55.1% and Qwen3-1.7B 53.4%, with a dashed Pareto frontier of the best score at each latency" [ref=e438]'
+            - heading [level=3] [ref=e440]:
+              - 'link "LexDistill: Claude Distilled into Small Local Models for Law and Tax" [ref=e441] [cursor=pointer]':
+                - /url: /portfolio/lexdistill-llm-distillation-edge/
+          - article [ref=e443]:
+            - 'link "View project: AI Code Factory: From Azure Boards Ticket to Reviewed Pull Request" [ref=e444] [cursor=pointer]':
+              - /url: /portfolio/ai-code-factory-azure-boards-to-pull-request/
+              - 'img "AI Code Factory system map: User, Azure Boards and Azure Repos on the left, Service Bus, the AI Gateway (API Management), the Writer agent and the Reviewer agent (Container Apps) and Foundry Models across the top, the Tool Gateway, Storage and Observability (Azure Monitor) below, linked by ticket, screen, LLM calls, review rounds 1–3, actions and branch · PR" [ref=e445]'
+            - heading [level=3] [ref=e447]:
+              - 'link "AI Code Factory: From Azure Boards Ticket to Reviewed Pull Request" [ref=e448] [cursor=pointer]':
+                - /url: /portfolio/ai-code-factory-azure-boards-to-pull-request/
+        - link "See all projects" [ref=e450] [cursor=pointer]:
+          - /url: /portfolio/
+    - generic [ref=e452]:
+      - heading "Testimonials" [level=2] [ref=e454]
+      - region "Client testimonials" [ref=e458]:
+        - group "1 / 16" [ref=e460]:
+          - generic [ref=e461]:
+            - paragraph [ref=e462]: Nemanja Jovic
+            - paragraph [ref=e463]: Retail Trader
+            - blockquote [ref=e464]: It's rare to find someone who can bridge the gap between ambitious ideas and complex technical implementation so effectively. I would wholeheartedly recommend David to anyone looking for a capable, reliable, and highly skilled developer, particularly for sophisticated AI applications and custom software projects.
+        - generic [ref=e465]:
+          - button "Go to testimonial 1" [ref=e466] [cursor=pointer]
+          - button "Go to testimonial 2" [ref=e467] [cursor=pointer]
+          - button "Go to testimonial 3" [ref=e468] [cursor=pointer]
+          - button "Go to testimonial 4" [ref=e469] [cursor=pointer]
+          - button "Go to testimonial 5" [ref=e470] [cursor=pointer]
+          - button "Go to testimonial 6" [ref=e471] [cursor=pointer]
+          - button "Go to testimonial 7" [ref=e472] [cursor=pointer]
+          - button "Go to testimonial 8" [ref=e473] [cursor=pointer]
+          - button "Go to testimonial 9" [ref=e474] [cursor=pointer]
+          - button "Go to testimonial 10" [ref=e475] [cursor=pointer]
+          - button "Go to testimonial 11" [ref=e476] [cursor=pointer]
+          - button "Go to testimonial 12" [ref=e477] [cursor=pointer]
+          - button "Go to testimonial 13" [ref=e478] [cursor=pointer]
+          - button "Go to testimonial 14" [ref=e479] [cursor=pointer]
+          - button "Go to testimonial 15" [ref=e480] [cursor=pointer]
+          - button "Go to testimonial 16" [ref=e481] [cursor=pointer]
+        - button "Pause autoplay" [ref=e482] [cursor=pointer]
+    - list [ref=e485]:
+      - listitem [ref=e486]:
+        - paragraph [ref=e487]:
+          - generic [ref=e488]: 190+
+        - paragraph [ref=e489]: Finished projects
+      - listitem [ref=e490]:
+        - paragraph [ref=e491]:
+          - generic [ref=e492]: 50+
+        - paragraph [ref=e493]: Long-term clients
+      - listitem [ref=e494]:
+        - paragraph [ref=e495]:
+          - generic [ref=e496]: 10,000+
+        - paragraph [ref=e497]: Hours worked
+      - listitem [ref=e498]:
+        - paragraph [ref=e499]:
+          - generic [ref=e500]: 9+
+        - paragraph [ref=e501]: Years shipping AI
+    - generic [ref=e503]:
+      - heading "Frequently asked" [level=2] [ref=e505]
+      - generic [ref=e508]:
+        - group [ref=e509]:
+          - generic "What does David Gadyan do? −" [ref=e510] [cursor=pointer]
+          - paragraph [ref=e512]: "David Gadyan is an Upwork EXPERT-VETTED AI Engineer and Data Scientist (AI agents, generative AI, SaaS) based in Barcelona with 9+ years of experience and 190+ delivered projects. He integrates AI into websites and products and builds everything around it: the UI/UX, the full-stack application, the database, the deployment and DevOps, the security and compliance work, and the analytics and marketing that prove the result."
+        - group [ref=e513]:
+          - generic "What services do you offer? +" [ref=e514] [cursor=pointer]
+        - group [ref=e515]:
+          - generic "Can you integrate AI into my existing website? +" [ref=e516] [cursor=pointer]
+        - group [ref=e517]:
+          - generic "Can you build a SaaS or ERP system with AI? +" [ref=e518] [cursor=pointer]
+        - group [ref=e519]:
+          - generic "Do you do security audits or penetration testing? +" [ref=e520] [cursor=pointer]
+        - group [ref=e521]:
+          - generic "Do you handle hosting, DevOps and monitoring? +" [ref=e522] [cursor=pointer]
+        - group [ref=e523]:
+          - generic "Can you build an AI agent or chatbot for my business? +" [ref=e524] [cursor=pointer]
+        - group [ref=e525]:
+          - generic "How much does a project cost? +" [ref=e526] [cursor=pointer]
+        - group [ref=e527]:
+          - generic "How long does a project take? +" [ref=e528] [cursor=pointer]
+        - group [ref=e529]:
+          - generic "What technologies do you work with? +" [ref=e530] [cursor=pointer]
+        - group [ref=e531]:
+          - generic "Why is my Google Analytics not recording any conversions? +" [ref=e532] [cursor=pointer]
+        - group [ref=e533]:
+          - generic "Do you offer a tracking, SEO or analytics audit? +" [ref=e534] [cursor=pointer]
+        - group [ref=e535]:
+          - generic "Who have you worked with? +" [ref=e536] [cursor=pointer]
+        - group [ref=e537]:
+          - generic "How do we start working together? +" [ref=e538] [cursor=pointer]
+        - group [ref=e539]:
+          - generic "Do you work remotely and across time zones? +" [ref=e540] [cursor=pointer]
+        - group [ref=e541]:
+          - generic "Do you work alone? +" [ref=e542] [cursor=pointer]
+        - group [ref=e543]:
+          - generic "Do I own the code and the models you build? +" [ref=e544] [cursor=pointer]
+        - group [ref=e545]:
+          - generic "What happens on the call? +" [ref=e546] [cursor=pointer]
+    - region "Book a call" [ref=e547]:
+      - generic [ref=e548]:
+        - generic [ref=e549]:
+          - heading "Book a call" [level=2] [ref=e550]
+          - paragraph [ref=e553]: Fifteen minutes, no charge. Bring a problem - a feature that will not ship, a site that gets traffic but no enquiries, a system nobody dares to deploy - and you will leave with a straight answer about whether it is worth solving.
+        - button "Book 15-min free call" [ref=e557] [cursor=pointer]
+    - generic [ref=e561]:
+      - heading "Send direct message" [level=2] [ref=e563]
+      - generic [ref=e567]:
+        - textbox [aria-hidden] [ref=e568]
+        - generic [ref=e569]:
+          - generic [ref=e570]:
+            - generic [ref=e571]: Name
+            - textbox "Name" [ref=e572]
+          - generic [ref=e573]:
+            - generic [ref=e574]: Email
+            - textbox "Email" [ref=e575]
+        - generic [ref=e576]:
+          - generic [ref=e577]: Message
+          - textbox "Message" [ref=e578]
+        - generic [ref=e579]:
+          - button "Send message" [ref=e580] [cursor=pointer]
+          - alert
+  - contentinfo [ref=e581]:
+    - generic [ref=e582]:
+      - list [ref=e583]:
+        - listitem [ref=e584]:
+          - link "X (Twitter)" [ref=e585] [cursor=pointer]:
+            - /url: https://twitter.com/Dave18381384
+        - listitem [ref=e588]:
+          - link "GitHub" [ref=e589] [cursor=pointer]:
+            - /url: https://github.com/DavitGadyan
+        - listitem [ref=e592]:
+          - link "LinkedIn" [ref=e593] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/davidgadyan/
+      - link "Back to top" [ref=e596] [cursor=pointer]:
+        - /url: /#home
+      - navigation "Footer" [ref=e597]:
+        - link "Portfolio" [ref=e598] [cursor=pointer]:
+          - /url: /portfolio/
+        - link "Blog" [ref=e599] [cursor=pointer]:
+          - /url: /blog/
+        - link "Cookie policy" [ref=e600] [cursor=pointer]:
+          - /url: /cookies/
+        - link "Privacy policy" [ref=e601] [cursor=pointer]:
+          - /url: /privacy/
+        - button "Manage cookies" [ref=e602]
+      - paragraph [ref=e603]: © 2026 David Gadyan · EXPERT-VETTED AI Engineer | Data Scientist | AI Agent | Generative AI | SaaS
+  - button "Back to top"

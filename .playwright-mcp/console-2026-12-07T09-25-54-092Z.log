@@ -1,0 +1,3 @@
+[    1228ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:22163
+[    1878ms] [WARNING] WebSocket connection to 'ws://localhost:5101/ws/detect' failed: WebSocket is closed before the connection is established. @ http://localhost:5101/src/useDetector.ts:52
+[   62437ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ http://localhost:5101/src/useDetector.ts:76

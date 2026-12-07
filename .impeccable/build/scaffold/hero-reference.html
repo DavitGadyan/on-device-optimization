@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scaffold reference: pipeline.png</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@700&family=Encode+Sans+Condensed:wght@700&family=Rubik:wght@700&display=swap">
+  <link rel="stylesheet" href="layout.css">
+  <style>html,body{margin:0}body{background:#f7f7f7}.region{box-sizing:border-box}.region.text p{white-space:pre-wrap}</style>
+</head>
+<body>
+<!-- Reference only. Every region sits at its measured box inside a comp-aspect frame. Take the boxes (layout.css), keep your own semantic structure. -->
+<main class="comp-frame" style="max-width:1344px">
+  <div class="r-topbar region chrome" data-region="topbar"><!-- flat charcoal identity bar across the full width --></div>
+  <div class="r-wordmark region text" data-region="wordmark"><!-- POCKETVISION wordmark, white, bold, widely tracked uppercase --><p style="font-size:var(--r-wordmark-font);font-family:var(--r-wordmark-family),sans-serif;font-weight:var(--r-wordmark-weight);line-height:1.05;margin:0">wordmark</p></div>
+  <div class="r-id-model region text" data-region="id-model"><!-- YOLO26N, white tracked uppercase label --><p style="font-size:var(--r-id-model-font);line-height:1.05;margin:0">id-model</p></div>
+  <div class="r-id-runtime region text" data-region="id-runtime"><!-- LITERT, white tracked uppercase label --><p style="font-size:var(--r-id-runtime-font);line-height:1.05;margin:0">id-runtime</p></div>
+  <div class="r-id-precision region text" data-region="id-precision"><!-- FP32, white tracked uppercase label --><p style="font-size:var(--r-id-precision-font);line-height:1.05;margin:0">id-precision</p></div>
+  <div class="r-id-input region text" data-region="id-input"><!-- 640 X 640, white tracked uppercase label --><p style="font-size:var(--r-id-input-font);line-height:1.05;margin:0">id-input</p></div>
+  <div class="r-twin-pill region control" data-region="twin-pill"><!-- outlined pill with a green status dot and the words DESKTOP TWIN: rebuild the control's chrome from the crop (comp-spec.mjs --crop twin-pill); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <figure class="r-feed region plate" data-region="feed"><img src="../../../assets/plates/feed.png" alt="" style="width:100%;height:100%;object-fit:contain;object-position:center"></figure>
+  <div class="r-tag-bottle-a region text" data-region="tag-bottle-a"><!-- charcoal tag reading bottle 0.94 on the feed --><p style="font-size:var(--r-tag-bottle-a-font);line-height:1.05;margin:0">tag-bottle-a</p></div>
+  <div class="r-tag-bottle-b region text" data-region="tag-bottle-b"><!-- charcoal tag reading bottle 0.92 on the feed --><p style="font-size:var(--r-tag-bottle-b-font);line-height:1.05;margin:0">tag-bottle-b</p></div>
+  <div class="r-tag-laptop region text" data-region="tag-laptop"><!-- charcoal tag reading laptop 0.95 on the feed --><p style="font-size:var(--r-tag-laptop-font);line-height:1.05;margin:0">tag-laptop</p></div>
+  <div class="r-tag-cup region text" data-region="tag-cup"><!-- charcoal tag reading cup 0.88 on the feed --><p style="font-size:var(--r-tag-cup-font);line-height:1.05;margin:0">tag-cup</p></div>
+  <div class="r-tag-scissors region text" data-region="tag-scissors"><!-- charcoal tag reading scissors 0.91 on the feed --><p style="font-size:var(--r-tag-scissors-font);line-height:1.05;margin:0">tag-scissors</p></div>
+  <div class="r-counts-card region chrome" data-region="counts-card"><!-- white rounded card with soft shadow holding the counts --></div>
+  <div class="r-counts-rule region chrome" data-region="counts-rule"><!-- short thick grey rule above the title --></div>
+  <div class="r-counts-title region text" data-region="counts-title"><!-- COUNTS, grey bold widely tracked uppercase title --><p style="font-size:var(--r-counts-title-font);line-height:1.05;margin:0">counts-title</p></div>
+  <div class="r-count-1 region text" data-region="count-1"><!-- count row: large charcoal numeral then tracked uppercase class name, 2 BOTTLE --><p style="font-size:var(--r-count-1-font);line-height:1.05;margin:0">count-1</p></div>
+  <div class="r-count-2 region text" data-region="count-2"><!-- count row: large charcoal numeral then tracked uppercase class name, 1 SCISSORS --><p style="font-size:var(--r-count-2-font);font-family:var(--r-count-2-family),sans-serif;font-weight:var(--r-count-2-weight);line-height:1.05;margin:0">count-2</p></div>
+  <div class="r-count-3 region text" data-region="count-3"><!-- count row: large charcoal numeral then tracked uppercase class name, 1 CUP --><p style="font-size:var(--r-count-3-font);line-height:1.05;margin:0">count-3</p></div>
+  <div class="r-count-4 region text" data-region="count-4"><!-- count row: large charcoal numeral then tracked uppercase class name, 1 LAPTOP --><p style="font-size:var(--r-count-4-font);line-height:1.05;margin:0">count-4</p></div>
+  <div class="r-pipeline-card region chrome" data-region="pipeline-card"><!-- white rounded band holding five pipeline stage columns divided by thin grey lines --></div>
+  <div class="r-stage-inference-cell region chrome" data-region="stage-inference-cell"><!-- charcoal filled cell marking the inference stage --></div>
+  <div class="r-capture-rule region chrome" data-region="capture-rule"><!-- short thick rule above the stage label --></div>
+  <div class="r-capture-label region text" data-region="capture-label"><!-- CAPTURE, bold tracked uppercase stage label --><p style="font-size:var(--r-capture-label-font);line-height:1.05;margin:0">capture-label</p></div>
+  <div class="r-capture-value region text" data-region="capture-value"><!-- 2.8 MS, large bold stage latency --><p style="font-size:var(--r-capture-value-font);font-family:var(--r-capture-value-family),sans-serif;font-weight:var(--r-capture-value-weight);line-height:1.05;margin:0">capture-value</p></div>
+  <div class="r-capture-bar region control" data-region="capture-bar"><!-- thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time: rebuild the control's chrome from the crop (comp-spec.mjs --crop capture-bar); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-letterbox-rule region chrome" data-region="letterbox-rule"><!-- short thick rule above the stage label --></div>
+  <div class="r-letterbox-label region text" data-region="letterbox-label"><!-- LETTERBOX, bold tracked uppercase stage label --><p style="font-size:var(--r-letterbox-label-font);line-height:1.05;margin:0">letterbox-label</p></div>
+  <div class="r-letterbox-value region text" data-region="letterbox-value"><!-- 1.6 MS, large bold stage latency --><p style="font-size:var(--r-letterbox-value-font);line-height:1.05;margin:0">letterbox-value</p></div>
+  <div class="r-letterbox-bar region control" data-region="letterbox-bar"><!-- thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time: rebuild the control's chrome from the crop (comp-spec.mjs --crop letterbox-bar); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-inference-rule region chrome" data-region="inference-rule"><!-- short thick rule above the stage label --></div>
+  <div class="r-inference-label region text" data-region="inference-label"><!-- INFERENCE, bold tracked uppercase stage label --><p style="font-size:var(--r-inference-label-font);line-height:1.05;margin:0">inference-label</p></div>
+  <div class="r-inference-value region text" data-region="inference-value"><!-- 18.4 MS, large bold stage latency --><p style="font-size:var(--r-inference-value-font);line-height:1.05;margin:0">inference-value</p></div>
+  <div class="r-inference-bar region control" data-region="inference-bar"><!-- thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time: rebuild the control's chrome from the crop (comp-spec.mjs --crop inference-bar); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-decode-rule region chrome" data-region="decode-rule"><!-- short thick rule above the stage label --></div>
+  <div class="r-decode-label region text" data-region="decode-label"><!-- DECODE, bold tracked uppercase stage label --><p style="font-size:var(--r-decode-label-font);line-height:1.05;margin:0">decode-label</p></div>
+  <div class="r-decode-value region text" data-region="decode-value"><!-- 3.1 MS, large bold stage latency --><p style="font-size:var(--r-decode-value-font);line-height:1.05;margin:0">decode-value</p></div>
+  <div class="r-decode-bar region control" data-region="decode-bar"><!-- thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time: rebuild the control's chrome from the crop (comp-spec.mjs --crop decode-bar); its ink box, border, fill, radius, and label size are the comp's --></div>
+  <div class="r-overlay-rule region chrome" data-region="overlay-rule"><!-- short thick rule above the stage label --></div>
+  <div class="r-overlay-label region text" data-region="overlay-label"><!-- OVERLAY, bold tracked uppercase stage label --><p style="font-size:var(--r-overlay-label-font);line-height:1.05;margin:0">overlay-label</p></div>
+  <div class="r-overlay-value region text" data-region="overlay-value"><!-- 2.5 MS, large bold stage latency --><p style="font-size:var(--r-overlay-value-font);line-height:1.05;margin:0">overlay-value</p></div>
+  <div class="r-overlay-bar region control" data-region="overlay-bar"><!-- thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time: rebuild the control's chrome from the crop (comp-spec.mjs --crop overlay-bar); its ink box, border, fill, radius, and label size are the comp's --></div>
+</main>
+</body>
+</html>

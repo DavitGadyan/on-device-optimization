@@ -1,0 +1,55 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "PocketVision" [level=1] [ref=e4]
+    - list "Running configuration" [ref=e5]:
+      - listitem [ref=e6]: YOLO26N
+      - listitem [ref=e7]: LITERT
+      - listitem [ref=e8]: FP32
+      - listitem [ref=e9]: 640 x 640
+    - status "Layout fixture" [ref=e11]: Desktop twin
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - figure "Camera feed" [ref=e15]:
+        - generic:
+          - generic: bottle 0.94
+          - generic: bottle 0.92
+          - generic: laptop 0.95
+          - generic: cup 0.88
+          - generic: scissors 0.91
+        - generic [ref=e17]: "Camera feed: bottle, bottle, laptop, cup, scissors"
+      - region "Counts" [ref=e18]:
+        - heading "Counts" [level=2] [ref=e19]
+        - list [ref=e21]:
+          - listitem [ref=e22]:
+            - generic [ref=e23]: "2"
+            - generic [ref=e24]: bottle
+          - listitem [ref=e25]:
+            - generic [ref=e26]: "1"
+            - generic [ref=e27]: cup
+          - listitem [ref=e28]:
+            - generic [ref=e29]: "1"
+            - generic [ref=e30]: laptop
+          - listitem [ref=e31]:
+            - generic [ref=e32]: "1"
+            - generic [ref=e33]: scissors
+    - list "Frame pipeline" [ref=e35]:
+      - listitem [ref=e36]:
+        - generic [ref=e37]: Capture
+        - generic [ref=e38]: 2.8 ms
+        - meter "Capture share of frame time" [ref=e39]
+      - listitem [ref=e41]:
+        - generic [ref=e42]: Letterbox
+        - generic [ref=e43]: 1.6 ms
+        - meter "Letterbox share of frame time" [ref=e44]
+      - listitem [ref=e46]:
+        - generic [ref=e47]: Inference
+        - generic [ref=e48]: 18.4 ms
+        - meter "Inference share of frame time" [ref=e49]
+      - listitem [ref=e51]:
+        - generic [ref=e52]: Decode
+        - generic [ref=e53]: 3.1 ms
+        - meter "Decode share of frame time" [ref=e54]
+      - listitem [ref=e56]:
+        - generic [ref=e57]: Overlay
+        - generic [ref=e58]: 2.5 ms
+        - meter "Overlay share of frame time" [ref=e59]

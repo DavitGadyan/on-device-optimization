@@ -1,0 +1,21 @@
+[     338ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:22163
+[     410ms] [WARNING] WebSocket connection to 'ws://localhost:5101/ws/detect' failed: WebSocket is closed before the connection is established. @ http://localhost:5101/src/useDetector.ts?t=1796635741094:55
+[  442623ms] ReferenceError: P95_MIN_FRAMES is not defined
+    at http://localhost:5101/src/App.tsx?t=1796636370706:205:51
+    at updateMemo (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:6817:21)
+    at Object.useMemo (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:20716:20)
+    at exports.useMemo (http://localhost:5101/node_modules/.vite/deps/chunk-TU5J2L6F.js?v=8a1cd213:977:36)
+    at LiveApp (http://localhost:5101/src/App.tsx?t=1796636370706:200:19)
+    at Object.react_stack_bottom_frame (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:20257:20)
+    at renderWithHooks (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:5916:24)
+    at updateFunctionComponent (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:7761:21)
+    at beginWork (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:8841:20)
+    at runWithFiberInDEV (http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:1131:72)
+[  442614ms] [WARNING] %s
+
+%s
+ An error occurred in the <LiveApp> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:5101/node_modules/.vite/deps/react-dom_client.js?v=62b5a0f5:7239
+[  446334ms] [WARNING] WebSocket connection to 'ws://localhost:5101/ws/detect' failed: WebSocket is closed before the connection is established. @ http://localhost:5101/src/useDetector.ts?t=1796635741094:55
+[  538366ms] [ERROR] WebSocket connection to 'ws://localhost:5101/ws/detect' failed: Connection closed before receiving a handshake response @ http://localhost:5101/src/useDetector.ts?t=1796635741094:16
+[  540384ms] [ERROR] WebSocket connection to 'ws://localhost:5101/ws/detect' failed: Connection closed before receiving a handshake response @ http://localhost:5101/src/useDetector.ts?t=1796635741094:16

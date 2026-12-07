@@ -1,0 +1,365 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-12-07T00:29:52.346Z",
+  "comp": ".impeccable/mocks/decision/pipeline.png",
+  "direction": null,
+  "breakpoint": "1344x752",
+  "artifact": null,
+  "phase": "review",
+  "phases": {
+    "comps": {
+      "status": "skipped",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-07T00:29:52.346Z",
+          "text": "started with an approved comp; the comp round happened before this state (surface round or manual)"
+        }
+      ],
+      "gate": null,
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:29:52.345Z",
+      "closedAt": "2026-12-07T00:44:07.798Z",
+      "attempts": 4,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "42 regions, 1 plates, 25 text regions measured",
+        "at": "2026-12-07T00:44:07.798Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:44:07.798Z",
+      "closedAt": "2026-12-07T00:45:27.669Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "1/1 plates",
+        "at": "2026-12-07T00:45:27.669Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:45:27.669Z",
+      "closedAt": "2026-12-07T00:55:26.624Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "hero 87% (match)",
+        "score": 0.8749,
+        "verdict": "match",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "count-3 drift 58%",
+          "count-1 drift 62%",
+          "count-4 drift 62%"
+        ],
+        "worstIds": [
+          "count-3",
+          "count-1",
+          "count-4"
+        ],
+        "worstCrops": [
+          {
+            "id": "count-3",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.5834,
+              "structure": 0.5119,
+              "color": 0.9654,
+              "colorIntersection": 0.9247,
+              "paletteMatch": 0.9873,
+              "detail": 0.3261,
+              "detailRaw": 0.425,
+              "detailAdded": 0.1979,
+              "bands": 0.3714
+            },
+            "file": ".impeccable/review/diff/hero/regions/count-3.png"
+          },
+          {
+            "id": "count-1",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6188,
+              "structure": 0.4991,
+              "color": 0.9568,
+              "colorIntersection": 0.9162,
+              "paletteMatch": 0.9786,
+              "detail": 0.3757,
+              "detailRaw": 0.4903,
+              "detailAdded": 0.2292,
+              "bands": 0.7374
+            },
+            "file": ".impeccable/review/diff/hero/regions/count-1.png"
+          },
+          {
+            "id": "count-4",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6207,
+              "structure": 0.5402,
+              "color": 0.9667,
+              "colorIntersection": 0.9288,
+              "paletteMatch": 0.9871,
+              "detail": 0.2814,
+              "detailRaw": 0.4012,
+              "detailAdded": 0.2396,
+              "bands": 0.6667
+            },
+            "file": ".impeccable/review/diff/hero/regions/count-4.png"
+          }
+        ],
+        "advisories": [
+          "(advisory, above the 72% bar; fix in the polish pass before responsive) 2 readings:",
+          "  text decode-label: ink is #6c6c6c in the build, #313131 in the comp; use the comp's colour",
+          "  text overlay-label: ink is #6a6a6a in the build, #303131 in the comp; use the comp's colour"
+        ],
+        "regionVerdicts": {
+          "topbar": "match",
+          "wordmark": "match",
+          "id-model": "match",
+          "id-runtime": "drift",
+          "id-precision": "drift",
+          "id-input": "drift",
+          "twin-pill": "match",
+          "feed": "drift",
+          "tag-bottle-a": "drift",
+          "tag-bottle-b": "match",
+          "tag-laptop": "drift",
+          "tag-cup": "drift",
+          "tag-scissors": "drift",
+          "counts-card": "match",
+          "counts-rule": "match",
+          "counts-title": "match",
+          "count-1": "drift",
+          "count-2": "drift",
+          "count-3": "drift",
+          "count-4": "drift",
+          "pipeline-card": "match",
+          "stage-inference-cell": "match",
+          "capture-rule": "match",
+          "capture-label": "match",
+          "capture-value": "match",
+          "capture-bar": "match",
+          "letterbox-rule": "match",
+          "letterbox-label": "match",
+          "letterbox-value": "match",
+          "letterbox-bar": "match",
+          "inference-rule": "match",
+          "inference-label": "match",
+          "inference-value": "match",
+          "inference-bar": "match",
+          "decode-rule": "match",
+          "decode-label": "drift",
+          "decode-value": "drift",
+          "decode-bar": "match",
+          "overlay-rule": "match",
+          "overlay-label": "drift",
+          "overlay-value": "drift",
+          "overlay-bar": "match"
+        },
+        "at": "2026-12-07T00:55:26.623Z"
+      },
+      "forced": null,
+      "readingsSeen": {
+        "text decode-label: ink is #6c6c6c in the build, #313131 in the comp; use the comp's colour": 2,
+        "text overlay-label: ink is #6a6a6a in the build, #303131 in the comp; use the comp's colour": 2
+      },
+      "history": [
+        {
+          "at": "2026-12-07T00:55:06.919Z",
+          "score": 0.8662,
+          "worstIds": [
+            "count-2",
+            "count-4",
+            "count-3"
+          ],
+          "regionVerdicts": {
+            "topbar": "match",
+            "wordmark": "match",
+            "id-model": "match",
+            "id-runtime": "drift",
+            "id-precision": "drift",
+            "id-input": "drift",
+            "twin-pill": "match",
+            "feed": "drift",
+            "tag-bottle-a": "drift",
+            "tag-bottle-b": "match",
+            "tag-laptop": "drift",
+            "tag-cup": "drift",
+            "tag-scissors": "drift",
+            "counts-card": "match",
+            "counts-rule": "match",
+            "counts-title": "match",
+            "count-1": "drift",
+            "count-2": "contradicted",
+            "count-3": "drift",
+            "count-4": "contradicted",
+            "pipeline-card": "match",
+            "stage-inference-cell": "match",
+            "capture-rule": "match",
+            "capture-label": "match",
+            "capture-value": "match",
+            "capture-bar": "match",
+            "letterbox-rule": "match",
+            "letterbox-label": "match",
+            "letterbox-value": "match",
+            "letterbox-bar": "match",
+            "inference-rule": "match",
+            "inference-label": "match",
+            "inference-value": "match",
+            "inference-bar": "match",
+            "decode-rule": "match",
+            "decode-label": "drift",
+            "decode-value": "drift",
+            "decode-bar": "match",
+            "overlay-rule": "match",
+            "overlay-label": "drift",
+            "overlay-value": "drift",
+            "overlay-bar": "match"
+          },
+          "artifactHash": null
+        },
+        {
+          "at": "2026-12-07T00:55:26.623Z",
+          "score": 0.8749,
+          "worstIds": [
+            "count-3",
+            "count-1",
+            "count-4"
+          ],
+          "regionVerdicts": {
+            "topbar": "match",
+            "wordmark": "match",
+            "id-model": "match",
+            "id-runtime": "drift",
+            "id-precision": "drift",
+            "id-input": "drift",
+            "twin-pill": "match",
+            "feed": "drift",
+            "tag-bottle-a": "drift",
+            "tag-bottle-b": "match",
+            "tag-laptop": "drift",
+            "tag-cup": "drift",
+            "tag-scissors": "drift",
+            "counts-card": "match",
+            "counts-rule": "match",
+            "counts-title": "match",
+            "count-1": "drift",
+            "count-2": "drift",
+            "count-3": "drift",
+            "count-4": "drift",
+            "pipeline-card": "match",
+            "stage-inference-cell": "match",
+            "capture-rule": "match",
+            "capture-label": "match",
+            "capture-value": "match",
+            "capture-bar": "match",
+            "letterbox-rule": "match",
+            "letterbox-label": "match",
+            "letterbox-value": "match",
+            "letterbox-bar": "match",
+            "inference-rule": "match",
+            "inference-label": "match",
+            "inference-value": "match",
+            "inference-bar": "match",
+            "decode-rule": "match",
+            "decode-label": "drift",
+            "decode-value": "drift",
+            "decode-bar": "match",
+            "overlay-rule": "match",
+            "overlay-label": "drift",
+            "overlay-value": "drift",
+            "overlay-bar": "match"
+          },
+          "artifactHash": null
+        }
+      ]
+    },
+    "sections": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:55:26.624Z",
+      "closedAt": "2026-12-07T00:57:05.541Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-07T00:57:05.540Z"
+      },
+      "forced": null
+    },
+    "motion": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:57:05.541Z",
+      "closedAt": "2026-12-07T00:57:14.939Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "no mechanical gate",
+        "at": "2026-12-07T00:57:14.939Z"
+      },
+      "forced": null
+    },
+    "responsive": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:57:14.939Z",
+      "closedAt": "2026-12-07T00:58:17.444Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "desktop 87% (match)",
+        "score": 0.8657,
+        "sideBySide": "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/desktop/side-by-side.png",
+        "at": "2026-12-07T00:58:17.443Z"
+      },
+      "forced": null
+    },
+    "review": {
+      "status": "closed",
+      "openedAt": "2026-12-07T00:58:17.444Z",
+      "closedAt": "2026-12-07T09:42:09.949Z",
+      "attempts": 0,
+      "notes": [
+        {
+          "at": "2026-12-07T09:42:09.895Z",
+          "text": "finish review: disposition fix, 8 items; all 8 applied (warm-up 10 + strip label, p95 from 20 frames with n, table wrap, stacked tables <600px with caption outside scroller, tag collision placement, visible pill state with green dot, one-row empty states, visible Show classes label). Verified live at 1440 and 390, no horizontal scroll, no console errors."
+        }
+      ],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": {
+    "disposition": "fix",
+    "at": "2026-12-07T09:42:09.949Z",
+    "phaseAtFinish": "review"
+  },
+  "plates": {
+    "feed": {
+      "status": "ok",
+      "score": 0.7009,
+      "size": "1344x752"
+    }
+  }
+}

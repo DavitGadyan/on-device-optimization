@@ -1,0 +1,469 @@
+{
+ "regions": [
+  {
+   "id": "topbar",
+   "kind": "chrome",
+   "box": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.0,
+    "h": 0.08511
+   },
+   "note": "flat charcoal identity bar across the full width"
+  },
+  {
+   "id": "wordmark",
+   "kind": "text",
+   "box": {
+    "x": 0.02679,
+    "y": 0.01862,
+    "w": 0.21577,
+    "h": 0.04787
+   },
+   "note": "POCKETVISION wordmark, white, bold, widely tracked uppercase"
+  },
+  {
+   "id": "id-model",
+   "kind": "text",
+   "box": {
+    "x": 0.3125,
+    "y": 0.0266,
+    "w": 0.07887,
+    "h": 0.03191
+   },
+   "note": "YOLO26N, white tracked uppercase label"
+  },
+  {
+   "id": "id-runtime",
+   "kind": "text",
+   "box": {
+    "x": 0.43899,
+    "y": 0.0266,
+    "w": 0.0625,
+    "h": 0.03191
+   },
+   "note": "LITERT, white tracked uppercase label"
+  },
+  {
+   "id": "id-precision",
+   "kind": "text",
+   "box": {
+    "x": 0.5506,
+    "y": 0.0266,
+    "w": 0.04613,
+    "h": 0.03191
+   },
+   "note": "FP32, white tracked uppercase label"
+  },
+  {
+   "id": "id-input",
+   "kind": "text",
+   "box": {
+    "x": 0.64583,
+    "y": 0.0266,
+    "w": 0.09226,
+    "h": 0.03191
+   },
+   "note": "640 X 640, white tracked uppercase label"
+  },
+  {
+   "id": "twin-pill",
+   "kind": "control",
+   "box": {
+    "x": 0.80655,
+    "y": 0.01596,
+    "w": 0.16667,
+    "h": 0.05319
+   },
+   "note": "outlined pill with a green status dot and the words DESKTOP TWIN"
+  },
+  {
+   "id": "feed",
+   "kind": "image",
+   "box": {
+    "x": 0.01488,
+    "y": 0.11968,
+    "w": 0.64137,
+    "h": 0.56915
+   },
+   "note": "photograph of a wooden workbench with a water bottle, a green steel bottle, a white cup, black scissors and an open laptop; stands in for the live camera feed, rounded corners",
+   "bleed": true
+  },
+  {
+   "id": "tag-bottle-a",
+   "kind": "text",
+   "box": {
+    "x": 0.14583,
+    "y": 0.19947,
+    "w": 0.08185,
+    "h": 0.03989
+   },
+   "note": "charcoal tag reading bottle 0.94 on the feed"
+  },
+  {
+   "id": "tag-bottle-b",
+   "kind": "text",
+   "box": {
+    "x": 0.24479,
+    "y": 0.16489,
+    "w": 0.08185,
+    "h": 0.03989
+   },
+   "note": "charcoal tag reading bottle 0.92 on the feed"
+  },
+  {
+   "id": "tag-laptop",
+   "kind": "text",
+   "box": {
+    "x": 0.4003,
+    "y": 0.20346,
+    "w": 0.08482,
+    "h": 0.03989
+   },
+   "note": "charcoal tag reading laptop 0.95 on the feed"
+  },
+  {
+   "id": "tag-cup",
+   "kind": "text",
+   "box": {
+    "x": 0.28348,
+    "y": 0.45745,
+    "w": 0.06845,
+    "h": 0.03989
+   },
+   "note": "charcoal tag reading cup 0.88 on the feed"
+  },
+  {
+   "id": "tag-scissors",
+   "kind": "text",
+   "box": {
+    "x": 0.06176,
+    "y": 0.48537,
+    "w": 0.09673,
+    "h": 0.03989
+   },
+   "note": "charcoal tag reading scissors 0.91 on the feed"
+  },
+  {
+   "id": "counts-card",
+   "kind": "chrome",
+   "box": {
+    "x": 0.67336,
+    "y": 0.11968,
+    "w": 0.3125,
+    "h": 0.56915
+   },
+   "note": "white rounded card with soft shadow holding the counts",
+   "container": true
+  },
+  {
+   "id": "counts-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.69494,
+    "y": 0.14628,
+    "w": 0.0625,
+    "h": 0.00931
+   },
+   "note": "short thick grey rule above the title"
+  },
+  {
+   "id": "counts-title",
+   "kind": "text",
+   "box": {
+    "x": 0.69494,
+    "y": 0.17553,
+    "w": 0.14732,
+    "h": 0.05053
+   },
+   "note": "COUNTS, grey bold widely tracked uppercase title"
+  },
+  {
+   "id": "count-1",
+   "kind": "text",
+   "box": {
+    "x": 0.69792,
+    "y": 0.25532,
+    "w": 0.15774,
+    "h": 0.06915
+   },
+   "note": "count row: large charcoal numeral then tracked uppercase class name, 2 BOTTLE"
+  },
+  {
+   "id": "count-2",
+   "kind": "text",
+   "box": {
+    "x": 0.69792,
+    "y": 0.35106,
+    "w": 0.19196,
+    "h": 0.06915
+   },
+   "note": "count row: large charcoal numeral then tracked uppercase class name, 1 SCISSORS"
+  },
+  {
+   "id": "count-3",
+   "kind": "text",
+   "box": {
+    "x": 0.69792,
+    "y": 0.44947,
+    "w": 0.10417,
+    "h": 0.06915
+   },
+   "note": "count row: large charcoal numeral then tracked uppercase class name, 1 CUP"
+  },
+  {
+   "id": "count-4",
+   "kind": "text",
+   "box": {
+    "x": 0.69792,
+    "y": 0.54521,
+    "w": 0.15923,
+    "h": 0.06915
+   },
+   "note": "count row: large charcoal numeral then tracked uppercase class name, 1 LAPTOP"
+  },
+  {
+   "id": "pipeline-card",
+   "kind": "chrome",
+   "box": {
+    "x": 0.01488,
+    "y": 0.71809,
+    "w": 0.97098,
+    "h": 0.24867
+   },
+   "note": "white rounded band holding five pipeline stage columns divided by thin grey lines",
+   "container": true
+  },
+  {
+   "id": "stage-inference-cell",
+   "kind": "chrome",
+   "box": {
+    "x": 0.39955,
+    "y": 0.71809,
+    "w": 0.20089,
+    "h": 0.24867
+   },
+   "note": "charcoal filled cell marking the inference stage"
+  },
+  {
+   "id": "capture-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.03125,
+    "y": 0.74734,
+    "w": 0.04315,
+    "h": 0.00798
+   },
+   "note": "short thick rule above the stage label"
+  },
+  {
+   "id": "capture-label",
+   "kind": "text",
+   "box": {
+    "x": 0.03125,
+    "y": 0.77394,
+    "w": 0.11161,
+    "h": 0.03457
+   },
+   "note": "CAPTURE, bold tracked uppercase stage label"
+  },
+  {
+   "id": "capture-value",
+   "kind": "text",
+   "box": {
+    "x": 0.03125,
+    "y": 0.83245,
+    "w": 0.12202,
+    "h": 0.05851
+   },
+   "note": "2.8 MS, large bold stage latency"
+  },
+  {
+   "id": "capture-bar",
+   "kind": "control",
+   "box": {
+    "x": 0.03125,
+    "y": 0.92287,
+    "w": 0.15476,
+    "h": 0.01197
+   },
+   "note": "thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time"
+  },
+  {
+   "id": "letterbox-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.22545,
+    "y": 0.74734,
+    "w": 0.04315,
+    "h": 0.00798
+   },
+   "note": "short thick rule above the stage label"
+  },
+  {
+   "id": "letterbox-label",
+   "kind": "text",
+   "box": {
+    "x": 0.22545,
+    "y": 0.77394,
+    "w": 0.14137,
+    "h": 0.03457
+   },
+   "note": "LETTERBOX, bold tracked uppercase stage label"
+  },
+  {
+   "id": "letterbox-value",
+   "kind": "text",
+   "box": {
+    "x": 0.22545,
+    "y": 0.83245,
+    "w": 0.11607,
+    "h": 0.05851
+   },
+   "note": "1.6 MS, large bold stage latency"
+  },
+  {
+   "id": "letterbox-bar",
+   "kind": "control",
+   "box": {
+    "x": 0.22545,
+    "y": 0.92287,
+    "w": 0.15476,
+    "h": 0.01197
+   },
+   "note": "thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time"
+  },
+  {
+   "id": "inference-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.42262,
+    "y": 0.74734,
+    "w": 0.04315,
+    "h": 0.00798
+   },
+   "note": "short thick rule above the stage label"
+  },
+  {
+   "id": "inference-label",
+   "kind": "text",
+   "box": {
+    "x": 0.42262,
+    "y": 0.77394,
+    "w": 0.1369,
+    "h": 0.03457
+   },
+   "note": "INFERENCE, bold tracked uppercase stage label"
+  },
+  {
+   "id": "inference-value",
+   "kind": "text",
+   "box": {
+    "x": 0.42262,
+    "y": 0.83245,
+    "w": 0.14137,
+    "h": 0.05851
+   },
+   "note": "18.4 MS, large bold stage latency"
+  },
+  {
+   "id": "inference-bar",
+   "kind": "control",
+   "box": {
+    "x": 0.42262,
+    "y": 0.92287,
+    "w": 0.15476,
+    "h": 0.01197
+   },
+   "note": "thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time"
+  },
+  {
+   "id": "decode-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.62054,
+    "y": 0.74734,
+    "w": 0.04315,
+    "h": 0.00798
+   },
+   "note": "short thick rule above the stage label"
+  },
+  {
+   "id": "decode-label",
+   "kind": "text",
+   "box": {
+    "x": 0.62054,
+    "y": 0.77394,
+    "w": 0.09673,
+    "h": 0.03457
+   },
+   "note": "DECODE, bold tracked uppercase stage label"
+  },
+  {
+   "id": "decode-value",
+   "kind": "text",
+   "box": {
+    "x": 0.62054,
+    "y": 0.83245,
+    "w": 0.11458,
+    "h": 0.05851
+   },
+   "note": "3.1 MS, large bold stage latency"
+  },
+  {
+   "id": "decode-bar",
+   "kind": "control",
+   "box": {
+    "x": 0.62054,
+    "y": 0.92287,
+    "w": 0.15476,
+    "h": 0.01197
+   },
+   "note": "thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time"
+  },
+  {
+   "id": "overlay-rule",
+   "kind": "chrome",
+   "box": {
+    "x": 0.81548,
+    "y": 0.74734,
+    "w": 0.04315,
+    "h": 0.00798
+   },
+   "note": "short thick rule above the stage label"
+  },
+  {
+   "id": "overlay-label",
+   "kind": "text",
+   "box": {
+    "x": 0.81548,
+    "y": 0.77394,
+    "w": 0.10863,
+    "h": 0.03457
+   },
+   "note": "OVERLAY, bold tracked uppercase stage label"
+  },
+  {
+   "id": "overlay-value",
+   "kind": "text",
+   "box": {
+    "x": 0.81548,
+    "y": 0.83245,
+    "w": 0.12054,
+    "h": 0.05851
+   },
+   "note": "2.5 MS, large bold stage latency"
+  },
+  {
+   "id": "overlay-bar",
+   "kind": "control",
+   "box": {
+    "x": 0.81548,
+    "y": 0.92287,
+    "w": 0.15476,
+    "h": 0.01197
+   },
+   "note": "thin horizontal bar, dark fill on a light track, showing the stage's share of the frame time"
+  }
+ ]
+}

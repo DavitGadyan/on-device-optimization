@@ -1,0 +1,1557 @@
+{
+  "tool": "comp-diff",
+  "version": 1,
+  "createdAt": "2026-12-07T00:55:26.477Z",
+  "label": "hero",
+  "comp": ".impeccable/mocks/decision/pipeline.png",
+  "build": ".impeccable/review/hero-repro.png",
+  "spec": ".impeccable/build/spec.json",
+  "compSize": "1344x752",
+  "buildSize": "1344x752",
+  "align": "top",
+  "overall": 0.8749,
+  "verdict": "match",
+  "scores": {
+    "overall": 0.8749,
+    "structure": 0.812,
+    "color": 0.9007,
+    "colorIntersection": 0.8357,
+    "paletteMatch": 0.9357,
+    "detail": 0.8874,
+    "detailRaw": 0.8927,
+    "detailAdded": 0.0104,
+    "bands": 0.9579
+  },
+  "palette": {
+    "comp": [
+      {
+        "hex": "#f7f7f7",
+        "coverage": 0.5108
+      },
+      {
+        "hex": "#242527",
+        "coverage": 0.2264
+      },
+      {
+        "hex": "#c0bbb6",
+        "coverage": 0.1101
+      },
+      {
+        "hex": "#b68653",
+        "coverage": 0.0813
+      },
+      {
+        "hex": "#946e4a",
+        "coverage": 0.0406
+      },
+      {
+        "hex": "#7f7e7d",
+        "coverage": 0.0309
+      }
+    ],
+    "build": [
+      {
+        "hex": "#f6f6f6",
+        "coverage": 0.5166
+      },
+      {
+        "hex": "#232325",
+        "coverage": 0.2193
+      },
+      {
+        "hex": "#bd854d",
+        "coverage": 0.1231
+      },
+      {
+        "hex": "#c0b4b0",
+        "coverage": 0.1014
+      },
+      {
+        "hex": "#75736f",
+        "coverage": 0.0305
+      },
+      {
+        "hex": "#875a33",
+        "coverage": 0.0092
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "topbar",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.0851,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.9517,
+        "structure": 0.9796,
+        "color": 0.9691,
+        "colorIntersection": 0.9285,
+        "paletteMatch": 0.991,
+        "detail": 0.9062,
+        "detailRaw": 0.9114,
+        "detailAdded": 0.0104,
+        "bands": 0.9333
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 39,
+          "y": 12,
+          "w": 1270,
+          "h": 40
+        },
+        "build": {
+          "x": 38,
+          "y": 12,
+          "w": 1270,
+          "h": 40
+        }
+      }
+    },
+    {
+      "id": "wordmark",
+      "x": 0.0268,
+      "y": 0.0186,
+      "w": 0.2158,
+      "h": 0.0479,
+      "kind": "text",
+      "score": {
+        "overall": 0.8941,
+        "structure": 0.8872,
+        "color": 0.9386,
+        "colorIntersection": 0.8698,
+        "paletteMatch": 0.9756,
+        "detail": 0.9108,
+        "detailRaw": 0.9212,
+        "detailAdded": 0.0208,
+        "bands": 0.7929
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 12,
+          "w": 282,
+          "h": 24
+        },
+        "build": {
+          "x": 2,
+          "y": 12,
+          "w": 282,
+          "h": 24
+        }
+      }
+    },
+    {
+      "id": "id-model",
+      "x": 0.3125,
+      "y": 0.0266,
+      "w": 0.0789,
+      "h": 0.0319,
+      "kind": "text",
+      "score": {
+        "overall": 0.911,
+        "structure": 0.9146,
+        "color": 0.9457,
+        "colorIntersection": 0.8978,
+        "paletteMatch": 0.9714,
+        "detail": 0.782,
+        "detailRaw": 0.7924,
+        "detailAdded": 0.0208,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 17,
+          "w": 101,
+          "h": 14
+        },
+        "build": {
+          "x": 0,
+          "y": 17,
+          "w": 99,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "id-runtime",
+      "x": 0.439,
+      "y": 0.0266,
+      "w": 0.0625,
+      "h": 0.0319,
+      "kind": "text",
+      "score": {
+        "overall": 0.7619,
+        "structure": 0.7074,
+        "color": 0.9479,
+        "colorIntersection": 0.9097,
+        "paletteMatch": 0.9684,
+        "detail": 0.5197,
+        "detailRaw": 0.5562,
+        "detailAdded": 0.0729,
+        "bands": 0.9333
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 17,
+          "w": 78,
+          "h": 14
+        },
+        "build": {
+          "x": 0,
+          "y": 17,
+          "w": 74,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "id-precision",
+      "x": 0.5506,
+      "y": 0.0266,
+      "w": 0.0461,
+      "h": 0.0319,
+      "kind": "text",
+      "score": {
+        "overall": 0.7746,
+        "structure": 0.7842,
+        "color": 0.9436,
+        "colorIntersection": 0.8884,
+        "paletteMatch": 0.9733,
+        "detail": 0.4706,
+        "detailRaw": 0.507,
+        "detailAdded": 0.0729,
+        "bands": 0.76
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 17,
+          "w": 56,
+          "h": 14
+        },
+        "build": {
+          "x": 4,
+          "y": 17,
+          "w": 41,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "id-input",
+      "x": 0.6458,
+      "y": 0.0266,
+      "w": 0.0923,
+      "h": 0.0319,
+      "kind": "text",
+      "score": {
+        "overall": 0.7831,
+        "structure": 0.7433,
+        "color": 0.9406,
+        "colorIntersection": 0.8837,
+        "paletteMatch": 0.9712,
+        "detail": 0.5531,
+        "detailRaw": 0.5843,
+        "detailAdded": 0.0625,
+        "bands": 0.9333
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 17,
+          "w": 117,
+          "h": 14
+        },
+        "build": {
+          "x": 0,
+          "y": 17,
+          "w": 98,
+          "h": 14
+        }
+      }
+    },
+    {
+      "id": "twin-pill",
+      "x": 0.8065,
+      "y": 0.016,
+      "w": 0.1667,
+      "h": 0.0532,
+      "kind": "control",
+      "score": {
+        "overall": 0.8181,
+        "structure": 0.7981,
+        "color": 0.8414,
+        "colorIntersection": 0.721,
+        "paletteMatch": 0.9063,
+        "detail": 0.8221,
+        "detailRaw": 0.8221,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 5,
+          "w": 224,
+          "h": 39
+        },
+        "build": {
+          "x": 0,
+          "y": 4,
+          "w": 224,
+          "h": 40
+        }
+      }
+    },
+    {
+      "id": "feed",
+      "x": 0.0149,
+      "y": 0.1197,
+      "w": 0.6414,
+      "h": 0.5692,
+      "kind": "image",
+      "score": {
+        "overall": 0.7898,
+        "structure": 0.7281,
+        "color": 0.7586,
+        "colorIntersection": 0.6098,
+        "paletteMatch": 0.8386,
+        "detail": 0.8392,
+        "detailRaw": 0.8496,
+        "detailAdded": 0.0208,
+        "bands": 0.7286
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 862,
+          "h": 428
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 862,
+          "h": 428
+        }
+      }
+    },
+    {
+      "id": "tag-bottle-a",
+      "x": 0.1458,
+      "y": 0.1995,
+      "w": 0.0819,
+      "h": 0.0399,
+      "kind": "text",
+      "score": {
+        "overall": 0.7715,
+        "structure": 0.7028,
+        "color": 0.8148,
+        "colorIntersection": 0.6735,
+        "paletteMatch": 0.8909,
+        "detail": 0.7759,
+        "detailRaw": 0.8176,
+        "detailAdded": 0.0833,
+        "bands": 1
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 110,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 110,
+          "h": 48
+        }
+      }
+    },
+    {
+      "id": "tag-bottle-b",
+      "x": 0.2448,
+      "y": 0.1649,
+      "w": 0.0819,
+      "h": 0.0399,
+      "kind": "text",
+      "score": {
+        "overall": 0.8021,
+        "structure": 0.7534,
+        "color": 0.8303,
+        "colorIntersection": 0.6765,
+        "paletteMatch": 0.9131,
+        "detail": 0.8301,
+        "detailRaw": 0.8614,
+        "detailAdded": 0.0625,
+        "bands": 0.9333
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 110,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 110,
+          "h": 48
+        }
+      }
+    },
+    {
+      "id": "tag-laptop",
+      "x": 0.4003,
+      "y": 0.2035,
+      "w": 0.0848,
+      "h": 0.0399,
+      "kind": "text",
+      "score": {
+        "overall": 0.6696,
+        "structure": 0.5598,
+        "color": 0.806,
+        "colorIntersection": 0.6257,
+        "paletteMatch": 0.9031,
+        "detail": 0.6769,
+        "detailRaw": 0.7602,
+        "detailAdded": 0.1667,
+        "bands": 0.8667
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 48
+        }
+      }
+    },
+    {
+      "id": "tag-cup",
+      "x": 0.2835,
+      "y": 0.4575,
+      "w": 0.0684,
+      "h": 0.0399,
+      "kind": "text",
+      "score": {
+        "overall": 0.732,
+        "structure": 0.6464,
+        "color": 0.7848,
+        "colorIntersection": 0.6123,
+        "paletteMatch": 0.8776,
+        "detail": 0.7889,
+        "detailRaw": 0.815,
+        "detailAdded": 0.0521,
+        "bands": 0.9429
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 92,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 92,
+          "h": 48
+        }
+      }
+    },
+    {
+      "id": "tag-scissors",
+      "x": 0.0618,
+      "y": 0.4854,
+      "w": 0.0967,
+      "h": 0.0399,
+      "kind": "text",
+      "score": {
+        "overall": 0.6652,
+        "structure": 0.5656,
+        "color": 0.7303,
+        "colorIntersection": 0.5615,
+        "paletteMatch": 0.8212,
+        "detail": 0.7156,
+        "detailRaw": 0.7728,
+        "detailAdded": 0.1146,
+        "bands": 0.925
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 130,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 130,
+          "h": 48
+        }
+      }
+    },
+    {
+      "id": "counts-card",
+      "x": 0.6734,
+      "y": 0.1197,
+      "w": 0.3125,
+      "h": 0.5692,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.875,
+        "structure": 0.835,
+        "color": 0.9863,
+        "colorIntersection": 0.9742,
+        "paletteMatch": 0.9928,
+        "detail": 0.7447,
+        "detailRaw": 0.7863,
+        "detailAdded": 0.0833,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 28,
+          "y": 19,
+          "w": 259,
+          "h": 351
+        },
+        "build": {
+          "x": 28,
+          "y": 20,
+          "w": 255,
+          "h": 349
+        }
+      }
+    },
+    {
+      "id": "counts-rule",
+      "x": 0.6949,
+      "y": 0.1463,
+      "w": 0.0625,
+      "h": 0.0093,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8505,
+        "structure": 0.9304,
+        "color": 0.896,
+        "colorIntersection": 0.8204,
+        "paletteMatch": 0.9366,
+        "detail": 0.6935,
+        "detailRaw": 0.6935,
+        "detailAdded": 0,
+        "bands": 0.85
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 19,
+          "w": 84,
+          "h": 29
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 84,
+          "h": 7
+        }
+      }
+    },
+    {
+      "id": "counts-title",
+      "x": 0.6949,
+      "y": 0.1755,
+      "w": 0.1473,
+      "h": 0.0505,
+      "kind": "text",
+      "score": {
+        "overall": 0.8049,
+        "structure": 0.8806,
+        "color": 0.9498,
+        "colorIntersection": 0.9061,
+        "paletteMatch": 0.9732,
+        "detail": 0.5641,
+        "detailRaw": 0.637,
+        "detailAdded": 0.1458,
+        "bands": 0.425
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 8,
+          "w": 194,
+          "h": 30
+        },
+        "build": {
+          "x": 1,
+          "y": 13,
+          "w": 193,
+          "h": 30
+        }
+      }
+    },
+    {
+      "id": "count-1",
+      "x": 0.6979,
+      "y": 0.2553,
+      "w": 0.1577,
+      "h": 0.0692,
+      "kind": "text",
+      "score": {
+        "overall": 0.6188,
+        "structure": 0.4991,
+        "color": 0.9568,
+        "colorIntersection": 0.9162,
+        "paletteMatch": 0.9786,
+        "detail": 0.3757,
+        "detailRaw": 0.4903,
+        "detailAdded": 0.2292,
+        "bands": 0.7374
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 2,
+          "w": 207,
+          "h": 48
+        },
+        "build": {
+          "x": 0,
+          "y": 3,
+          "w": 204,
+          "h": 45
+        }
+      }
+    },
+    {
+      "id": "count-2",
+      "x": 0.6979,
+      "y": 0.3511,
+      "w": 0.192,
+      "h": 0.0692,
+      "kind": "text",
+      "score": {
+        "overall": 0.6573,
+        "structure": 0.6168,
+        "color": 0.9639,
+        "colorIntersection": 0.9252,
+        "paletteMatch": 0.9847,
+        "detail": 0.3594,
+        "detailRaw": 0.4792,
+        "detailAdded": 0.2396,
+        "bands": 0.54
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 3,
+          "w": 251,
+          "h": 47
+        },
+        "build": {
+          "x": 0,
+          "y": 4,
+          "w": 250,
+          "h": 45
+        }
+      }
+    },
+    {
+      "id": "count-3",
+      "x": 0.6979,
+      "y": 0.4495,
+      "w": 0.1042,
+      "h": 0.0692,
+      "kind": "text",
+      "score": {
+        "overall": 0.5834,
+        "structure": 0.5119,
+        "color": 0.9654,
+        "colorIntersection": 0.9247,
+        "paletteMatch": 0.9873,
+        "detail": 0.3261,
+        "detailRaw": 0.425,
+        "detailAdded": 0.1979,
+        "bands": 0.3714
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 2,
+          "w": 134,
+          "h": 47
+        },
+        "build": {
+          "x": 0,
+          "y": 3,
+          "w": 135,
+          "h": 45
+        }
+      }
+    },
+    {
+      "id": "count-4",
+      "x": 0.6979,
+      "y": 0.5452,
+      "w": 0.1592,
+      "h": 0.0692,
+      "kind": "text",
+      "score": {
+        "overall": 0.6207,
+        "structure": 0.5402,
+        "color": 0.9667,
+        "colorIntersection": 0.9288,
+        "paletteMatch": 0.9871,
+        "detail": 0.2814,
+        "detailRaw": 0.4012,
+        "detailAdded": 0.2396,
+        "bands": 0.6667
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 3,
+          "y": 3,
+          "w": 208,
+          "h": 47
+        },
+        "build": {
+          "x": 0,
+          "y": 4,
+          "w": 207,
+          "h": 45
+        }
+      }
+    },
+    {
+      "id": "pipeline-card",
+      "x": 0.0149,
+      "y": 0.7181,
+      "w": 0.971,
+      "h": 0.2487,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8567,
+        "structure": 0.8653,
+        "color": 0.971,
+        "colorIntersection": 0.9514,
+        "paletteMatch": 0.9815,
+        "detail": 0.85,
+        "detailRaw": 0.8552,
+        "detailAdded": 0.0104,
+        "bands": 0.6571
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 22,
+          "y": 0,
+          "w": 1240,
+          "h": 187
+        },
+        "build": {
+          "x": 22,
+          "y": 0,
+          "w": 1203,
+          "h": 187
+        }
+      }
+    },
+    {
+      "id": "stage-inference-cell",
+      "x": 0.3996,
+      "y": 0.7181,
+      "w": 0.2009,
+      "h": 0.2487,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8467,
+        "structure": 0.7752,
+        "color": 0.9589,
+        "colorIntersection": 0.9275,
+        "paletteMatch": 0.9759,
+        "detail": 0.7646,
+        "detailRaw": 0.8531,
+        "detailAdded": 0.1771,
+        "bands": 0.9636
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 31,
+          "y": 21,
+          "w": 208,
+          "h": 143
+        },
+        "build": {
+          "x": 0,
+          "y": 0,
+          "w": 270,
+          "h": 187
+        }
+      }
+    },
+    {
+      "id": "capture-rule",
+      "x": 0.0313,
+      "y": 0.7473,
+      "w": 0.0432,
+      "h": 0.008,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.9185,
+        "structure": 0.9197,
+        "color": 0.8842,
+        "colorIntersection": 0.7845,
+        "paletteMatch": 0.9379,
+        "detail": 0.9022,
+        "detailRaw": 0.9022,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        }
+      }
+    },
+    {
+      "id": "capture-label",
+      "x": 0.0313,
+      "y": 0.7739,
+      "w": 0.1116,
+      "h": 0.0346,
+      "kind": "text",
+      "score": {
+        "overall": 0.9337,
+        "structure": 0.9325,
+        "color": 0.9429,
+        "colorIntersection": 0.9211,
+        "paletteMatch": 0.9546,
+        "detail": 0.8781,
+        "detailRaw": 0.8781,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 14,
+          "w": 145,
+          "h": 18
+        },
+        "build": {
+          "x": 1,
+          "y": 14,
+          "w": 144,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "capture-value",
+      "x": 0.0313,
+      "y": 0.8325,
+      "w": 0.122,
+      "h": 0.0585,
+      "kind": "text",
+      "score": {
+        "overall": 0.9037,
+        "structure": 0.8767,
+        "color": 0.9399,
+        "colorIntersection": 0.8821,
+        "paletteMatch": 0.971,
+        "detail": 0.8935,
+        "detailRaw": 0.8935,
+        "detailAdded": 0,
+        "bands": 0.9636
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 6,
+          "w": 160,
+          "h": 35
+        },
+        "build": {
+          "x": 2,
+          "y": 6,
+          "w": 157,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "capture-bar",
+      "x": 0.0313,
+      "y": 0.9229,
+      "w": 0.1548,
+      "h": 0.012,
+      "kind": "control",
+      "score": {
+        "overall": 0.9345,
+        "structure": 0.9584,
+        "color": 0.9625,
+        "colorIntersection": 0.9515,
+        "paletteMatch": 0.9684,
+        "detail": 0.832,
+        "detailRaw": 0.832,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 18,
+          "w": 161,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 18,
+          "w": 21,
+          "h": 10
+        }
+      }
+    },
+    {
+      "id": "letterbox-rule",
+      "x": 0.2255,
+      "y": 0.7473,
+      "w": 0.0432,
+      "h": 0.008,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.9021,
+        "structure": 0.9148,
+        "color": 0.8693,
+        "colorIntersection": 0.7773,
+        "paletteMatch": 0.9189,
+        "detail": 0.8584,
+        "detailRaw": 0.8584,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        }
+      }
+    },
+    {
+      "id": "letterbox-label",
+      "x": 0.2255,
+      "y": 0.7739,
+      "w": 0.1414,
+      "h": 0.0346,
+      "kind": "text",
+      "score": {
+        "overall": 0.8663,
+        "structure": 0.8761,
+        "color": 0.8831,
+        "colorIntersection": 0.8496,
+        "paletteMatch": 0.9012,
+        "detail": 0.7609,
+        "detailRaw": 0.7609,
+        "detailAdded": 0,
+        "bands": 0.9333
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 14,
+          "w": 186,
+          "h": 18
+        },
+        "build": {
+          "x": 1,
+          "y": 14,
+          "w": 181,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "letterbox-value",
+      "x": 0.2255,
+      "y": 0.8325,
+      "w": 0.1161,
+      "h": 0.0585,
+      "kind": "text",
+      "score": {
+        "overall": 0.8088,
+        "structure": 0.7498,
+        "color": 0.9451,
+        "colorIntersection": 0.8878,
+        "paletteMatch": 0.9759,
+        "detail": 0.6506,
+        "detailRaw": 0.6975,
+        "detailAdded": 0.0938,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 6,
+          "w": 153,
+          "h": 35
+        },
+        "build": {
+          "x": 2,
+          "y": 6,
+          "w": 154,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "letterbox-bar",
+      "x": 0.2255,
+      "y": 0.9229,
+      "w": 0.1548,
+      "h": 0.012,
+      "kind": "control",
+      "score": {
+        "overall": 0.8678,
+        "structure": 0.9277,
+        "color": 0.9486,
+        "colorIntersection": 0.9311,
+        "paletteMatch": 0.958,
+        "detail": 0.5915,
+        "detailRaw": 0.5915,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 18,
+          "w": 207,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 18,
+          "w": 12,
+          "h": 10
+        }
+      }
+    },
+    {
+      "id": "inference-rule",
+      "x": 0.4226,
+      "y": 0.7473,
+      "w": 0.0432,
+      "h": 0.008,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8686,
+        "structure": 0.8475,
+        "color": 0.9204,
+        "colorIntersection": 0.8247,
+        "paletteMatch": 0.9719,
+        "detail": 0.7675,
+        "detailRaw": 0.7779,
+        "detailAdded": 0.0208,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        }
+      }
+    },
+    {
+      "id": "inference-label",
+      "x": 0.4226,
+      "y": 0.7739,
+      "w": 0.1369,
+      "h": 0.0346,
+      "kind": "text",
+      "score": {
+        "overall": 0.9147,
+        "structure": 0.9403,
+        "color": 0.9351,
+        "colorIntersection": 0.8818,
+        "paletteMatch": 0.9638,
+        "detail": 0.7381,
+        "detailRaw": 0.7433,
+        "detailAdded": 0.0104,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 14,
+          "w": 179,
+          "h": 18
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 172,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "inference-value",
+      "x": 0.4226,
+      "y": 0.8325,
+      "w": 0.1414,
+      "h": 0.0585,
+      "kind": "text",
+      "score": {
+        "overall": 0.8435,
+        "structure": 0.7987,
+        "color": 0.9374,
+        "colorIntersection": 0.8689,
+        "paletteMatch": 0.9743,
+        "detail": 0.8262,
+        "detailRaw": 0.8314,
+        "detailAdded": 0.0104,
+        "bands": 0.8583
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 6,
+          "w": 185,
+          "h": 34
+        },
+        "build": {
+          "x": 0,
+          "y": 6,
+          "w": 187,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "inference-bar",
+      "x": 0.4226,
+      "y": 0.9229,
+      "w": 0.1548,
+      "h": 0.012,
+      "kind": "control",
+      "score": {
+        "overall": 0.8904,
+        "structure": 0.918,
+        "color": 0.9277,
+        "colorIntersection": 0.8321,
+        "paletteMatch": 0.9791,
+        "detail": 0.7629,
+        "detailRaw": 0.7629,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 18,
+          "w": 208,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 18,
+          "w": 203,
+          "h": 10
+        }
+      }
+    },
+    {
+      "id": "decode-rule",
+      "x": 0.6205,
+      "y": 0.7473,
+      "w": 0.0432,
+      "h": 0.008,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8124,
+        "structure": 0.8591,
+        "color": 0.8589,
+        "colorIntersection": 0.7672,
+        "paletteMatch": 0.9083,
+        "detail": 0.588,
+        "detailRaw": 0.5985,
+        "detailAdded": 0.0208,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        }
+      }
+    },
+    {
+      "id": "decode-label",
+      "x": 0.6205,
+      "y": 0.7739,
+      "w": 0.0967,
+      "h": 0.0346,
+      "kind": "text",
+      "score": {
+        "overall": 0.6813,
+        "structure": 0.5735,
+        "color": 0.8445,
+        "colorIntersection": 0.8199,
+        "paletteMatch": 0.8577,
+        "detail": 0.5964,
+        "detailRaw": 0.5964,
+        "detailAdded": 0,
+        "bands": 0.94
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 14,
+          "w": 124,
+          "h": 18
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 114,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "decode-value",
+      "x": 0.6205,
+      "y": 0.8325,
+      "w": 0.1146,
+      "h": 0.0585,
+      "kind": "text",
+      "score": {
+        "overall": 0.7363,
+        "structure": 0.6182,
+        "color": 0.9488,
+        "colorIntersection": 0.8837,
+        "paletteMatch": 0.9839,
+        "detail": 0.7299,
+        "detailRaw": 0.7455,
+        "detailAdded": 0.0313,
+        "bands": 0.8056
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 6,
+          "w": 150,
+          "h": 34
+        },
+        "build": {
+          "x": 0,
+          "y": 6,
+          "w": 150,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "decode-bar",
+      "x": 0.6205,
+      "y": 0.9229,
+      "w": 0.1548,
+      "h": 0.012,
+      "kind": "control",
+      "score": {
+        "overall": 0.8656,
+        "structure": 0.9263,
+        "color": 0.9596,
+        "colorIntersection": 0.9343,
+        "paletteMatch": 0.9733,
+        "detail": 0.5643,
+        "detailRaw": 0.5643,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 18,
+          "w": 142,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 18,
+          "w": 13,
+          "h": 10
+        }
+      }
+    },
+    {
+      "id": "overlay-rule",
+      "x": 0.8155,
+      "y": 0.7473,
+      "w": 0.0432,
+      "h": 0.008,
+      "kind": "chrome",
+      "score": {
+        "overall": 0.8375,
+        "structure": 0.8654,
+        "color": 0.8649,
+        "colorIntersection": 0.7687,
+        "paletteMatch": 0.9167,
+        "detail": 0.6736,
+        "detailRaw": 0.6736,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        },
+        "build": {
+          "x": 0,
+          "y": 20,
+          "w": 58,
+          "h": 28
+        }
+      }
+    },
+    {
+      "id": "overlay-label",
+      "x": 0.8155,
+      "y": 0.7739,
+      "w": 0.1086,
+      "h": 0.0346,
+      "kind": "text",
+      "score": {
+        "overall": 0.6809,
+        "structure": 0.5887,
+        "color": 0.8551,
+        "colorIntersection": 0.8453,
+        "paletteMatch": 0.8603,
+        "detail": 0.485,
+        "detailRaw": 0.5006,
+        "detailAdded": 0.0313,
+        "bands": 1
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 1,
+          "y": 14,
+          "w": 144,
+          "h": 18
+        },
+        "build": {
+          "x": 0,
+          "y": 14,
+          "w": 131,
+          "h": 18
+        }
+      }
+    },
+    {
+      "id": "overlay-value",
+      "x": 0.8155,
+      "y": 0.8325,
+      "w": 0.1205,
+      "h": 0.0585,
+      "kind": "text",
+      "score": {
+        "overall": 0.6267,
+        "structure": 0.4286,
+        "color": 0.923,
+        "colorIntersection": 0.8745,
+        "paletteMatch": 0.9491,
+        "detail": 0.5445,
+        "detailRaw": 0.5966,
+        "detailAdded": 0.1042,
+        "bands": 1
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 2,
+          "y": 6,
+          "w": 158,
+          "h": 34
+        },
+        "build": {
+          "x": 0,
+          "y": 6,
+          "w": 149,
+          "h": 34
+        }
+      }
+    },
+    {
+      "id": "overlay-bar",
+      "x": 0.8155,
+      "y": 0.9229,
+      "w": 0.1548,
+      "h": 0.012,
+      "kind": "control",
+      "score": {
+        "overall": 0.8815,
+        "structure": 0.9392,
+        "color": 0.965,
+        "colorIntersection": 0.9407,
+        "paletteMatch": 0.978,
+        "detail": 0.6054,
+        "detailRaw": 0.6054,
+        "detailAdded": 0,
+        "bands": 1
+      },
+      "verdict": "match",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 18,
+          "w": 206,
+          "h": 11
+        },
+        "build": {
+          "x": 0,
+          "y": 18,
+          "w": 8,
+          "h": 10
+        }
+      }
+    }
+  ],
+  "files": {
+    "sideBySide": "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/side-by-side.png",
+    "heatmap": "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/heatmap.png",
+    "regionFiles": [
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/topbar.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/wordmark.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/id-model.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/id-runtime.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/id-precision.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/id-input.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/twin-pill.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/feed.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/tag-bottle-a.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/tag-bottle-b.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/tag-laptop.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/tag-cup.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/tag-scissors.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/counts-card.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/counts-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/counts-title.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/count-1.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/count-2.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/count-3.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/count-4.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/pipeline-card.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/stage-inference-cell.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/capture-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/capture-label.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/capture-value.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/capture-bar.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/letterbox-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/letterbox-label.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/letterbox-value.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/letterbox-bar.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/inference-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/inference-label.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/inference-value.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/inference-bar.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/decode-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/decode-label.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/decode-value.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/decode-bar.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/overlay-rule.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/overlay-label.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/overlay-value.png",
+      "/Users/dyada/Desktop/Github/on-device-optimization/.impeccable/review/diff/hero/regions/overlay-bar.png"
+    ]
+  }
+}

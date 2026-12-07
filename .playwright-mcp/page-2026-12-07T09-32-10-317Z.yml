@@ -1,0 +1,268 @@
+- generic [ref=f13e2]:
+  - banner [ref=f13e3]:
+    - heading "PocketVision" [level=1] [ref=f13e4]
+    - list "Running configuration" [ref=f13e141]:
+      - listitem [ref=f13e142]: yolo26n
+      - listitem [ref=f13e143]: LiteRT
+      - listitem [ref=f13e144]: int8
+      - listitem [ref=f13e145]: 640 x 640
+    - status "Desktop twin, sample image" [ref=f13e6]: Desktop twin
+  - main [ref=f13e8]:
+    - generic [ref=f13e9]:
+      - figure "Camera feed" [ref=f13e10]:
+        - generic:
+          - generic: laptop 0.95
+          - generic: cup 0.90
+          - generic: scissors 0.87
+          - generic: cup 0.76
+          - generic: bottle 0.69
+          - generic: bottle 0.63
+          - generic: dining table 0.57
+          - generic: knife 0.25
+        - generic [ref=f13e13]: "Camera feed: laptop, cup, scissors, cup, bottle, bottle, dining table, knife"
+      - region "Counts" [ref=f13e14]:
+        - heading "Counts" [level=2] [ref=f13e15]
+        - generic [ref=f13e16]:
+          - list [ref=f13e146]:
+            - listitem [ref=f13e147]:
+              - generic [ref=f13e148]: "2"
+              - generic [ref=f13e149]: bottle
+            - listitem [ref=f13e150]:
+              - generic [ref=f13e151]: "2"
+              - generic [ref=f13e152]: cup
+            - listitem [ref=f13e153]:
+              - generic [ref=f13e154]: "1"
+              - generic [ref=f13e155]: dining table
+            - listitem [ref=f13e156]:
+              - generic [ref=f13e157]: "1"
+              - generic [ref=f13e158]: knife
+          - paragraph [ref=f13e159]: and 2 more classes
+    - list "Frame pipeline" [ref=f13e19]:
+      - listitem [ref=f13e20]:
+        - generic [ref=f13e21]: Capture
+        - generic [ref=f13e22]: 68.4 ms
+        - meter "Capture share of frame time" [ref=f13e23]
+      - listitem [ref=f13e24]:
+        - generic [ref=f13e25]: Letterbox
+        - generic [ref=f13e26]: 16.4 ms
+        - meter "Letterbox share of frame time" [ref=f13e27]
+      - listitem [ref=f13e28]:
+        - generic [ref=f13e29]: Inference
+        - generic [ref=f13e30]: 132 ms
+        - meter "Inference share of frame time" [ref=f13e31]
+      - listitem [ref=f13e32]:
+        - generic [ref=f13e33]: Decode
+        - generic [ref=f13e34]: 33.8 ms
+        - meter "Decode share of frame time" [ref=f13e35]
+      - listitem [ref=f13e36]:
+        - generic [ref=f13e37]: Overlay
+        - generic [ref=f13e38]: 1.4 ms
+        - meter "Overlay share of frame time" [ref=f13e39]
+    - generic [ref=f13e40]:
+      - generic [ref=f13e41]:
+        - button "Start camera" [ref=f13e42] [cursor=pointer]
+        - button "Freeze frame" [disabled] [ref=f13e43]
+        - button "Save annotated frame" [ref=f13e44] [cursor=pointer]
+      - generic [ref=f13e45]:
+        - generic [ref=f13e46]:
+          - text: Confidence
+          - status "Confidence 0.25" [ref=f13e47]: "0.25"
+        - slider [ref=f13e48]: "0.25"
+      - generic [ref=f13e49]:
+        - generic [ref=f13e50]: Model variant
+        - combobox "Model variant" [ref=f13e51]:
+          - option "yolo26n_640_fp16.tflite"
+          - option "yolo26n_640_fp32.tflite"
+          - option "yolo26n_640_int8.tflite" [selected]
+    - group "Classes shown" [ref=f13e165]:
+      - button "bottle" [pressed] [ref=f13e166] [cursor=pointer]
+      - button "cup" [pressed] [ref=f13e167] [cursor=pointer]
+      - button "dining table" [pressed] [ref=f13e168] [cursor=pointer]
+      - button "knife" [pressed] [ref=f13e169] [cursor=pointer]
+      - button "laptop" [pressed] [ref=f13e170] [cursor=pointer]
+      - button "scissors" [pressed] [ref=f13e171] [cursor=pointer]
+    - generic [ref=f13e52]:
+      - region "Variants" [ref=f13e53]:
+        - heading "Variants" [level=2] [ref=f13e54]
+        - paragraph [ref=f13e55]: One checkpoint, exported at each precision. Accuracy is scored on the same frozen 500-image COCO split for every variant, so the trade-off against size is like for like.
+        - table [ref=f13e58]:
+          - rowgroup [ref=f13e59]:
+            - row [ref=f13e60]:
+              - columnheader "Variant" [ref=f13e61]
+              - columnheader "Precision" [ref=f13e62]
+              - columnheader "Input" [ref=f13e63]
+              - columnheader "File size" [ref=f13e64]
+              - columnheader "mAP50" [ref=f13e65]
+              - columnheader "mAP50-95" [ref=f13e66]
+          - rowgroup [ref=f13e67]:
+            - row [ref=f13e172]:
+              - rowheader "yolo26n_640_fp16.tflite" [ref=f13e173]
+              - cell "FP16" [ref=f13e174]
+              - cell "1 x 3 x 640 x 640 float32" [ref=f13e175]
+              - cell "5.20 MB" [ref=f13e176]
+              - cell "0.582" [ref=f13e177]
+              - cell "0.417" [ref=f13e178]
+            - row [ref=f13e179]:
+              - rowheader "yolo26n_640_fp32.tflite" [ref=f13e180]
+              - cell "FP32" [ref=f13e181]
+              - cell "1 x 3 x 640 x 640 float32" [ref=f13e182]
+              - cell "9.97 MB" [ref=f13e183]
+              - cell "0.582" [ref=f13e184]
+              - cell "0.417" [ref=f13e185]
+            - row [ref=f13e186]:
+              - rowheader "yolo26n_640_int8.tflite (running)" [ref=f13e187]
+              - cell "INT8" [ref=f13e188]
+              - cell "1 x 3 x 640 x 640 float32" [ref=f13e189]
+              - cell "3.06 MB" [ref=f13e190]
+              - cell "0.574" [ref=f13e191]
+              - cell "0.411" [ref=f13e192]
+      - region "Latency records" [ref=f13e70]:
+        - heading "Latency records" [level=2] [ref=f13e71]
+        - paragraph [ref=f13e72]: Twin and device never share a table. The first panel is this machine; the second is filled only by runs recorded on the phone itself.
+        - generic [ref=f13e73]:
+          - generic [ref=f13e74]:
+            - generic [ref=f13e75]:
+              - heading "Desktop twin" [level=3] [ref=f13e76]
+              - button "Run twin benchmark" [ref=f13e77] [cursor=pointer]
+            - table "Model-only latency on this development machine. Not a device result." [ref=f13e79]:
+              - caption [ref=f13e80]: Model-only latency on this development machine. Not a device result.
+              - rowgroup [ref=f13e81]:
+                - row [ref=f13e82]:
+                  - columnheader "Variant" [ref=f13e83]
+                  - columnheader "Runtime" [ref=f13e84]
+                  - columnheader "Median" [ref=f13e85]
+                  - columnheader "p95" [ref=f13e86]
+                  - columnheader "FPS" [ref=f13e87]
+                  - columnheader "Runs" [ref=f13e88]
+                  - columnheader "Recorded" [ref=f13e89]
+              - rowgroup [ref=f13e193]:
+                - row [ref=f13e194]:
+                  - rowheader "yolo26n_640_fp16.tflite" [ref=f13e195]
+                  - cell "not yet measured" [ref=f13e196]
+                  - cell "not yet measured" [ref=f13e197]
+                  - cell "not yet measured" [ref=f13e198]
+                  - cell "not yet measured" [ref=f13e199]
+                  - cell "not yet measured" [ref=f13e200]
+                  - cell "not yet measured" [ref=f13e201]
+                - row [ref=f13e202]:
+                  - rowheader "yolo26n_640_fp32.tflite" [ref=f13e203]
+                  - cell "not yet measured" [ref=f13e204]
+                  - cell "not yet measured" [ref=f13e205]
+                  - cell "not yet measured" [ref=f13e206]
+                  - cell "not yet measured" [ref=f13e207]
+                  - cell "not yet measured" [ref=f13e208]
+                  - cell "not yet measured" [ref=f13e209]
+                - row [ref=f13e210]:
+                  - rowheader "yolo26n_640_int8.tflite" [ref=f13e211]
+                  - cell "litert 2.4.1, CPU (XNNPACK)" [ref=f13e212]
+                  - cell "61.2 ms" [ref=f13e213]
+                  - cell "147 ms" [ref=f13e214]
+                  - cell "12.8" [ref=f13e215]
+                  - cell "100 after 20 warm-up" [ref=f13e216]
+                  - cell "2026-12-07 09:26 UTC" [ref=f13e217]
+          - generic [ref=f13e90]:
+            - heading "Device record" [level=3] [ref=f13e92]
+            - table "Model-only latency recorded on a named target device." [ref=f13e94]:
+              - caption [ref=f13e95]: Model-only latency recorded on a named target device.
+              - rowgroup [ref=f13e96]:
+                - row [ref=f13e97]:
+                  - columnheader "Variant" [ref=f13e98]
+                  - columnheader "Device and runtime" [ref=f13e99]
+                  - columnheader "Median" [ref=f13e100]
+                  - columnheader "p95" [ref=f13e101]
+                  - columnheader "FPS" [ref=f13e102]
+                  - columnheader "Runs" [ref=f13e103]
+                  - columnheader "Recorded" [ref=f13e104]
+              - rowgroup [ref=f13e218]:
+                - row [ref=f13e219]:
+                  - rowheader "yolo26n_640_fp16.tflite" [ref=f13e220]
+                  - cell "not yet measured" [ref=f13e221]
+                  - cell "not yet measured" [ref=f13e222]
+                  - cell "not yet measured" [ref=f13e223]
+                  - cell "not yet measured" [ref=f13e224]
+                  - cell "not yet measured" [ref=f13e225]
+                  - cell "not yet measured" [ref=f13e226]
+                - row [ref=f13e227]:
+                  - rowheader "yolo26n_640_fp32.tflite" [ref=f13e228]
+                  - cell "not yet measured" [ref=f13e229]
+                  - cell "not yet measured" [ref=f13e230]
+                  - cell "not yet measured" [ref=f13e231]
+                  - cell "not yet measured" [ref=f13e232]
+                  - cell "not yet measured" [ref=f13e233]
+                  - cell "not yet measured" [ref=f13e234]
+                - row [ref=f13e235]:
+                  - rowheader "yolo26n_640_int8.tflite" [ref=f13e236]
+                  - cell "not yet measured" [ref=f13e237]
+                  - cell "not yet measured" [ref=f13e238]
+                  - cell "not yet measured" [ref=f13e239]
+                  - cell "not yet measured" [ref=f13e240]
+                  - cell "not yet measured" [ref=f13e241]
+                  - cell "not yet measured" [ref=f13e242]
+      - region "Model" [ref=f13e105]:
+        - heading "Model" [level=2] [ref=f13e106]
+        - generic [ref=f13e107]:
+          - generic [ref=f13e243]:
+            - term [ref=f13e244]: Name
+            - definition [ref=f13e245]: yolo26n
+            - term [ref=f13e246]: Version
+            - definition [ref=f13e247]: yolo26n-coco-9b09cc8b
+            - term [ref=f13e248]: Artifact
+            - definition [ref=f13e249]: yolo26n_640_int8.tflite
+            - term [ref=f13e250]: Precision
+            - definition [ref=f13e251]: INT8
+            - term [ref=f13e252]: Input
+            - definition [ref=f13e253]: 1 x 3 x 640 x 640, NCHW, float32
+            - term [ref=f13e254]: File size
+            - definition [ref=f13e255]: 3.06 MB
+            - term [ref=f13e256]: SHA-256
+            - definition [ref=f13e257]: a48625c9e2339b186875aab677b37ba457146ef557dd7f0ab08ac64e72259095
+            - term [ref=f13e258]: Classes
+            - definition [ref=f13e259]: "80"
+            - term [ref=f13e260]: Licence
+            - definition [ref=f13e261]: AGPL-3.0 (Ultralytics YOLO, COCO-pretrained). Review before redistributing weights.
+          - generic [ref=f13e262]:
+            - term [ref=f13e263]: Runtime
+            - definition [ref=f13e264]: litert 2.4.1
+            - term [ref=f13e265]: Delegate
+            - definition [ref=f13e266]: CPU (XNNPACK)
+            - term [ref=f13e267]: Threads
+            - definition [ref=f13e268]: "4"
+            - term [ref=f13e269]: Host
+            - definition [ref=f13e270]: MacBook Pro 13-inch 2020, Intel Core i5-1038NG7 (Docker Desktop, 4 vCPU, 10 GB)
+            - term [ref=f13e271]: Exported with
+            - definition [ref=f13e272]: ai-edge-litert 2.3.0, ai-edge-quantizer 0.10.1, litert-torch 0.10.0, ncnn 1.0.20261020, onnx 1.23.2, onnxruntime 1.32.0, onnxslim 0.1.99, pnnx 20261020, torch 2.14.1+cpu, ultralytics 8.4.228
+            - term [ref=f13e273]: Calibration
+            - definition [ref=f13e274]: coco_calib300 (COCO val2017 subset, disjoint from eval)
+      - region "Session" [ref=f13e112]:
+        - heading "Session" [level=2] [ref=f13e113]
+        - generic [ref=f13e115]:
+          - term [ref=f13e116]: Frames processed
+          - definition [ref=f13e117]: "1"
+          - term [ref=f13e118]: Elapsed
+          - definition [ref=f13e119]: 0 s
+          - term [ref=f13e120]: Inference, median
+          - definition [ref=f13e121]: 132 ms (this session, twin)
+          - term [ref=f13e122]: Inference, p95
+          - definition [ref=f13e123]: 132 ms (this session, twin)
+          - term [ref=f13e124]: Peak count per class
+          - definition [ref=f13e125]: 2 bottle, 2 cup, 1 dining table, 1 knife, 1 laptop, 1 scissors
+          - term [ref=f13e126]: Twin transport
+          - definition [ref=f13e127]: 28.0 ms browser to container, last frame
+          - term [ref=f13e128]: Model version
+          - definition [ref=f13e129]: yolo26n-coco-9b09cc8b
+      - region "How this is measured" [ref=f13e130]:
+        - heading "How this is measured" [level=2] [ref=f13e131]
+        - generic [ref=f13e132]:
+          - paragraph [ref=f13e133]:
+            - strong [ref=f13e134]: Capture
+            - text: is the browser grabbing the frame and encoding it, plus the backend decoding it.
+            - strong [ref=f13e135]: Letterbox
+            - text: is resizing and padding to the model input and building the tensor.
+            - strong [ref=f13e136]: Inference
+            - text: is the LiteRT interpreter call alone.
+            - strong [ref=f13e137]: Decode
+            - text: turns the output tensor into boxes in frame pixels.
+            - strong [ref=f13e138]: Overlay
+            - text: is the time from the answer arriving to the boxes being painted.
+          - paragraph [ref=f13e139]: The strip shows the last frame. The twin sends frames from the browser to a container, which the phone does not do; that hop is reported separately under Session and is not part of the pipeline.
+          - paragraph [ref=f13e140]: This page runs the same .tflite files the Android app loads, on a development machine. Its numbers describe this machine. Device numbers come only from benchmark records written by the app on the phone, and read "not yet measured" until such a record exists.

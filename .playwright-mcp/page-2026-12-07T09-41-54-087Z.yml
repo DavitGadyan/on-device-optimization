@@ -1,0 +1,137 @@
+- generic [ref=f15e2]:
+  - banner [ref=f15e3]:
+    - heading "PocketVision" [level=1] [ref=f15e4]
+    - status "Desktop twin, connecting" [ref=f15e6]: Twin · connecting
+  - main [ref=f15e8]:
+    - generic [ref=f15e9]:
+      - figure "Camera feed" [ref=f15e10]:
+        - status [ref=f15e14]:
+          - strong [ref=f15e15]: Connecting to the twin backend
+        - generic [ref=f15e16]: "Camera feed: no detections"
+      - region "Counts" [ref=f15e17]:
+        - heading "Counts" [level=2] [ref=f15e18]
+        - paragraph [ref=f15e20]: Counts appear once the first frame has been processed.
+    - list "Frame pipeline" [ref=f15e22]:
+      - listitem [ref=f15e23]:
+        - generic [ref=f15e24]: Capture
+        - generic [ref=f15e25]: waiting for a frame
+        - meter "Capture share of frame time" [ref=f15e26]
+      - listitem [ref=f15e27]:
+        - generic [ref=f15e28]: Letterbox
+        - generic [ref=f15e29]: waiting for a frame
+        - meter "Letterbox share of frame time" [ref=f15e30]
+      - listitem [ref=f15e31]:
+        - generic [ref=f15e32]: Inference
+        - generic [ref=f15e33]: waiting for a frame
+        - meter "Inference share of frame time" [ref=f15e34]
+      - listitem [ref=f15e35]:
+        - generic [ref=f15e36]: Decode
+        - generic [ref=f15e37]: waiting for a frame
+        - meter "Decode share of frame time" [ref=f15e38]
+      - listitem [ref=f15e39]:
+        - generic [ref=f15e40]: Overlay
+        - generic [ref=f15e41]: waiting for a frame
+        - meter "Overlay share of frame time" [ref=f15e42]
+    - generic [ref=f15e43]:
+      - generic [ref=f15e44]:
+        - button "Start camera" [disabled] [ref=f15e45]
+        - button "Freeze frame" [disabled] [ref=f15e46]
+        - button "Save annotated frame" [disabled] [ref=f15e47]
+      - generic [ref=f15e48]:
+        - generic [ref=f15e49]:
+          - text: Confidence
+          - status "Confidence 0.25" [ref=f15e50]: "0.25"
+        - slider [ref=f15e51]: "0.25"
+      - generic [ref=f15e52]:
+        - generic [ref=f15e53]: Model variant
+        - combobox "Model variant" [disabled] [ref=f15e54]
+    - generic [ref=f15e55]:
+      - region "Variants" [ref=f15e56]:
+        - heading "Variants" [level=2] [ref=f15e57]
+        - paragraph [ref=f15e58]: One checkpoint, exported at each precision. Accuracy is scored on the same frozen 500-image COCO split for every variant, so the trade-off against size is like for like.
+        - table [ref=f15e61]:
+          - rowgroup [ref=f15e62]:
+            - row [ref=f15e63]:
+              - columnheader "Variant" [ref=f15e64]
+              - columnheader "Precision" [ref=f15e65]
+              - columnheader "Input" [ref=f15e66]
+              - columnheader "File size" [ref=f15e67]
+              - columnheader "mAP50" [ref=f15e68]
+              - columnheader "mAP50-95" [ref=f15e69]
+          - rowgroup [ref=f15e70]:
+            - row [ref=f15e71]:
+              - cell "No exported models yet. Run scripts/export_models.sh." [ref=f15e72]
+      - region "Latency records" [ref=f15e73]:
+        - heading "Latency records" [level=2] [ref=f15e74]
+        - paragraph [ref=f15e75]: Twin and device never share a table. The first panel is this machine; the second is filled only by runs recorded on the phone itself.
+        - generic [ref=f15e76]:
+          - generic [ref=f15e77]:
+            - generic [ref=f15e78]:
+              - heading "Desktop twin" [level=3] [ref=f15e79]
+              - button "Run twin benchmark" [disabled] [ref=f15e80]
+            - paragraph [ref=f15e81]: Model-only latency on this development machine. Not a device result.
+            - generic:
+              - table:
+                - rowgroup [ref=f15e82]:
+                  - row [ref=f15e83]:
+                    - columnheader "Variant" [ref=f15e84]
+                    - columnheader "Runtime" [ref=f15e85]
+                    - columnheader "Median" [ref=f15e86]
+                    - columnheader "p95" [ref=f15e87]
+                    - columnheader "FPS" [ref=f15e88]
+                    - columnheader "Runs" [ref=f15e89]
+                    - columnheader "Recorded" [ref=f15e90]
+                - rowgroup
+          - generic [ref=f15e91]:
+            - heading "Device record" [level=3] [ref=f15e93]
+            - paragraph [ref=f15e94]: Model-only latency recorded on a named target device.
+            - generic:
+              - table:
+                - rowgroup [ref=f15e95]:
+                  - row [ref=f15e96]:
+                    - columnheader "Variant" [ref=f15e97]
+                    - columnheader "Device and runtime" [ref=f15e98]
+                    - columnheader "Median" [ref=f15e99]
+                    - columnheader "p95" [ref=f15e100]
+                    - columnheader "FPS" [ref=f15e101]
+                    - columnheader "Runs" [ref=f15e102]
+                    - columnheader "Recorded" [ref=f15e103]
+                - rowgroup
+      - region "Model" [ref=f15e104]:
+        - heading "Model" [level=2] [ref=f15e105]
+        - generic [ref=f15e106]:
+          - paragraph [ref=f15e108]: No model is loaded.
+          - paragraph [ref=f15e110]: Runtime details appear once a model is loaded.
+      - region "Session" [ref=f15e111]:
+        - heading "Session" [level=2] [ref=f15e112]
+        - generic [ref=f15e114]:
+          - term [ref=f15e115]: Frames processed
+          - definition [ref=f15e116]: "0"
+          - term [ref=f15e117]: Elapsed
+          - definition [ref=f15e118]: no frames yet
+          - term [ref=f15e119]: Inference, median
+          - definition [ref=f15e120]: not yet measured
+          - term [ref=f15e121]: Inference, p95
+          - definition [ref=f15e122]: not yet measured
+          - term [ref=f15e123]: Peak count per class
+          - definition [ref=f15e124]: nothing counted yet
+          - term [ref=f15e125]: Twin transport
+          - definition [ref=f15e126]: not yet measured
+          - term [ref=f15e127]: Model version
+          - definition [ref=f15e128]: none loaded
+      - region "How this is measured" [ref=f15e129]:
+        - heading "How this is measured" [level=2] [ref=f15e130]
+        - generic [ref=f15e131]:
+          - paragraph [ref=f15e132]:
+            - strong [ref=f15e133]: Capture
+            - text: is the browser grabbing the frame and encoding it, plus the backend decoding it.
+            - strong [ref=f15e134]: Letterbox
+            - text: is resizing and padding to the model input and building the tensor.
+            - strong [ref=f15e135]: Inference
+            - text: is the LiteRT interpreter call alone.
+            - strong [ref=f15e136]: Decode
+            - text: turns the output tensor into boxes in frame pixels.
+            - strong [ref=f15e137]: Overlay
+            - text: is the time from the answer arriving to the boxes being painted.
+          - paragraph [ref=f15e138]: The strip shows the last frame. The twin sends frames from the browser to a container, which the phone does not do; that hop is reported separately under Session and is not part of the pipeline.
+          - paragraph [ref=f15e139]: This page runs the same .tflite files the Android app loads, on a development machine. Its numbers describe this machine. Device numbers come only from benchmark records written by the app on the phone, and read "not yet measured" until such a record exists.
