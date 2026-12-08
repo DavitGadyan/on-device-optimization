@@ -1,0 +1,42 @@
+/* AeroScan ground station: the map is the subject; downlink and telemetry beside it; the frame journey below. */
+.as-stage { display: grid; grid-template-columns: minmax(0, 840fr) minmax(0, 440fr); gap: 1.4375rem; padding: 1.25rem var(--gutter) 0; }
+.as-mapwrap, .as-side, .as-sections > section, .as-panel { min-width: 0; }
+.as-mapwrap { padding: 1rem 1rem 0.75rem; border-radius: var(--radius-media); background: var(--ink-800); color: var(--paper-0); }
+.as-mapwrap > .ek-title { margin-bottom: 0.75rem; }
+.as-map { display: block; width: 100%; height: auto; max-height: min(27rem, 50vh); border-radius: 0.5rem; background: var(--ink-900); }
+.as-map--empty { aspect-ratio: 4 / 3; display: grid; place-items: center; color: var(--text-on-dark-muted); }
+.as-plan { fill: none; stroke: rgba(255, 255, 255, 0.75); stroke-width: 2.5; stroke-dasharray: 6 8; }
+.as-track { fill: none; stroke: var(--paper-0); stroke-width: 4; stroke-linejoin: round; }
+.as-pin { fill: var(--paper-0); stroke: var(--ink-900); stroke-width: 2.5; }
+.as-pin[data-cls="person"] { fill: var(--ink-900); stroke: var(--paper-0); stroke-width: 3; }
+.as-home { fill: none; stroke: var(--paper-0); stroke-width: 3; }
+.as-drone { fill: var(--paper-0); stroke: var(--ink-900); stroke-width: 2; }
+.as-legend { margin-top: 0.625rem; color: var(--text-on-dark-muted); font-size: var(--fs-12); }
+.as-key { display: inline-block; width: 1.25rem; height: 0; margin: 0 0.25rem 0.2rem 0.5rem; vertical-align: middle; border-top: 3px dashed var(--paper-0); }
+.as-key--track { border-top: 4px solid var(--paper-0); }
+.as-key--pin { width: 0.625rem; height: 0.625rem; border: 2px solid var(--ink-900); border-radius: 50%; background: var(--paper-0); box-shadow: 0 0 0 1px var(--paper-0); }
+.as-key--person { background: var(--ink-900); border-color: var(--paper-0); }
+.as-side { display: grid; gap: 1.4375rem; align-content: start; }
+.as-cam { position: relative; width: 100%; border-radius: var(--radius-media); overflow: hidden; background: var(--ink-900); }
+.as-cam > .ek-feed { position: absolute; inset: 0; border-radius: 0; }
+.as-cam img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.as-msg { color: var(--paper-0); text-align: center; }
+.as-msg p { color: var(--ink-200); font-size: var(--fs-13); }
+.as-card { padding: 1.25rem 1.5rem 1.5rem; }
+.as-tel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); margin: var(--space-4) 0; }
+.as-tel dt { color: var(--text-muted); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--track-label); text-transform: uppercase; }
+.as-tel dd { margin-top: 0.25rem; font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.as-tel dd .ek-notmeasured, .as-small { font-size: var(--fs-15) !important; font-weight: 600; }
+.as-switches { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
+.as-muted { color: var(--text-muted); font-size: var(--fs-13); }
+.as-mapcol { min-width: 0; }
+.as-strip { padding: 1rem 0 0; } /* under the map, in its column: inside the first viewport */
+.as-strip > .as-muted { margin-bottom: var(--space-3); }
+.as-sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); max-width: 84rem; padding: var(--space-8) var(--gutter) 6rem; }
+.as-sections > section > .ek-title { margin-bottom: var(--space-6); }
+.as-lead { max-width: 72ch; margin: calc(var(--space-6) * -0.5) 0 var(--space-6); color: var(--ink-500); }
+.as-panel { padding: var(--space-6); }
+.as-crop { width: 4.5rem; height: 3rem; object-fit: cover; border-radius: 0.25rem; display: block; }
+.as-prose { display: grid; gap: var(--space-4); max-width: 70ch; color: var(--ink-500); }
+@media (max-width: 1100px) { .as-stage { grid-template-columns: minmax(0, 1fr); } .as-side { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .as-side { grid-template-columns: minmax(0, 1fr); } .as-tel { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

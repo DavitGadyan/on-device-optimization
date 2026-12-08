@@ -1,0 +1,356 @@
+{
+ "note": "Fixed RAG evaluation set over localpilot/corpus/manuals. Gold page = the page that holds the answer.",
+ "items": [
+  {
+   "id": "q01",
+   "question": "What oil goes in the CV-200 gearbox and how much?",
+   "doc": "cv200-conveyor",
+   "page": 2,
+   "must_contain": [
+    "VG 220",
+    "1.8"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q02",
+   "question": "How often do I grease the conveyor pulley bearings?",
+   "doc": "cv200-conveyor",
+   "page": 6,
+   "must_contain": [
+    "250"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q03",
+   "question": "What does fault F12 on the conveyor mean?",
+   "doc": "cv200-conveyor",
+   "page": 7,
+   "must_contain": [
+    "slip"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q04",
+   "question": "How do I fix the conveyor belt drifting to one side?",
+   "doc": "cv200-conveyor",
+   "page": 4,
+   "must_contain": [
+    "tail pulley"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q05",
+   "question": "How much deflection should the conveyor belt have?",
+   "doc": "cv200-conveyor",
+   "page": 5,
+   "must_contain": [
+    "15",
+    "20"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q06",
+   "question": "Which switch isolates the conveyor before maintenance?",
+   "doc": "cv200-conveyor",
+   "page": 1,
+   "must_contain": [
+    "Q1"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q07",
+   "question": "What is the maximum belt speed of the CV-200?",
+   "doc": "cv200-conveyor",
+   "page": 2,
+   "must_contain": [
+    "1.2"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q08",
+   "question": "Conveyor shows F03, what should I do?",
+   "doc": "cv200-conveyor",
+   "page": 7,
+   "must_contain": [
+    "30 minutes"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q09",
+   "question": "What is the part number of the tail pulley bearing?",
+   "doc": "cv200-conveyor",
+   "page": 8,
+   "must_contain": [
+    "CV2-BRG-6206"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q10",
+   "question": "What daily checks are needed on the conveyor?",
+   "doc": "cv200-conveyor",
+   "page": 3,
+   "must_contain": [
+    "pull cord"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q11",
+   "question": "How long does a standard charge take on the CS-40?",
+   "doc": "cs40-charger",
+   "page": 3,
+   "must_contain": [
+    "8 hours"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q12",
+   "question": "What does E2 mean on the charging station?",
+   "doc": "cs40-charger",
+   "page": 4,
+   "must_contain": [
+    "50"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q13",
+   "question": "When should I top up battery electrolyte?",
+   "doc": "cs40-charger",
+   "page": 5,
+   "must_contain": [
+    "after charging"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q14",
+   "question": "What water should be used for forklift batteries?",
+   "doc": "cs40-charger",
+   "page": 5,
+   "must_contain": [
+    "demineralised"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q15",
+   "question": "How often should equalise mode run?",
+   "doc": "cs40-charger",
+   "page": 3,
+   "must_contain": [
+    "once a week"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q16",
+   "question": "What PPE is needed to check electrolyte?",
+   "doc": "cs40-charger",
+   "page": 1,
+   "must_contain": [
+    "face shield"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q17",
+   "question": "What does E4 on the charger mean?",
+   "doc": "cs40-charger",
+   "page": 4,
+   "must_contain": [
+    "12 hours"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q18",
+   "question": "What voltage battery does the CS-40 charge?",
+   "doc": "cs40-charger",
+   "page": 4,
+   "must_contain": [
+    "48"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q19",
+   "question": "How do I safely disconnect a battery that is charging?",
+   "doc": "cs40-charger",
+   "page": 2,
+   "must_contain": [
+    "STOP"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q20",
+   "question": "How often should the charger insulation be tested?",
+   "doc": "cs40-charger",
+   "page": 6,
+   "must_contain": [
+    "once a year"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q21",
+   "question": "When do I replace the AC-75 oil separator element?",
+   "doc": "ac75-compressor",
+   "page": 3,
+   "must_contain": [
+    "4,000"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q22",
+   "question": "What causes alarm A1 on the compressor?",
+   "doc": "ac75-compressor",
+   "page": 4,
+   "must_contain": [
+    "105"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q23",
+   "question": "How much oil does the AC-75 hold?",
+   "doc": "ac75-compressor",
+   "page": 2,
+   "must_contain": [
+    "38"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q24",
+   "question": "What must the gauge read before removing compressor covers?",
+   "doc": "ac75-compressor",
+   "page": 1,
+   "must_contain": [
+    "0 bar"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q25",
+   "question": "How often should the compressor cooler be cleaned?",
+   "doc": "ac75-compressor",
+   "page": 6,
+   "must_contain": [
+    "500"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q26",
+   "question": "Where should compressor condensate go?",
+   "doc": "ac75-compressor",
+   "page": 5,
+   "must_contain": [
+    "oil-water separator"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q27",
+   "question": "What does alarm A4 mean?",
+   "doc": "ac75-compressor",
+   "page": 4,
+   "must_contain": [
+    "phase"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q28",
+   "question": "What is the free air delivery of the AC-75?",
+   "doc": "ac75-compressor",
+   "page": 2,
+   "must_contain": [
+    "12.1"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q29",
+   "question": "Which filters are replaced every 2,000 hours on the compressor?",
+   "doc": "ac75-compressor",
+   "page": 3,
+   "must_contain": [
+    "oil filter",
+    "air filter"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "q30",
+   "question": "How often does the receiver auto drain open?",
+   "doc": "ac75-compressor",
+   "page": 5,
+   "must_contain": [
+    "4 minutes"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "u01",
+   "question": "What is the warranty period of the CV-200 conveyor?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  },
+  {
+   "id": "u02",
+   "question": "Who manufactures the CS-40 charging station?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  },
+  {
+   "id": "u03",
+   "question": "What is the price of a replacement conveyor belt?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  },
+  {
+   "id": "u04",
+   "question": "How do I calibrate the AC-75 pressure sensor?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  },
+  {
+   "id": "u05",
+   "question": "What torque should the forklift wheel nuts have?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  },
+  {
+   "id": "u06",
+   "question": "What is the phone number for technical support?",
+   "doc": null,
+   "page": null,
+   "must_contain": [],
+   "answerable": false
+  }
+ ]
+}

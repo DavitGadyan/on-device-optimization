@@ -1,0 +1,230 @@
+{
+ "dataset": "LibriSpeech test-clean, https://www.openslr.org/12 (CC BY 4.0)",
+ "utterances": 100,
+ "audio_s": 678.5,
+ "threads": 2,
+ "results": {
+  "fp32": {
+   "clean": {
+    "wer": 0.0506,
+    "rtf_median": 0.2522,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts affected Hester Prin less with hope than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm and whirlwind."
+     }
+    ],
+    "timings_median_ms": {
+     "features": 49.3,
+     "encoder": 381.9,
+     "decoder": 1052.4
+    }
+   },
+   "white_10db": {
+    "wer": 0.1188,
+    "rtf_median": 0.2602,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts affected Hester Prin less with hope than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm and whirlwind."
+     }
+    ]
+   },
+   "babble_5db": {
+    "wer": 0.4869,
+    "rtf_median": 0.25,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts have affected Hester Prin less with holy than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm black or white."
+     }
+    ]
+   },
+   "streaming": {
+    "chunk160ms_vadon": {
+     "wer": 0.0498,
+     "first_partial_compute_ms_median": 663.9,
+     "final_compute_ms_median": 1233.9,
+     "final_compute_ms_p95": 3101.1,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 1.0962,
+     "rtf_as_recorded": 0.9426
+    },
+    "chunk320ms_vadon": {
+     "wer": 0.0498,
+     "first_partial_compute_ms_median": 645.3,
+     "final_compute_ms_median": 1386.8,
+     "final_compute_ms_p95": 2744.9,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 1.031,
+     "rtf_as_recorded": 0.8865
+    },
+    "chunk320ms_vadoff": {
+     "wer": 0.0498,
+     "first_partial_compute_ms_median": 530.9,
+     "final_compute_ms_median": 2771.8,
+     "final_compute_ms_p95": 2806.4,
+     "vad_end_of_utterance_hangover_ms": null,
+     "rtf": 1.2437,
+     "rtf_as_recorded": 1.0694
+    },
+    "chunk640ms_vadon": {
+     "wer": 0.0498,
+     "first_partial_compute_ms_median": 666.8,
+     "final_compute_ms_median": 1624.6,
+     "final_compute_ms_p95": 3400.6,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 1.0728,
+     "rtf_as_recorded": 0.9225
+    }
+   },
+   "commands": {
+    "intent_accuracy": 1.0,
+    "commands": 24,
+    "no_action_on_other_speech": 1.0,
+    "other_utterances": 16,
+    "voices": [
+     "Daniel",
+     "Karen",
+     "Rishi",
+     "Samantha"
+    ]
+   }
+  },
+  "int8": {
+   "clean": {
+    "wer": 0.0554,
+    "rtf_median": 0.1668,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts affected Hester Prin less with hope than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence, might be prolific of the storm and whirlwind."
+     }
+    ],
+    "timings_median_ms": {
+     "features": 30.7,
+     "encoder": 317.3,
+     "decoder": 372.6
+    }
+   },
+   "white_10db": {
+    "wer": 0.1257,
+    "rtf_median": 0.1382,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts affected Hester Prin less with hope than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm and whirlwind."
+     }
+    ]
+   },
+   "babble_5db": {
+    "wer": 0.5168,
+    "rtf_median": 0.1386,
+    "examples": [
+     {
+      "ref": "WON'T YOU TELL DOUGLAS",
+      "hyp": "Won't you tell Douglas?"
+     },
+     {
+      "ref": "YET THESE THOUGHTS AFFECTED HESTER PRYNNE LESS WITH HOPE THAN APPREHENSION",
+      "hyp": "Yet these thoughts have affected Hester Prin less with holy than apprehension."
+     },
+     {
+      "ref": "THEY WERE NOW ILLUMINATED BY THE MORNING RADIANCE OF A YOUNG CHILD'S DISPOSITION BUT LATER IN THE DAY OF EARTHLY EXISTENCE MIGHT BE PROLIFIC OF THE STORM AND WHIRLWIND",
+      "hyp": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm black or white."
+     }
+    ]
+   },
+   "streaming": {
+    "chunk160ms_vadon": {
+     "wer": 0.0592,
+     "first_partial_compute_ms_median": 400.8,
+     "final_compute_ms_median": 678.5,
+     "final_compute_ms_p95": 1583.0,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 0.5929
+    },
+    "chunk320ms_vadon": {
+     "wer": 0.0592,
+     "first_partial_compute_ms_median": 415.1,
+     "final_compute_ms_median": 796.9,
+     "final_compute_ms_p95": 1513.8,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 0.5917
+    },
+    "chunk320ms_vadoff": {
+     "wer": 0.0498,
+     "first_partial_compute_ms_median": 373.1,
+     "final_compute_ms_median": 1603.6,
+     "final_compute_ms_p95": 1796.2,
+     "vad_end_of_utterance_hangover_ms": null,
+     "rtf": 0.6844
+    },
+    "chunk640ms_vadon": {
+     "wer": 0.0592,
+     "first_partial_compute_ms_median": 423.9,
+     "final_compute_ms_median": 869.1,
+     "final_compute_ms_p95": 2295.9,
+     "vad_end_of_utterance_hangover_ms": 320,
+     "rtf": 0.6277
+    }
+   },
+   "commands": {
+    "intent_accuracy": 1.0,
+    "commands": 24,
+    "no_action_on_other_speech": 1.0,
+    "other_utterances": 16,
+    "voices": [
+     "Daniel",
+     "Karen",
+     "Rishi",
+     "Samantha"
+    ]
+   }
+  }
+ },
+ "corrections": [
+  "FP32 streaming RTF (run of 2026-12-07 14:09 UTC): the run divided compute time by 214.1 s of audio (padding counted for 40 utterances); the 20 utterances played were 184.1 s. rtf = rtf_as_recorded x 214.1 / 184.1. Compute time is unchanged.",
+  "INT8 re-quantised to MatMul, Gemm and Gather only (Android ONNX Runtime has no ConvInteger kernel) and re-evaluated on 2026-12-07 16:08 UTC with no other load; the earlier INT8 results were removed."
+ ]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!-- RoboInspect work cell: a conveyor under an overhead camera, Panda base at the origin.
+     Camera pose and intrinsics here are the "factory" calibration; perception reads the same numbers from
+     camera_info and the calibrated extrinsic (sim/calibration.yaml). -->
+<sdf version="1.9">
+  <world name="cell">
+    <physics name="1ms" type="ignored"><max_step_size>0.004</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <scene><ambient>0.6 0.6 0.6 1</ambient><background>0.2 0.2 0.22 1</background><shadows>false</shadows></scene>
+    <light type="directional" name="sun"><pose>0 0 3 0 0 0</pose><diffuse>0.9 0.9 0.9 1</diffuse><direction>-0.3 0.2 -1</direction><cast_shadows>false</cast_shadows></light>
+
+    <model name="floor"><static>true</static><link name="l"><visual name="v"><geometry><plane><normal>0 0 1</normal><size>6 6</size></plane></geometry>
+      <material><ambient>0.35 0.35 0.37 1</ambient><diffuse>0.35 0.35 0.37 1</diffuse></material></visual></link></model>
+
+    <!-- Belt: top surface at z = 0.40 m, running along x from 0.15 to 0.85 m -->
+    <model name="conveyor"><static>true</static><pose>0.5 0 0.20 0 0 0</pose><link name="l">
+      <visual name="frame"><geometry><box><size>0.8 0.56 0.39</size></box></geometry><material><ambient>0.25 0.27 0.3 1</ambient><diffuse>0.25 0.27 0.3 1</diffuse></material></visual>
+      <visual name="belt"><pose>0 0 0.1975 0 0 0</pose><geometry><box><size>0.78 0.5 0.005</size></box></geometry><material><ambient>0.12 0.12 0.13 1</ambient><diffuse>0.12 0.12 0.13 1</diffuse></material></visual>
+      <collision name="c"><geometry><box><size>0.8 0.56 0.4</size></box></geometry></collision></link></model>
+
+    <!-- Overhead camera: 1.0 m above the belt, centred on it, optical axis straight down -->
+    <model name="overhead_camera"><static>true</static><pose>0.5 0 1.40 0 1.5707963 0</pose>
+      <link name="link"><sensor name="camera" type="camera">
+        <camera><horizontal_fov>1.0471976</horizontal_fov><image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>0.1</near><far>5</far></clip></camera>
+        <always_on>1</always_on><update_rate>5</update_rate><visualize>false</visualize><topic>camera</topic>
+      </sensor></link></model>
+  </world>
+</sdf>

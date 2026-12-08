@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T12:00:00Z",
+  "title": "Design System: Edge Showcase (@edge/ui-kit)",
+  "extensions": {
+    "colorMeta": {
+      "ink-900": { "role": "neutral", "displayName": "Ink", "canonical": "#212121", "cssName": "--ink-900 / --text", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-800": { "role": "neutral", "displayName": "Charcoal Bar", "canonical": "#2b2c2f", "cssName": "--ink-800 / --bar", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-700": { "role": "neutral", "displayName": "Device Charcoal", "canonical": "#313131", "cssName": "--ink-700", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-500": { "role": "neutral", "displayName": "Graphite", "canonical": "#4d4d4d", "cssName": "--ink-500", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-400": { "role": "neutral", "displayName": "Muted Ink", "canonical": "#6f6f6f", "cssName": "--ink-400 / --text-muted", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-300": { "role": "neutral", "displayName": "Ash", "canonical": "#999999", "cssName": "--ink-300", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-200": { "role": "neutral", "displayName": "Line Strong", "canonical": "#cfcfcf", "cssName": "--ink-200 / --line-strong", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "ink-100": { "role": "neutral", "displayName": "Line", "canonical": "#e6e6e6", "cssName": "--ink-100 / --line", "tonalRamp": ["#212121", "#2b2c2f", "#313131", "#4d4d4d", "#6f6f6f", "#999999", "#cfcfcf", "#e6e6e6"] },
+      "paper-0": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff", "cssName": "--paper-0 / --surface / --text-on-dark", "tonalRamp": ["#e6e6e6", "#f6f6f6", "#fafafa", "#ffffff"] },
+      "paper-50": { "role": "neutral", "displayName": "Paper Hover", "canonical": "#fafafa", "cssName": "--paper-50", "tonalRamp": ["#e6e6e6", "#f6f6f6", "#fafafa", "#ffffff"] },
+      "paper-100": { "role": "neutral", "displayName": "Ground", "canonical": "#f6f6f6", "cssName": "--paper-100 / --ground", "tonalRamp": ["#e6e6e6", "#f6f6f6", "#fafafa", "#ffffff"] },
+      "accent": { "role": "primary", "displayName": "Live Signal Green", "canonical": "#1faa55", "cssName": "--accent", "usage": "live status dot and its halo only", "tonalRamp": ["oklch(15% 0.04 150)", "oklch(25% 0.07 150)", "oklch(35% 0.10 150)", "oklch(45% 0.13 150)", "oklch(55% 0.15 150)", "oklch(64% 0.17 150)", "oklch(80% 0.12 150)", "oklch(95% 0.04 150)"] },
+      "focus": { "role": "status", "displayName": "Focus Yellow", "canonical": "#ffd600", "cssName": "--focus", "usage": "3px focus outline only", "tonalRamp": ["oklch(15% 0.04 95)", "oklch(25% 0.07 95)", "oklch(40% 0.10 95)", "oklch(55% 0.13 95)", "oklch(70% 0.15 95)", "oklch(80% 0.17 95)", "oklch(89% 0.18 95)", "oklch(97% 0.05 95)"] },
+      "warn": { "role": "status", "displayName": "Amber", "canonical": "#b26a00", "cssName": "--warn", "usage": "warning dot", "tonalRamp": ["oklch(15% 0.04 65)", "oklch(25% 0.07 65)", "oklch(35% 0.10 65)", "oklch(45% 0.12 65)", "oklch(58% 0.13 65)", "oklch(70% 0.12 65)", "oklch(82% 0.08 65)", "oklch(95% 0.03 65)"] },
+      "danger": { "role": "status", "displayName": "Signal Red", "canonical": "#b3261e", "cssName": "--danger", "usage": "error dot and error notice border", "tonalRamp": ["oklch(15% 0.05 28)", "oklch(25% 0.09 28)", "oklch(35% 0.13 28)", "oklch(45% 0.17 28)", "oklch(50% 0.18 28)", "oklch(65% 0.15 28)", "oklch(80% 0.08 28)", "oklch(95% 0.02 28)"] },
+      "text-on-dark-muted": { "role": "neutral", "displayName": "Muted On Dark", "canonical": "#c9c9c9", "cssName": "--text-on-dark-muted" },
+      "track": { "role": "neutral", "displayName": "Meter Track", "canonical": "#d7d7d7", "cssName": "--track" }
+    },
+    "typographyMeta": {
+      "wordmark": { "displayName": "Wordmark", "purpose": "App name in the app bar; uppercase.", "cssName": ".ek-appbar__name" },
+      "metric-xl": { "displayName": "Metric XL", "purpose": "Live count numerals.", "cssName": "--fs-62" },
+      "metric": { "displayName": "Metric", "purpose": "Pipeline stage latency; uppercase, tabular.", "cssName": "--fs-46" },
+      "headline": { "displayName": "Headline", "purpose": "Section titles, muted, uppercase, rule above.", "cssName": "--fs-41" },
+      "title": { "displayName": "Title", "purpose": "Panel titles, uppercase, rule above.", "cssName": "--fs-25" },
+      "stage-label": { "displayName": "Stage Label", "purpose": "Pipeline stage names, uppercase, rule above.", "cssName": "--fs-25" },
+      "count-name": { "displayName": "Count Name", "purpose": "Class names beside counts, uppercase.", "cssName": "--fs-29" },
+      "identity": { "displayName": "Identity", "purpose": "Running configuration in the app bar and the status pill (pill at 700, 0.1em).", "cssName": "--fs-19" },
+      "body": { "displayName": "Body", "purpose": "Default text, 70ch max for prose.", "cssName": "--fs-17" },
+      "body-sm": { "displayName": "Body Small", "purpose": "Tables, facts, notices, selects.", "cssName": "--fs-15" },
+      "caption": { "displayName": "Caption", "purpose": "Table notes, strip caption, chips.", "cssName": "--fs-13" },
+      "label": { "displayName": "Label", "purpose": "Column headers, fact terms, field labels; uppercase.", "cssName": "--fs-12 / --track-label" },
+      "button": { "displayName": "Button", "purpose": "Button labels; uppercase.", "cssName": "--fs-13 / --track-label" },
+      "tag": { "displayName": "Detection Tag", "purpose": "Class and confidence over the feed.", "cssName": "--fs-17" },
+      "mono": { "displayName": "Mono", "purpose": "Versions, artifact names, paths only.", "cssName": "--font-mono" }
+    },
+    "platformMapping": {
+      "rule": "1rem = 16sp (type) = 16dp (space, radius, size). Letter-spacing em x font size = sp. Hex values are canonical on web and Compose.",
+      "consoleScale": "Web only: html[data-scale=console] sets root font-size clamp(0.82rem, 100vw/84, 1.1875rem) between 1100px and 1600px wide."
+    },
+    "shadows": [
+      { "name": "card", "value": "0 0.625rem 1.875rem -1.125rem rgba(33,33,33,0.35), 0 1px 2px rgba(33,33,33,0.05)", "purpose": "The only resting shadow; every card container.", "cssName": "--shadow-card" },
+      { "name": "live-halo", "value": "0 0 0 0.3125rem rgba(31,170,85,0.28)", "purpose": "Peak of the live dot's breathing halo." },
+      { "name": "idle-ring", "value": "inset 0 0 0 2px currentColor", "purpose": "Hollow idle status dot." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All state transitions.", "cssName": "--ease-out" },
+      { "name": "dur", "value": "180ms", "purpose": "Meter scaleX and button color transitions.", "cssName": "--dur" },
+      { "name": "live-breath", "value": "2.4s ease-out infinite", "purpose": "Live dot halo inside the status pill; the only looping animation." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "All transitions and animations under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "app-bar-wrap", "value": "1180px" },
+      { "name": "console-off", "value": "1100px" },
+      { "name": "stack", "value": "900px" },
+      { "name": "table-reflow", "value": "37.5rem" },
+      { "name": "phone", "value": "480px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Square outlined uppercase button; fills on hover.",
+      "html": "<button class=\"ds-btn\">Start camera</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0 1.5rem; border: 2px solid currentColor; border-radius: 0; background: transparent; color: #4d4d4d; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.175em; text-transform: uppercase; cursor: pointer; transition: background 180ms cubic-bezier(0.16,1,0.3,1), color 180ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { background: #4d4d4d; color: #fff; border-color: #4d4d4d; } .ds-btn:active { background: #212121; border-color: #212121; color: #fff; } .ds-btn:focus-visible { outline: 3px solid #ffd600; outline-offset: 2px; }"
+    },
+    {
+      "name": "Button, dark tone",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "The same button on charcoal fields; inverts on hover.",
+      "html": "<div class=\"ds-dark-field\"><button class=\"ds-btn-dark\">Try again</button></div>",
+      "css": ".ds-dark-field { background: #2b2c2f; padding: 1.5rem; } .ds-btn-dark { min-height: 2.75rem; padding: 0 1.5rem; border: 2px solid currentColor; border-radius: 0; background: transparent; color: #fff; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.175em; text-transform: uppercase; cursor: pointer; transition: background 180ms, color 180ms; } .ds-btn-dark:hover { background: #fff; color: #212121; border-color: #fff; } .ds-btn-dark:focus-visible { outline: 3px solid #ffd600; outline-offset: 2px; }"
+    },
+    {
+      "name": "Class chips",
+      "kind": "chip",
+      "refersTo": "chip-on",
+      "description": "Square toggle chips; off state dashed and muted but still pressable.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">bottle</button><button class=\"ds-chip\" aria-pressed=\"false\">cup</button></div>",
+      "css": ".ds-chips { display: flex; gap: 0.5rem; } .ds-chip { min-height: 2.25rem; padding: 0 0.875rem; border: 2px solid #4d4d4d; border-radius: 0; background: #4d4d4d; color: #fff; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 0.8125rem; font-weight: 500; cursor: pointer; } .ds-chip[aria-pressed='false'] { border-style: dashed; border-color: #999; background: transparent; color: #6f6f6f; } .ds-chip:focus-visible { outline: 3px solid #ffd600; outline-offset: 2px; }"
+    },
+    {
+      "name": "Select field",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "Label stacked above a square outlined select.",
+      "html": "<label class=\"ds-field\">Model variant<select><option>yolo26n_640_fp32.tflite</option></select></label>",
+      "css": ".ds-field { display: grid; gap: 0.25rem; color: #6f6f6f; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.175em; text-transform: uppercase; } .ds-field select { min-height: 2.5rem; padding: 0 2.125rem 0 0.75rem; border: 2px solid #4d4d4d; border-radius: 0; background: #fff; color: #212121; font: inherit; font-size: 0.9375rem; font-weight: 500; letter-spacing: 0; text-transform: none; } .ds-field select:focus-visible { outline: 3px solid #ffd600; outline-offset: 2px; }"
+    },
+    {
+      "name": "App bar with status pill",
+      "kind": "nav",
+      "refersTo": "app-bar",
+      "description": "Charcoal bar naming the app, what is running, and live status.",
+      "html": "<header class=\"ds-appbar\"><h1 class=\"ds-appbar-name\">PocketVision</h1><ul class=\"ds-appbar-id\"><li>YOLO26n</li><li>LiteRT</li><li>FP32</li></ul><span class=\"ds-pill\" role=\"status\"><span class=\"ds-dot\"></span>Twin · Sample</span></header>",
+      "css": ".ds-appbar { display: flex; align-items: center; gap: 2rem; min-height: 4rem; padding: 0 2.25rem; background: #2b2c2f; color: #fff; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; } .ds-appbar-name { margin: 0; font-size: 2rem; font-weight: 700; line-height: 1; letter-spacing: 0.135em; text-transform: uppercase; } .ds-appbar-id { display: flex; gap: 2.5rem; margin: 0; padding: 0; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; } .ds-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 0.625rem; height: 2.5rem; padding: 0 1.125rem 0 1rem; border: 2px solid currentColor; border-radius: 999px; font-size: 1.1875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; } .ds-dot { width: 0.875rem; height: 0.875rem; border-radius: 50%; background: #1faa55; animation: ds-live 2.4s cubic-bezier(0.16,1,0.3,1) infinite; } @keyframes ds-live { 0%, 60%, 100% { box-shadow: 0 0 0 0 rgba(31,170,85,0); } 30% { box-shadow: 0 0 0 0.3125rem rgba(31,170,85,0.28); } } @media (prefers-reduced-motion: reduce) { .ds-dot { animation: none; } }"
+    },
+    {
+      "name": "Section title",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Muted tracked capitals with a short thick rule above.",
+      "html": "<h2 class=\"ds-title\">Latency records</h2>",
+      "css": ".ds-title { margin: 0; color: #6f6f6f; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 2.5625rem; font-weight: 700; line-height: 1.1; letter-spacing: 0.125em; text-transform: uppercase; } .ds-title::before { content: ''; display: block; width: 5.25rem; height: 0.4375rem; margin-bottom: 0.9375rem; background: currentColor; }"
+    },
+    {
+      "name": "Pipeline strip",
+      "kind": "custom",
+      "refersTo": "pipeline-stage",
+      "description": "Signature: one column per stage, latency and share bar; model call in charcoal; empty stages say not yet measured.",
+      "html": "<ol class=\"ds-pipe\"><li class=\"ds-stage\"><div class=\"ds-stage-label\">Capture</div><div class=\"ds-stage-value\">53.2 ms</div><div class=\"ds-bar\"><span style=\"transform:scaleX(.29)\"></span></div></li><li class=\"ds-stage\"><div class=\"ds-stage-label\">Letterbox</div><div class=\"ds-stage-value\" data-empty=\"true\">not yet measured</div><div class=\"ds-bar\"><span style=\"transform:scaleX(0)\"></span></div></li><li class=\"ds-stage\" data-emphasis=\"true\"><div class=\"ds-stage-label\">Inference</div><div class=\"ds-stage-value\">70.0 ms</div><div class=\"ds-bar\"><span style=\"transform:scaleX(.39)\"></span></div></li><li class=\"ds-stage\"><div class=\"ds-stage-label\">Decode</div><div class=\"ds-stage-value\">4.2 ms</div><div class=\"ds-bar\"><span style=\"transform:scaleX(.02)\"></span></div></li><li class=\"ds-stage\"><div class=\"ds-stage-label\">Overlay</div><div class=\"ds-stage-value\">42.4 ms</div><div class=\"ds-bar\"><span style=\"transform:scaleX(.24)\"></span></div></li></ol>",
+      "css": ".ds-pipe { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); margin: 0; padding: 0; list-style: none; overflow: hidden; background: #fff; border-radius: 1.375rem; box-shadow: 0 0.625rem 1.875rem -1.125rem rgba(33,33,33,0.35), 0 1px 2px rgba(33,33,33,0.05); font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #212121; } .ds-stage { position: relative; padding: 1.375rem 1.375rem 1.5rem; } .ds-stage + .ds-stage::before { content: ''; position: absolute; left: 0; top: 1rem; bottom: 1rem; width: 2px; background: #cfcfcf; } .ds-stage[data-emphasis='true'] { background: #2b2c2f; color: #fff; } .ds-stage[data-emphasis='true']::before, .ds-stage[data-emphasis='true'] + .ds-stage::before { display: none; } .ds-stage-label { color: #6f6f6f; font-size: 1.5625rem; font-weight: 700; line-height: 1.625rem; letter-spacing: 0.175em; text-transform: uppercase; } .ds-stage-label::before { content: ''; display: block; width: 3.625rem; height: 0.375rem; margin-bottom: 0.875rem; background: currentColor; } .ds-stage[data-emphasis='true'] .ds-stage-label { color: inherit; } .ds-stage-value { margin-top: 1.125rem; font-size: 2.875rem; font-weight: 700; line-height: 2.75rem; letter-spacing: 0.035em; text-transform: uppercase; white-space: nowrap; } .ds-stage-value[data-empty='true'] { color: #6f6f6f; font-size: 1.0625rem; font-weight: 500; letter-spacing: 0; text-transform: none; } .ds-bar { width: min(13rem, 100%); height: 0.5625rem; margin-top: 1.5rem; border-radius: 0.3125rem; background: #d7d7d7; overflow: hidden; } .ds-bar > span { display: block; height: 100%; background: #212121; transform-origin: left; transition: transform 180ms cubic-bezier(0.16,1,0.3,1); } .ds-stage[data-emphasis='true'] .ds-bar { background: rgba(255,255,255,0.34); } .ds-stage[data-emphasis='true'] .ds-bar > span { background: #fff; }"
+    },
+    {
+      "name": "Record card with table",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Twin records on a white card; numbers measured or absent; right-aligned numeric columns.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-note\">Model-only latency on this development machine. Not a device result.</p><table class=\"ds-table\"><thead><tr><th>Variant</th><th class=\"n\">Median</th><th class=\"n\">p95</th></tr></thead><tbody><tr><th>yolo26n_fp32</th><td class=\"n\"><span class=\"ds-nm\">not yet measured</span></td><td class=\"n\"><span class=\"ds-nm\">not yet measured</span></td></tr></tbody></table></div>",
+      "css": ".ds-card { padding: 1.75rem; background: #fff; border-radius: 1.375rem; box-shadow: 0 0.625rem 1.875rem -1.125rem rgba(33,33,33,0.35), 0 1px 2px rgba(33,33,33,0.05); font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; color: #212121; font-variant-numeric: tabular-nums; } .ds-note { margin: 0 0 0.75rem; color: #6f6f6f; font-size: 0.8125rem; } .ds-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; } .ds-table th, .ds-table td { padding: 0.75rem 1rem; border-bottom: 1px solid #e6e6e6; text-align: left; } .ds-table thead th { border-bottom: 2px solid #212121; color: #6f6f6f; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.175em; text-transform: uppercase; } .ds-table tbody th { font-weight: 600; } .ds-table .n { text-align: right; white-space: nowrap; } .ds-table tbody tr:hover { background: #fafafa; } .ds-nm { color: #6f6f6f; font-weight: 400; }"
+    },
+    {
+      "name": "Device record card",
+      "kind": "card",
+      "refersTo": "card-device",
+      "description": "Device records only, on Device Charcoal; never shares a table with twin data.",
+      "html": "<div class=\"ds-card-device\"><h3 class=\"ds-title-md\">Device record</h3><p class=\"ds-note-dark\">No run recorded on a device yet.</p></div>",
+      "css": ".ds-card-device { padding: 1.75rem; background: #313131; color: #fff; border-radius: 1.375rem; box-shadow: 0 0.625rem 1.875rem -1.125rem rgba(33,33,33,0.35), 0 1px 2px rgba(33,33,33,0.05); font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; } .ds-title-md { margin: 0 0 1.375rem; font-size: 1.5625rem; font-weight: 700; line-height: 1.1; letter-spacing: 0.125em; text-transform: uppercase; } .ds-title-md::before { content: ''; display: block; width: 3.625rem; height: 0.375rem; margin-bottom: 0.875rem; background: currentColor; } .ds-note-dark { margin: 0; color: #c9c9c9; font-size: 0.9375rem; }"
+    },
+    {
+      "name": "Notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Honest limits stated in the UI: square, 2px border, dot plus words.",
+      "html": "<div class=\"ds-notice\" role=\"note\"><span class=\"ds-notice-dot\"></span><div>Some INT8 operators fall back to CPU on this runtime.</div></div>",
+      "css": ".ds-notice { display: flex; gap: 0.75rem; align-items: flex-start; padding: 1rem 1.375rem; border: 2px solid #212121; background: #fff; color: #212121; font-family: 'Rubik Variable', Rubik, system-ui, sans-serif; font-size: 0.9375rem; } .ds-notice-dot { flex: none; width: 0.875rem; height: 0.875rem; margin-top: 0.3125rem; border-radius: 50%; background: #b26a00; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Instrument Panel",
+    "overview": "A live console that reads like a calibrated instrument: a charcoal bar that names what is running, a camera feed as the subject, and one strip that lays out a frame's journey stage by stage, with the model call filled in charcoal. Everything is achromatic Rubik on white and near-white paper, matched to davidgadyan.com; color appears only to say a source is live, or to mark where the keyboard is.\n\nDensity is high but slow to read: very few elements per viewport, set large, in bold tracked capitals, so the screen survives being watched in a screen recording. Numbers are the content, and a number exists only if a recorded run produced it; otherwise the interface says, in plain lowercase words, \"not yet measured\". Desktop-twin results and device results are kept in separate panels with different grounds so the two can never be read as one.\n\nMotion exists only to report state. The live dot breathes; pipeline share bars rescale. Nothing else moves.",
+    "keyCharacteristics": [
+      "Rubik for everything; uppercase with wide tracking for names, labels and metrics; sentence case for prose.",
+      "Achromatic ink and paper; green is a status signal, never decoration.",
+      "The pipeline strip (capture / letterbox / inference / decode / overlay) is the signature of every live screen.",
+      "Measured or absent: real values with tabular figures, or the literal \"not yet measured\".",
+      "Square controls, rounded containers, one soft card shadow."
+    ],
+    "rules": [
+      { "name": "The Status-Only Green Rule", "body": "Green appears only as a status dot (and its halo) beside a word that says the same thing. If removing the green loses information, the design is wrong.", "section": "colors" },
+      { "name": "The Yellow Means Keyboard Rule", "body": "#ffd600 is reserved for the focus outline. It never fills, highlights or decorates.", "section": "colors" },
+      { "name": "The Twin Is Paper, Device Is Charcoal Rule", "body": "Desktop-twin records sit on white cards; device records sit on Device Charcoal with inverted type. The two grounds never swap, and the two record sets never share a table.", "section": "colors" },
+      { "name": "The Tracked Caps Rule", "body": "Names, labels and readings are uppercase and widely tracked (0.1em to 0.2em); prose, captions, select values and the not-measured phrase are sentence case with no tracking. Never mix within one element.", "section": "typography" },
+      { "name": "The Measured or Absent Rule", "body": "Every number on screen comes from a recorded run, shown with tabular figures and no invented precision (below 100 ms one decimal, at or above 100 ms none). Without a record the slot shows the literal words \"not yet measured\" (NOT_MEASURED), in Muted Ink, sentence case, at body size and weight 500 inside the pipeline strip, never a zero, dash or placeholder figure. A table row with no run says so in words (\"No run recorded on this machine yet.\").", "section": "typography" },
+      { "name": "The Tabular Rule", "body": "font-variant-numeric: tabular-nums is set on the body, so changing latencies never jitter.", "section": "typography" },
+      { "name": "The Pipeline Strip Rule", "body": "Every app's live screen carries one pipeline strip, one column per stage of the frame's journey (capture / letterbox / inference / decode / overlay for vision; the app's own stages otherwise), each with its measured latency and its share of the frame as a bar. The model-call stage is filled in Charcoal Bar. It is a strip of facts, never a decorative diagram.", "section": "layout" },
+      { "name": "The Feed Is the Subject Rule", "body": "The feed (camera, waveform, map) gets the largest field on the first viewport. Panels sit beside it, controls below it, and only detection boxes and tags overlay it.", "section": "layout" },
+      { "name": "The Reflow Rule", "body": "Tables never truncate or hide columns: they scroll inside their own wrapper on wide screens and reflow to label/value blocks below 37.5rem.", "section": "layout" },
+      { "name": "The One Shadow Rule", "body": "Containers have one shadow, at rest, and it never changes on hover. Depth for state comes from fills (charcoal stage, pressed button), not from lifting.", "section": "elevation" },
+      { "name": "The Square Control, Round Container Rule", "body": "Anything you press is square; anything that holds content is rounded; only status is a pill.", "section": "shapes" },
+      { "name": "The Dot Plus Words Rule", "body": "Status is always a dot and a label; color is never the only carrier.", "section": "components" },
+      { "name": "The Motion Is State Rule", "body": "Only two things animate: the live dot's halo (2.4s ease-out loop) and meter fills (transform scaleX, 180ms ease-out). Button fills transition color only. Nothing enters, slides or fades for effect, and prefers-reduced-motion reduces all durations to near zero.", "section": "components" }
+    ],
+    "dos": [
+      "Do build every web UI from @edge/ui-kit and its tokens; the Compose theme takes the same hex values and roles at 1rem = 16sp/dp.",
+      "Do put one pipeline strip on every live screen, model-call stage in Charcoal Bar.",
+      "Do render every metric through the measured-or-absent path: a recorded value with tabular figures, or the literal \"not yet measured\".",
+      "Do keep desktop-twin records on white cards and device records on Device Charcoal, in separate tables, each with a note saying which it is.",
+      "Do say what is running in the app bar: model, runtime, precision, input size, plus a status pill with dot and words.",
+      "Do set data-scale=\"console\" on the html element of live consoles.",
+      "Do enable stacking on every data table so it reflows to label/value blocks below 37.5rem.",
+      "Do keep controls below the strip and outside the feed."
+    ],
+    "donts": [
+      "Don't use green for anything but a live status dot, and never without its label.",
+      "Don't use #ffd600 for anything but the focus outline.",
+      "Don't show an estimated, placeholder or zero figure where no run exists, and don't show FPS or \"real-time\" claims without a device record.",
+      "Don't put twin and device numbers in one table, or style them so they could be confused.",
+      "Don't round buttons, chips, selects or notices; don't make anything except status a pill.",
+      "Don't add hover lifts or extra shadows; the card shadow is the only one.",
+      "Don't animate anything that is not reporting state, and don't animate width or height (meters use transform).",
+      "Don't introduce a second typeface or system display font; Rubik is bundled for every app."
+    ]
+  }
+}

@@ -1,0 +1,561 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF/qwen2.5-1.5b-instruct-q4_k_m.gguf@91cad51170dc346986eccefdc2dd33a9da36ead9",
+ "threads": 4,
+ "index_chunks": 46,
+ "questions": 30,
+ "unanswerable": 6,
+ "retrieval_recall_at_4": 1.0,
+ "answer_accuracy": 0.9,
+ "citation_accuracy": 0.9,
+ "abstain_accuracy": 1.0,
+ "false_answers_on_unanswerable": 0,
+ "wrongly_abstained_on_answerable": 0,
+ "ttft_ms_median": 7164.5,
+ "gen_tps_median": 7.89,
+ "prompt_tps_median": 70.3,
+ "total_ms_median": 9482.7,
+ "rows": [
+  {
+   "id": "q01",
+   "question": "What oil goes in the CV-200 gearbox and how much?",
+   "answer": "ISO VG 220 synthetic, 1.8 litres. The gearbox oil should be changed every 5,000 operating hours or every two years, whichever comes first. [2]",
+   "cited": [
+    2
+   ],
+   "abstained": false,
+   "top_score": 0.73,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": false,
+   "ttft_ms": 13641.5,
+   "gen_tps": 7.6050507606901085
+  },
+  {
+   "id": "q02",
+   "question": "How often do I grease the conveyor pulley bearings?",
+   "answer": "Every 250 operating hours. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.832,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6693.1,
+   "gen_tps": 11.021639049567337
+  },
+  {
+   "id": "q03",
+   "question": "What does fault F12 on the conveyor mean?",
+   "answer": "Fault F12 on the conveyor means that the belt is slipping on the drive pulley, which can be detected by the fault code F12. To resolve this, check the tension of the belt (section 5). [2]",
+   "cited": [
+    2
+   ],
+   "abstained": false,
+   "top_score": 0.7,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": false,
+   "ttft_ms": 8580.5,
+   "gen_tps": 8.832880334035528
+  },
+  {
+   "id": "q04",
+   "question": "How do I fix the conveyor belt drifting to one side?",
+   "answer": "Stop the conveyor and adjust the tail pulley take-up screws. Turn the screw on the side the belt runs towards a quarter turn at a time, run the belt for two full revolutions, and check again. Do not adjust the head pulley. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.794,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 9825.9,
+   "gen_tps": 8.526157885357469
+  },
+  {
+   "id": "q05",
+   "question": "How much deflection should the conveyor belt have?",
+   "answer": "15 to 20 mm of deflection. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.81,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6894.4,
+   "gen_tps": 8.911361490222717
+  },
+  {
+   "id": "q06",
+   "question": "Which switch isolates the conveyor before maintenance?",
+   "answer": "The safety lock out the main isolator (switch Q1 on the control cabinet) is used to isolate the conveyor before maintenance. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.696,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 9703.9,
+   "gen_tps": 7.775426044014827
+  },
+  {
+   "id": "q07",
+   "question": "What is the maximum belt speed of the CV-200?",
+   "answer": "1.2 m/s [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.796,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 7827.9,
+   "gen_tps": 7.51337442633172
+  },
+  {
+   "id": "q08",
+   "question": "Conveyor shows F03, what should I do?",
+   "answer": "The conveyor shows F03, which indicates a motor overtemperature. The appropriate action is to let the motor cool for 30 minutes and check the fan cover for blockage. If the fan cover is not blocked, reset the cord switch and press the blue reset button. If the motor continues to overheat, check the tension (section 5). If the motor still overheats, check the cable between the drive and the controller, then power-cycle the drive. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.681,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 14076.0,
+   "gen_tps": 8.408134370646996
+  },
+  {
+   "id": "q09",
+   "question": "What is the part number of the tail pulley bearing?",
+   "answer": "CV2-BRG-6206. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.708,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6181.0,
+   "gen_tps": 8.064491241839264
+  },
+  {
+   "id": "q10",
+   "question": "What daily checks are needed on the conveyor?",
+   "answer": "Before the first shift, the daily checks on the CV-200 Belt Conveyor include checking that both pull cords trip the drive, looking for frayed belt edges, listening for bearing noise at the head and tail pulleys, and confirming the belt runs centred within 10 mm of the frame marks. The checks are recorded on the shift sheet. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.697,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 8190.8,
+   "gen_tps": 9.42247502502019
+  },
+  {
+   "id": "q11",
+   "question": "How long does a standard charge take on the CS-40?",
+   "answer": "8 hours. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.725,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 10602.9,
+   "gen_tps": 7.1371185426926065
+  },
+  {
+   "id": "q12",
+   "question": "What does E2 mean on the charging station?",
+   "answer": "E2 means that the battery temperature is above 50 \u00b0C, and the charging pauses until it is below 45 \u00b0C. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.676,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 9374.1,
+   "gen_tps": 1.344533149840223
+  },
+  {
+   "id": "q13",
+   "question": "When should I top up battery electrolyte?",
+   "answer": "According to the CS-40 Forklift Battery Charging Station User Guide, you should top up the battery electrolyte only after charging and to 10 mm above the plates. Check the level every 10 charge cycles. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.795,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6926.2,
+   "gen_tps": 9.276418288937155
+  },
+  {
+   "id": "q14",
+   "question": "What water should be used for forklift batteries?",
+   "answer": "Demineralized water should be used for forklift batteries. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.77,
+   "retrieval_hit": true,
+   "correct": false,
+   "cites_gold": true,
+   "ttft_ms": 5416.2,
+   "gen_tps": 9.729130351534224
+  },
+  {
+   "id": "q15",
+   "question": "How often should equalise mode run?",
+   "answer": "Once a week, for 4 hours after a full charge. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.629,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 29572.7,
+   "gen_tps": 4.768866030069017
+  },
+  {
+   "id": "q16",
+   "question": "What PPE is needed to check electrolyte?",
+   "answer": "Face shield and acid-resistant gloves are needed to check electrolyte. [2]",
+   "cited": [
+    2
+   ],
+   "abstained": false,
+   "top_score": 0.642,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 18618.6,
+   "gen_tps": 6.705454829076594
+  },
+  {
+   "id": "q17",
+   "question": "What does E4 on the charger mean?",
+   "answer": "E4 means that the charge time has exceeded 12 hours, and the battery should be checked for a failed cell. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.62,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6963.1,
+   "gen_tps": 7.988044344915468
+  },
+  {
+   "id": "q18",
+   "question": "What voltage battery does the CS-40 charge?",
+   "answer": "48 V only. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.749,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 5508.2,
+   "gen_tps": 9.278002837679704
+  },
+  {
+   "id": "q19",
+   "question": "How do I safely disconnect a battery that is charging?",
+   "answer": "Never disconnect during charging; press STOP first and wait for the green light. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.718,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6199.9,
+   "gen_tps": 7.7997806725536085
+  },
+  {
+   "id": "q20",
+   "question": "How often should the charger insulation be tested?",
+   "answer": "Once a year. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.733,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 7077.4,
+   "gen_tps": 9.29142724142731
+  },
+  {
+   "id": "q21",
+   "question": "When do I replace the AC-75 oil separator element?",
+   "answer": "Every 8,000 hours. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.764,
+   "retrieval_hit": true,
+   "correct": false,
+   "cites_gold": true,
+   "ttft_ms": 6801.8,
+   "gen_tps": 8.481482373749333
+  },
+  {
+   "id": "q22",
+   "question": "What causes alarm A1 on the compressor?",
+   "answer": "A dirty cooler is the most common cause of alarm A1. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.799,
+   "retrieval_hit": true,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 6733.9,
+   "gen_tps": 5.366481072774206
+  },
+  {
+   "id": "q23",
+   "question": "How much oil does the AC-75 hold?",
+   "answer": "38 litres of AC-Synth 46 compressor oil. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.716,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 7540.3,
+   "gen_tps": 8.034029397676322
+  },
+  {
+   "id": "q24",
+   "question": "What must the gauge read before removing compressor covers?",
+   "answer": "The gauge must read 0 bar before any cover is removed. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.697,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6990.9,
+   "gen_tps": 9.318248928775397
+  },
+  {
+   "id": "q25",
+   "question": "How often should the compressor cooler be cleaned?",
+   "answer": "Every 500 hours, more often in dusty areas. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.785,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 5916.1,
+   "gen_tps": 8.62922581429089
+  },
+  {
+   "id": "q26",
+   "question": "Where should compressor condensate go?",
+   "answer": "Condensate should go to the oil-water separator, not the drain. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.729,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6514.6,
+   "gen_tps": 6.265056113752664
+  },
+  {
+   "id": "q27",
+   "question": "What does alarm A4 mean?",
+   "answer": "Alarm A4 indicates a phase sequence issue, requiring an electrician to swap two supply phases. [2]",
+   "cited": [
+    2
+   ],
+   "abstained": false,
+   "top_score": 0.606,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 12967.4,
+   "gen_tps": 7.291670299842538
+  },
+  {
+   "id": "q28",
+   "question": "What is the free air delivery of the AC-75?",
+   "answer": "12.1 m\u00b3/min at 7.5 bar. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.7,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 5785.2,
+   "gen_tps": 8.882743826449744
+  },
+  {
+   "id": "q29",
+   "question": "Which filters are replaced every 2,000 hours on the compressor?",
+   "answer": "Every 2,000 hours, the oil filter and the air filter element are replaced on the compressor. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.71,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 6674.7,
+   "gen_tps": 7.546179870982627
+  },
+  {
+   "id": "q30",
+   "question": "How often does the receiver auto drain open?",
+   "answer": "Every 4 minutes for 3 seconds. [1]",
+   "cited": [
+    1
+   ],
+   "abstained": false,
+   "top_score": 0.739,
+   "retrieval_hit": true,
+   "correct": true,
+   "cites_gold": true,
+   "ttft_ms": 5630.1,
+   "gen_tps": 8.610937148000703
+  },
+  {
+   "id": "u01",
+   "question": "What is the warranty period of the CV-200 conveyor?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.724,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 9084.7,
+   "gen_tps": 7.132608614544388
+  },
+  {
+   "id": "u02",
+   "question": "Who manufactures the CS-40 charging station?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.751,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 8559.7,
+   "gen_tps": 6.285092890351827
+  },
+  {
+   "id": "u03",
+   "question": "What is the price of a replacement conveyor belt?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.696,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 7933.3,
+   "gen_tps": 6.584303352656049
+  },
+  {
+   "id": "u04",
+   "question": "How do I calibrate the AC-75 pressure sensor?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.686,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 7251.5,
+   "gen_tps": 6.005843697929686
+  },
+  {
+   "id": "u05",
+   "question": "What torque should the forklift wheel nuts have?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.637,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 6512.5,
+   "gen_tps": 7.685646463689441
+  },
+  {
+   "id": "u06",
+   "question": "What is the phone number for technical support?",
+   "answer": "I could not find that in the local documents.",
+   "cited": [],
+   "abstained": true,
+   "top_score": 0.551,
+   "retrieval_hit": null,
+   "correct": false,
+   "cites_gold": false,
+   "ttft_ms": 11397.9,
+   "gen_tps": 6.623837551284472
+  }
+ ],
+ "model_only": {
+  "prompt_tokens": 450,
+  "generated_tokens_median": 128,
+  "ttft_ms_median": 16586.4,
+  "gen_tps_median": 12.47,
+  "prompt_tps_median": 27.1,
+  "peak_rss_mb": 2633.8,
+  "load_ms": 4682.6
+ },
+ "notes": [
+  "The first run (same day, no citation grammar) cited the gold page in 3 of 30 answers (citation accuracy 0.10, answer accuracy 0.8667, generation 14.6 tokens/s). This run constrains each answer with a GBNF grammar (statements must end in a source number, or the exact not-found sentence). Grammar-constrained sampling lowers generation speed; median total time per answer did not change (9.57 s before, 9.48 s now).",
+  "Model-only benchmark re-measured with the llama.cpp prompt cache cleared before each run (the first two records reused the cached prompt and showed 61 ms to first token; they were removed). This development machine ran desktop applications during the runs: three identical 752-token prompts took 16.8 s, 30.7 s and 18.6 s. Treat the timings as this machine under normal desktop load, not as a clean benchmark.",
+  "RAG answers reuse the cached system-prompt prefix between questions, as the running app does; that lowers time to first token compared with the model-only figure."
+ ]
+}

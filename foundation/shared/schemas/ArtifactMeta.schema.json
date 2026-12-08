@@ -1,0 +1,171 @@
+{
+  "additionalProperties": false,
+  "description": "Sidecar written next to every exported model (``<artifact>.meta.json``).",
+  "properties": {
+    "model_name": {
+      "title": "Model Name",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "task": {
+      "enum": [
+        "detect",
+        "obb",
+        "segment",
+        "asr",
+        "vad",
+        "llm",
+        "embedding"
+      ],
+      "title": "Task",
+      "type": "string"
+    },
+    "format": {
+      "enum": [
+        "onnx",
+        "tflite",
+        "ncnn",
+        "engine",
+        "gguf",
+        "pt"
+      ],
+      "title": "Format",
+      "type": "string"
+    },
+    "precision": {
+      "enum": [
+        "fp32",
+        "fp16",
+        "int8",
+        "w8a16",
+        "mixed"
+      ],
+      "title": "Precision",
+      "type": "string"
+    },
+    "input_shape": {
+      "items": {
+        "type": "integer"
+      },
+      "title": "Input Shape",
+      "type": "array"
+    },
+    "layout": {
+      "default": "NCHW",
+      "enum": [
+        "NCHW",
+        "NHWC"
+      ],
+      "title": "Layout",
+      "type": "string"
+    },
+    "input_dtype": {
+      "default": "float32",
+      "enum": [
+        "float32",
+        "uint8",
+        "int8",
+        "float16"
+      ],
+      "title": "Input Dtype",
+      "type": "string"
+    },
+    "output_format": {
+      "anyOf": [
+        {
+          "enum": [
+            "e2e",
+            "raw"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Output Format"
+    },
+    "boxes_normalized": {
+      "default": false,
+      "title": "Boxes Normalized",
+      "type": "boolean"
+    },
+    "class_names": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Class Names",
+      "type": "array"
+    },
+    "source_checkpoint": {
+      "title": "Source Checkpoint",
+      "type": "string"
+    },
+    "source_sha256": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Sha256"
+    },
+    "sha256": {
+      "title": "Sha256",
+      "type": "string"
+    },
+    "size_bytes": {
+      "title": "Size Bytes",
+      "type": "integer"
+    },
+    "exporter": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Exporter",
+      "type": "object"
+    },
+    "calibration": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Calibration"
+    },
+    "license": {
+      "title": "License",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "model_name",
+    "model_version",
+    "task",
+    "format",
+    "precision",
+    "input_shape",
+    "source_checkpoint",
+    "sha256",
+    "size_bytes",
+    "license"
+  ],
+  "title": "ArtifactMeta",
+  "type": "object"
+}

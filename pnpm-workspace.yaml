@@ -1,0 +1,12 @@
+packages:
+  - foundation/ui-kit
+  - pocketvision/twin/web
+  - sentineledge/dashboard
+  - edgevoice/twin/web
+  - localpilot/ui
+  - roboinspect/dashboard
+  - aeroscan/groundstation/web
+  - portfolio
+
+allowBuilds:
+  esbuild: true

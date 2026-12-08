@@ -1,0 +1,35 @@
+{
+  "site": "Demo warehouse (Pexels footage, replayed as live cameras)",
+  "model": "artifacts/yolo26n_416_fp32.onnx",
+  "threads": 2,
+  "track_classes": ["person", "bicycle", "car", "motorcycle", "truck"],
+  "rules": { "confidence": 0.4, "cooldown_s": 20, "retention_days": 7, "ppe_classes": ["helmet", "vest"] },
+  "cameras": [
+    {
+      "id": "aisle-3",
+      "name": "Aisle 3, overhead",
+      "source": "sentineledge/data/clips/aisle.mp4",
+      "loop": true,
+      "max_fps": 5,
+      "zones": [
+        { "id": "forklift-lane", "name": "Forklift lane", "kind": "restricted", "classes": ["person"],
+          "polygon": [[0.56, 0.55], [0.80, 0.55], [0.80, 1.0], [0.56, 1.0]] }
+      ],
+      "tripwires": [
+        { "id": "aisle-exit", "name": "Aisle exit line", "a": [0.20, 0.82], "b": [0.82, 0.82], "classes": ["person"], "direction": "both" }
+      ]
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop floor",
+      "source": "sentineledge/data/clips/workshop.mp4",
+      "loop": true,
+      "max_fps": 4,
+      "zones": [
+        { "id": "assembly-benches", "name": "Assembly benches", "kind": "occupancy", "classes": ["person"],
+          "polygon": [[0.56, 0.70], [1.0, 0.70], [1.0, 1.0], [0.56, 1.0]], "dwell_s": 8, "max_occupancy": 2 }
+      ],
+      "tripwires": []
+    }
+  ]
+}

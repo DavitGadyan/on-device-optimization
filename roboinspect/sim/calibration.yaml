@@ -1,0 +1,15 @@
+# Camera extrinsic in the robot base frame (base_link = panda_link0 at the origin).
+# In the simulator the camera pose is known exactly, so this file records it as the "factory" calibration.
+# On a real cell it is replaced by a hand-eye calibration (OpenCV calibrateHandEye with a checkerboard on the flange),
+# and the perception node reads the same four numbers.
+camera_pose:
+  x: 0.50      # m, along the belt
+  y: 0.00      # m
+  z: 1.40      # m above the floor; belt top is at 0.40 m
+  yaw: 0.00    # rad; optical axis straight down, image top = +x
+intrinsics:    # from /camera_info (horizontal FOV 60 deg, 640 x 480)
+  fx: 554.26
+  fy: 554.26
+  cx: 320.0
+  cy: 240.0
+calibration_version: sim-2026-12-07

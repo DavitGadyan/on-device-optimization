@@ -1,0 +1,395 @@
+{
+  "$defs": {
+    "LatencyStats": {
+      "additionalProperties": false,
+      "properties": {
+        "median_ms": {
+          "title": "Median Ms",
+          "type": "number"
+        },
+        "p90_ms": {
+          "title": "P90 Ms",
+          "type": "number"
+        },
+        "p95_ms": {
+          "title": "P95 Ms",
+          "type": "number"
+        },
+        "mean_ms": {
+          "title": "Mean Ms",
+          "type": "number"
+        },
+        "min_ms": {
+          "title": "Min Ms",
+          "type": "number"
+        },
+        "max_ms": {
+          "title": "Max Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "median_ms",
+        "p90_ms",
+        "p95_ms",
+        "mean_ms",
+        "min_ms",
+        "max_ms"
+      ],
+      "title": "LatencyStats",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "One recorded run on named hardware (spec section 13).\n\nNothing in any UI or document may show a performance number that does not\ncome from one of these records. Fields that could not be measured are\n``None`` and must be displayed as \"not measured\", never estimated.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "project": {
+      "title": "Project",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "model_only",
+        "end_to_end",
+        "sustained"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "is_desktop_twin": {
+      "default": false,
+      "title": "Is Desktop Twin",
+      "type": "boolean"
+    },
+    "device": {
+      "title": "Device",
+      "type": "string"
+    },
+    "soc": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Soc"
+    },
+    "ram_gb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ram Gb"
+    },
+    "os": {
+      "title": "Os",
+      "type": "string"
+    },
+    "os_version": {
+      "title": "Os Version",
+      "type": "string"
+    },
+    "runtime": {
+      "title": "Runtime",
+      "type": "string"
+    },
+    "runtime_version": {
+      "title": "Runtime Version",
+      "type": "string"
+    },
+    "provider": {
+      "title": "Provider",
+      "type": "string"
+    },
+    "threads": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Threads"
+    },
+    "model_name": {
+      "title": "Model Name",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "artifact_sha256": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Artifact Sha256"
+    },
+    "artifact_size_bytes": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Artifact Size Bytes"
+    },
+    "precision": {
+      "enum": [
+        "fp32",
+        "fp16",
+        "int8",
+        "w8a16",
+        "mixed"
+      ],
+      "title": "Precision",
+      "type": "string"
+    },
+    "input_desc": {
+      "title": "Input Desc",
+      "type": "string"
+    },
+    "warmup_iterations": {
+      "title": "Warmup Iterations",
+      "type": "integer"
+    },
+    "measured_iterations": {
+      "title": "Measured Iterations",
+      "type": "integer"
+    },
+    "duration_s": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Duration S"
+    },
+    "latency": {
+      "$ref": "#/$defs/LatencyStats"
+    },
+    "preprocess": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/LatencyStats"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "postprocess": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/LatencyStats"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "throughput": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Throughput"
+    },
+    "throughput_unit": {
+      "anyOf": [
+        {
+          "enum": [
+            "fps",
+            "rtf",
+            "tokens_per_s"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Throughput Unit"
+    },
+    "peak_rss_mb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Rss Mb"
+    },
+    "peak_gpu_mem_mb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Peak Gpu Mem Mb"
+    },
+    "power_w": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Power W"
+    },
+    "temperature_start_c": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Temperature Start C"
+    },
+    "temperature_end_c": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Temperature End C"
+    },
+    "throttling_observed": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Throttling Observed"
+    },
+    "ambient_notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ambient Notes"
+    },
+    "accuracy": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Accuracy",
+      "type": "object"
+    },
+    "accuracy_dataset": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Accuracy Dataset"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    },
+    "recorded_at": {
+      "title": "Recorded At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "record_id",
+    "project",
+    "kind",
+    "device",
+    "os",
+    "os_version",
+    "runtime",
+    "runtime_version",
+    "provider",
+    "model_name",
+    "model_version",
+    "precision",
+    "input_desc",
+    "warmup_iterations",
+    "measured_iterations",
+    "latency"
+  ],
+  "title": "BenchmarkRecord",
+  "type": "object"
+}

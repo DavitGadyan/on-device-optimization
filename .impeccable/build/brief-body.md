@@ -1,6 +1,6 @@
 # PocketVision desktop twin: live console
 
-Scope: the twin's single page, `pocketvision-android/twin/web`. Visitor mode: Operate. This screen sets the live-screen pattern for the other five apps.
+Scope: the twin's single page, `pocketvision/twin/web`. Visitor mode: Operate. This screen sets the live-screen pattern for the other five apps.
 
 Audience and job: hiring engineers watching a recording first, customer engineers hands-on second. They need to see what is running, on what, at what precision and how fast, and trust it.
 

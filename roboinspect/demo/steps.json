@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:5105/",
+  "name": "roboinspect-cell",
+  "viewport": [1440, 900],
+  "seconds": 60,
+  "trimAfterStep": 1,
+  "steps": [
+    {"waitFor": ".ri-frame img", "timeout": 120000},
+    {"wait": 1500},
+    {"wait": 16000},
+    {"screenshot": "01-cell"},
+    {"wait": 10000},
+    {"scrollTo": ".ri-strip", "offset": 380, "pause": 4000},
+    {"scrollTo": "#acc-title", "offset": 40, "pause": 5000},
+    {"screenshot": "02-accuracy-gate"},
+    {"scrollTo": "#cal-title", "offset": 40, "pause": 5000},
+    {"screenshot": "03-frames-calibration"},
+    {"scrollTo": "#root", "offset": 0, "pause": 8000},
+    {"screenshot": "04-decision"}
+  ]
+}

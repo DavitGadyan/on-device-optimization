@@ -1,0 +1,15 @@
+[Unit]
+Description=SentinelEdge edge agent and local API
+After=network.target
+
+[Service]
+User=%u
+WorkingDirectory=%h/edge-portfolio
+Environment=REPO_ROOT=%h/edge-portfolio PYTHONPATH=%h/edge-portfolio/foundation/shared:%h/edge-portfolio/sentineledge/edge-agent:%h/edge-portfolio/sentineledge/api
+Environment=SITE_CONFIG=sentineledge/configs/demo.json
+ExecStart=/bin/bash -c '. .venv/bin/activate && (python -m sentinel_agent.main run --config ${SITE_CONFIG:-sentineledge/configs/demo.json} --data sentineledge/data & uvicorn sentinel_api.app:app --host 0.0.0.0 --port 8102)'
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

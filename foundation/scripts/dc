@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# docker compose wrapper for this repo.
+# Works around a root-owned ~/.docker/buildx (left by an old `sudo docker`)
+# by pointing buildx at a private config dir instead of touching yours.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+if [ -e "$HOME/.docker/buildx/current" ] && [ ! -r "$HOME/.docker/buildx/current" ]; then
+  export BUILDX_CONFIG="${BUILDX_CONFIG:-$HOME/.cache/edge-portfolio/buildx}"
+  mkdir -p "$BUILDX_CONFIG"
+fi
+exec docker compose "$@"

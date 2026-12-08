@@ -1,0 +1,246 @@
+{
+ "source": "macOS `say` (Apple system voices), generated for this test set",
+ "sample_rate": 16000,
+ "items": [
+  {
+   "file": "samantha_00.wav",
+   "voice": "Samantha",
+   "intent": "start_recording",
+   "text": "Start recording."
+  },
+  {
+   "file": "samantha_01.wav",
+   "voice": "Samantha",
+   "intent": "show_last_inspection",
+   "text": "Show the last inspection."
+  },
+  {
+   "file": "samantha_02.wav",
+   "voice": "Samantha",
+   "intent": "count_boxes",
+   "text": "Count the boxes."
+  },
+  {
+   "file": "samantha_03.wav",
+   "voice": "Samantha",
+   "intent": "translate_sentence",
+   "text": "Translate this sentence."
+  },
+  {
+   "file": "samantha_04.wav",
+   "voice": "Samantha",
+   "intent": "stop_process",
+   "text": "Stop the process."
+  },
+  {
+   "file": "samantha_05.wav",
+   "voice": "Samantha",
+   "intent": "confirm",
+   "text": "Yes, confirm."
+  },
+  {
+   "file": "samantha_06.wav",
+   "voice": "Samantha",
+   "intent": "stop_recording",
+   "text": "Stop recording."
+  },
+  {
+   "file": "samantha_07.wav",
+   "voice": "Samantha",
+   "intent": null,
+   "text": "The forklift is parked by the loading dock."
+  },
+  {
+   "file": "samantha_08.wav",
+   "voice": "Samantha",
+   "intent": null,
+   "text": "We should order more packing tape next week."
+  },
+  {
+   "file": "samantha_09.wav",
+   "voice": "Samantha",
+   "intent": null,
+   "text": "Is it going to rain this afternoon?"
+  },
+  {
+   "file": "daniel_00.wav",
+   "voice": "Daniel",
+   "intent": "start_recording",
+   "text": "Start recording."
+  },
+  {
+   "file": "daniel_01.wav",
+   "voice": "Daniel",
+   "intent": "show_last_inspection",
+   "text": "Show the last inspection."
+  },
+  {
+   "file": "daniel_02.wav",
+   "voice": "Daniel",
+   "intent": "count_boxes",
+   "text": "Count the boxes."
+  },
+  {
+   "file": "daniel_03.wav",
+   "voice": "Daniel",
+   "intent": "translate_sentence",
+   "text": "Translate this sentence."
+  },
+  {
+   "file": "daniel_04.wav",
+   "voice": "Daniel",
+   "intent": "stop_process",
+   "text": "Stop the process."
+  },
+  {
+   "file": "daniel_05.wav",
+   "voice": "Daniel",
+   "intent": "confirm",
+   "text": "Yes, confirm."
+  },
+  {
+   "file": "daniel_06.wav",
+   "voice": "Daniel",
+   "intent": "stop_recording",
+   "text": "Stop recording."
+  },
+  {
+   "file": "daniel_07.wav",
+   "voice": "Daniel",
+   "intent": null,
+   "text": "The forklift is parked by the loading dock."
+  },
+  {
+   "file": "daniel_08.wav",
+   "voice": "Daniel",
+   "intent": null,
+   "text": "We should order more packing tape next week."
+  },
+  {
+   "file": "daniel_09.wav",
+   "voice": "Daniel",
+   "intent": null,
+   "text": "Is it going to rain this afternoon?"
+  },
+  {
+   "file": "karen_00.wav",
+   "voice": "Karen",
+   "intent": "start_recording",
+   "text": "Start recording."
+  },
+  {
+   "file": "karen_01.wav",
+   "voice": "Karen",
+   "intent": "show_last_inspection",
+   "text": "Show the last inspection."
+  },
+  {
+   "file": "karen_02.wav",
+   "voice": "Karen",
+   "intent": "count_boxes",
+   "text": "Count the boxes."
+  },
+  {
+   "file": "karen_03.wav",
+   "voice": "Karen",
+   "intent": "translate_sentence",
+   "text": "Translate this sentence."
+  },
+  {
+   "file": "karen_04.wav",
+   "voice": "Karen",
+   "intent": "stop_process",
+   "text": "Stop the process."
+  },
+  {
+   "file": "karen_05.wav",
+   "voice": "Karen",
+   "intent": "confirm",
+   "text": "Yes, confirm."
+  },
+  {
+   "file": "karen_06.wav",
+   "voice": "Karen",
+   "intent": "stop_recording",
+   "text": "Stop recording."
+  },
+  {
+   "file": "karen_07.wav",
+   "voice": "Karen",
+   "intent": null,
+   "text": "The forklift is parked by the loading dock."
+  },
+  {
+   "file": "karen_08.wav",
+   "voice": "Karen",
+   "intent": null,
+   "text": "We should order more packing tape next week."
+  },
+  {
+   "file": "karen_09.wav",
+   "voice": "Karen",
+   "intent": null,
+   "text": "Is it going to rain this afternoon?"
+  },
+  {
+   "file": "rishi_00.wav",
+   "voice": "Rishi",
+   "intent": "start_recording",
+   "text": "Start recording."
+  },
+  {
+   "file": "rishi_01.wav",
+   "voice": "Rishi",
+   "intent": "show_last_inspection",
+   "text": "Show the last inspection."
+  },
+  {
+   "file": "rishi_02.wav",
+   "voice": "Rishi",
+   "intent": "count_boxes",
+   "text": "Count the boxes."
+  },
+  {
+   "file": "rishi_03.wav",
+   "voice": "Rishi",
+   "intent": "translate_sentence",
+   "text": "Translate this sentence."
+  },
+  {
+   "file": "rishi_04.wav",
+   "voice": "Rishi",
+   "intent": "stop_process",
+   "text": "Stop the process."
+  },
+  {
+   "file": "rishi_05.wav",
+   "voice": "Rishi",
+   "intent": "confirm",
+   "text": "Yes, confirm."
+  },
+  {
+   "file": "rishi_06.wav",
+   "voice": "Rishi",
+   "intent": "stop_recording",
+   "text": "Stop recording."
+  },
+  {
+   "file": "rishi_07.wav",
+   "voice": "Rishi",
+   "intent": null,
+   "text": "The forklift is parked by the loading dock."
+  },
+  {
+   "file": "rishi_08.wav",
+   "voice": "Rishi",
+   "intent": null,
+   "text": "We should order more packing tape next week."
+  },
+  {
+   "file": "rishi_09.wav",
+   "voice": "Rishi",
+   "intent": null,
+   "text": "Is it going to rain this afternoon?"
+  }
+ ]
+}

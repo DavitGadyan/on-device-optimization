@@ -1,0 +1,75 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      export_smoke:
+        description: Run the model export, parity and accuracy smoke test (slow)
+        type: boolean
+        default: false
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -e "foundation/shared[dev]"
+          pip install -r pocketvision/twin/server/requirements.txt
+      - name: Lint
+        run: ruff check foundation/shared foundation/model-training pocketvision/twin/server
+      - name: Shared contract, pre/postprocessing and harness tests
+        run: pytest foundation/shared/tests -q
+      - name: Twin API contract tests
+        run: PYTHONPATH=pocketvision/twin/server pytest pocketvision/twin/server/tests -q
+      - name: JSON Schemas are up to date
+        run: |
+          edge-schemas
+          git diff --exit-code foundation/shared/schemas
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+
+  # Slow: downloads a checkpoint and a COCO subset, exports every format, then
+  # checks output parity against PyTorch. Triggered by hand; device benchmarks
+  # are never run in CI because they must come from the named hardware.
+  export-smoke:
+    if: github.event_name == 'workflow_dispatch' && inputs.export_smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build toolchain image
+        run: docker compose --profile tools build toolchain
+      - name: Export, parity, accuracy
+        run: |
+          docker compose --profile tools run --rm toolchain sh -c "
+            python foundation/model-training/datasets/prepare_coco_subset.py &&
+            python foundation/model-training/export/export_models.py --imgsz 640 &&
+            python foundation/model-training/export/validate_exports.py &&
+            python foundation/model-training/export/evaluate.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: export-reports
+          path: |
+            artifacts/manifest.json
+            docs/benchmark-results/parity
+            docs/benchmark-results/accuracy

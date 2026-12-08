@@ -1,0 +1,74 @@
+{
+ "url": "http://127.0.0.1:5106/",
+ "name": "aeroscan-groundstation",
+ "viewport": [
+  1440,
+  900
+ ],
+ "seconds": 60,
+ "trimAfterStep": 2,
+ "steps": [
+  {
+   "eval": "fetch('/api/control', {method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({link: true, perception: true})})"
+  },
+  {
+   "waitFor": ".as-cam img",
+   "timeout": 120000
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "wait": 14000
+  },
+  {
+   "screenshot": "01-ground-station"
+  },
+  {
+   "click": "button:has-text('Link up')"
+  },
+  {
+   "wait": 9000
+  },
+  {
+   "click": "button:has-text('Link down')"
+  },
+  {
+   "wait": 6000
+  },
+  {
+   "scrollTo": ".as-strip",
+   "offset": 380,
+   "pause": 4000
+  },
+  {
+   "scrollTo": "#ev-title",
+   "offset": 40,
+   "pause": 5000
+  },
+  {
+   "screenshot": "02-synced-detections"
+  },
+  {
+   "scrollTo": "#mis-title",
+   "offset": 40,
+   "pause": 5000
+  },
+  {
+   "screenshot": "03-missions"
+  },
+  {
+   "scrollTo": "#hl-title",
+   "offset": 40,
+   "pause": 4000
+  },
+  {
+   "screenshot": "04-companion-safety"
+  },
+  {
+   "scrollTo": "#root",
+   "offset": 0,
+   "pause": 3000
+  }
+ ]
+}

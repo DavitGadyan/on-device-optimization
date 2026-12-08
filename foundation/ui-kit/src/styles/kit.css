@@ -1,0 +1,488 @@
+/* ---------- App bar: always says what is running ---------- */
+.ek-appbar {
+  display: flex;
+  align-items: center;
+  min-height: var(--bar-h);
+  padding: 0 2.25rem;
+  background: var(--bar);
+  color: var(--text-on-dark);
+}
+
+.ek-appbar__name {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.135em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ek-appbar__identity {
+  display: flex;
+  align-items: center;
+  min-width: 0; /* the identity row gives way; the status pill never does */
+  overflow: hidden;
+  gap: clamp(1.5rem, 3vw, 3.875rem);
+  margin-left: clamp(2rem, 5vw, 5.625rem);
+  font-size: var(--fs-19);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ek-appbar__end {
+  flex: none;
+  margin-left: auto;
+  padding-left: var(--space-6);
+}
+
+/* ---------- Status pill ---------- */
+.ek-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  height: 2.5rem;
+  padding: 0 1.125rem 0 1rem;
+  border: 2px solid currentColor;
+  border-radius: 62.4375rem;
+  font-size: var(--fs-19);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ek-dot {
+  flex: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 50%;
+  background: var(--ink-300);
+}
+.ek-dot[data-tone="live"] { background: var(--accent); }
+.ek-dot[data-tone="warn"] { background: var(--warn); }
+.ek-dot[data-tone="error"] { background: var(--danger); }
+.ek-dot[data-tone="idle"] { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+
+/* ---------- Section title: bold, tracked, short thick rule above ---------- */
+.ek-title {
+  color: var(--text-muted);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: var(--track-title);
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.ek-title::before {
+  content: "";
+  display: block;
+  width: 5.25rem;
+  height: 0.4375rem;
+  margin-bottom: 0.9375rem;
+  background: currentColor;
+}
+.ek-title[data-size="lg"] { font-size: var(--fs-41); }
+.ek-title[data-size="md"] { font-size: var(--fs-25); }
+.ek-title[data-size="md"]::before { width: 3.625rem; height: 0.375rem; margin-bottom: 0.875rem; }
+.ek-title[data-tone="dark"] { color: var(--text-on-dark); }
+
+/* ---------- Card ---------- */
+.ek-card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+/* ---------- Counts ---------- */
+.ek-counts {
+  display: grid;
+  gap: 1.3125rem;
+}
+.ek-counts__row {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  line-height: 3.25rem;
+  height: 3.25rem;
+  white-space: nowrap;
+}
+.ek-counts__n {
+  min-width: 1ch;
+  font-size: var(--fs-62);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.ek-counts__name {
+  overflow: hidden;
+  font-size: var(--fs-29);
+  font-weight: 700;
+  letter-spacing: var(--track-wide);
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+}
+.ek-counts__empty {
+  color: var(--text-muted);
+  font-size: var(--fs-17);
+}
+
+/* ---------- Pipeline strip: one column per stage of the frame's journey ---------- */
+.ek-pipeline {
+  display: grid;
+  grid-template-columns: repeat(var(--stages, 5), minmax(0, 1fr));
+  overflow: hidden;
+  container-type: inline-size; /* stage type scales with the strip's own width, not the window */
+}
+.ek-stage {
+  position: relative;
+  padding: 1.375rem 1.375rem 1.5rem;
+}
+.ek-stage + .ek-stage::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1rem;
+  bottom: 1rem;
+  width: 2px;
+  background: var(--line-strong);
+}
+.ek-stage[data-emphasis="true"] {
+  background: var(--ink-800);
+  color: var(--text-on-dark);
+}
+.ek-stage[data-emphasis="true"]::before,
+.ek-stage[data-emphasis="true"] + .ek-stage::before {
+  display: none;
+}
+.ek-stage__label {
+  color: var(--text-muted);
+  font-size: var(--fs-25);
+  font-weight: 700;
+  line-height: 1.625rem;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ek-stage__label::before {
+  content: "";
+  display: block;
+  width: 3.625rem;
+  height: 0.375rem;
+  margin-bottom: 0.875rem;
+  background: currentColor;
+}
+.ek-stage[data-emphasis="true"] .ek-stage__label { color: inherit; }
+.ek-stage__value {
+  margin-top: 1.125rem;
+  font-size: var(--fs-46);
+  font-weight: 700;
+  line-height: 2.75rem;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ek-stage__value[data-empty="true"] {
+  color: var(--text-muted);
+  font-size: var(--fs-17);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.ek-stage__bar {
+  width: min(13rem, 100%);
+  height: 0.5625rem;
+  margin-top: 1.5rem;
+  border-radius: 0.3125rem;
+  background: var(--track);
+  overflow: hidden;
+}
+.ek-stage__bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--ink-900);
+  transform-origin: left;
+  width: 100%;
+  transition: transform var(--dur) var(--ease-out);
+}
+.ek-stage[data-emphasis="true"] .ek-stage__bar { background: rgba(255, 255, 255, 0.34); }
+.ek-stage[data-emphasis="true"] .ek-stage__bar > span { background: var(--paper-0); }
+
+/* ---------- Feed stage: the camera is the subject ---------- */
+.ek-feed {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-media);
+  background: var(--ink-900);
+  isolation: isolate;
+}
+.ek-feed__media,
+.ek-feed__media > img,
+.ek-feed__media > video,
+.ek-feed__media > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ek-feed[data-fit="contain"] .ek-feed__media > * { object-fit: contain; }
+.ek-feed__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.ek-feed__box {
+  position: absolute;
+  border: 2px solid var(--paper-0);
+  outline: 1px solid rgba(33, 33, 33, 0.3);
+}
+.ek-feed__tag {
+  position: absolute;
+  padding: 0 0.625rem;
+  border-radius: var(--radius-tag);
+  background: var(--ink-900);
+  color: var(--paper-0);
+  font-size: var(--fs-17);
+  font-weight: 700;
+  line-height: 1.875rem;
+  white-space: nowrap;
+}
+.ek-feed__slot {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-6);
+}
+
+/* ---------- Button: square, 2px outline, tracked uppercase ---------- */
+.ek-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  padding: 0 1.5rem;
+  border: 2px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-500);
+  font-size: var(--fs-13);
+  font-weight: 500;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--dur) var(--ease-out), color var(--dur) var(--ease-out);
+}
+.ek-btn:hover { background: var(--ink-500); color: var(--paper-0); border-color: var(--ink-500); }
+.ek-btn:active { background: var(--ink-900); border-color: var(--ink-900); }
+.ek-btn[data-tone="dark"] { color: var(--paper-0); }
+.ek-btn[data-tone="dark"]:hover { background: var(--paper-0); color: var(--ink-900); border-color: var(--paper-0); }
+.ek-btn[data-pressed="true"] { background: var(--ink-900); color: var(--paper-0); border-color: var(--ink-900); }
+.ek-btn:disabled,
+.ek-btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  background: transparent;
+  color: var(--ink-500);
+  border-color: currentColor;
+}
+.ek-btn[data-busy="true"] { cursor: progress; }
+
+/* ---------- Benchmark table: measured or absent ---------- */
+.ek-table-wrap {
+  overflow-x: auto;
+}
+.ek-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-15);
+}
+.ek-table caption {
+  padding-bottom: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--fs-13);
+  text-align: left;
+}
+.ek-table th,
+.ek-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+/* Text cells wrap so a table fits its card; numbers and row names stay on one line. */
+.ek-table td:not([data-num="true"]) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.ek-table-note {
+  margin: 0 0 var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--fs-13);
+}
+/* Narrow screens: each row becomes a block of label / value pairs, so no column hides off-screen. */
+@media (max-width: 37.5rem) {
+  .ek-table[data-stack="true"] thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ek-table[data-stack="true"],
+  .ek-table[data-stack="true"] tbody,
+  .ek-table[data-stack="true"] tr { display: block; width: 100%; }
+  .ek-table[data-stack="true"] tr {
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .ek-table[data-stack="true"] th,
+  .ek-table[data-stack="true"] td {
+    display: grid;
+    grid-template-columns: minmax(6.5rem, 38%) minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: 0.25rem 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .ek-table[data-stack="true"] td[data-num="true"] { text-align: left; }
+  .ek-table[data-stack="true"] th[scope="row"] { display: block; padding-bottom: 0.375rem; }
+  .ek-table[data-stack="true"] td[data-label]::before {
+    content: attr(data-label);
+    color: var(--text-muted);
+    font-size: var(--fs-12);
+    font-weight: 700;
+    letter-spacing: var(--track-label);
+    text-transform: uppercase;
+  }
+  .ek-table[data-stack="true"] td:not([data-label]) { display: block; }
+}
+.ek-table thead th {
+  border-bottom: 2px solid var(--ink-900);
+  color: var(--text-muted);
+  font-size: var(--fs-12);
+  font-weight: 700;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+.ek-table td[data-num="true"],
+.ek-table th[data-num="true"] {
+  text-align: right;
+}
+.ek-table tbody th {
+  font-weight: 600;
+}
+.ek-table tbody tr:hover { background: var(--paper-50); }
+.ek-notmeasured {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+/* ---------- Definition rows (model info, run conditions) ---------- */
+.ek-facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.625rem 1.75rem;
+  font-size: var(--fs-15);
+}
+.ek-facts dt {
+  color: var(--text-muted);
+  font-size: var(--fs-12);
+  font-weight: 700;
+  letter-spacing: var(--track-label);
+  line-height: 1.9;
+  text-transform: uppercase;
+}
+.ek-facts dd {
+  overflow-wrap: anywhere;
+}
+.ek-mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+/* ---------- Notice: honest limits, stated in the UI ---------- */
+.ek-notice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-4) var(--space-5);
+  border: 2px solid var(--ink-900);
+  background: var(--surface);
+  font-size: var(--fs-15);
+}
+.ek-notice[data-tone="error"] { border-color: var(--danger); }
+.ek-notice .ek-dot { margin-top: 0.3125rem; }
+
+/* ---------- Motion: state only ---------- */
+/* A live source breathes; everything else holds still. */
+.ek-pill .ek-dot[data-tone="live"] {
+  animation: ek-live 2.4s var(--ease-out) infinite;
+}
+@keyframes ek-live {
+  0%, 60%, 100% { box-shadow: 0 0 0 0 rgba(31, 170, 85, 0); }
+  30% { box-shadow: 0 0 0 0.3125rem rgba(31, 170, 85, 0.28); }
+}
+
+/* ---------- Responsive: kit components restructure and type steps down (shared by every app) ---------- */
+@media (max-width: 1180px) {
+  .ek-appbar { flex-wrap: wrap; padding: 0.75rem var(--gutter); row-gap: 0.625rem; }
+  .ek-appbar__identity { order: 3; flex-basis: 100%; margin-left: 0; gap: 1.75rem; overflow-x: auto; font-size: var(--fs-15); }
+  .ek-appbar__name { font-size: 1.5rem; }
+  .ek-pill { height: 2.125rem; font-size: var(--fs-15); }
+  .ek-dot { width: 0.6875rem; height: 0.6875rem; }
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --fs-62: 3rem;
+    --fs-46: 2.125rem;
+    --fs-41: 2rem;
+    --fs-29: 1.375rem;
+    --fs-25: 1.125rem;
+  }
+  .ek-stage { padding: 1.125rem 1rem 1.25rem; }
+  .ek-stage__label::before { width: 2.75rem; height: 0.3125rem; margin-bottom: 0.75rem; }
+  .ek-title::before { width: 4rem; height: 0.375rem; }
+}
+
+@media (max-width: 900px) {
+  .ek-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.625rem 1.25rem; }
+  .ek-counts__row { gap: 0.875rem; }
+  .ek-pipeline { grid-template-columns: minmax(0, 1fr); }
+  .ek-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.375rem 1rem;
+    padding: 0.875rem 1.25rem 1rem;
+  }
+  .ek-stage + .ek-stage::before { top: 0; bottom: auto; left: 1.25rem; right: 1.25rem; width: auto; height: 2px; }
+  .ek-stage__label::before { display: none; }
+  .ek-stage__label { line-height: 1.2; }
+  .ek-stage__value { margin-top: 0; line-height: 1.1; text-align: right; }
+  .ek-stage__bar { grid-column: 1 / -1; width: 100%; height: 0.375rem; margin-top: 0.25rem; }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --fs-62: 2.5rem;
+    --fs-29: 1.125rem;
+    --fs-46: 1.75rem;
+    --fs-41: 1.625rem;
+    --gutter: 1rem;
+  }
+  .ek-counts { grid-template-columns: minmax(0, 1fr); }
+  .ek-appbar__identity { flex-wrap: wrap; gap: 0.25rem 1.125rem; overflow: visible; font-size: var(--fs-13); }
+  .ek-feed__tag { font-size: var(--fs-13); line-height: 1.5rem; padding: 0 0.4375rem; }
+}
+
+/* Horizontal strip in a narrower column (e.g. under a feed): shrink type with the strip width.
+   The caps equal the full-width sizes, so a full-width strip does not change. */
+@media (min-width: 901px) {
+  .ek-stage { padding-left: clamp(0.75rem, 1.6cqi, 1.375rem); padding-right: clamp(0.75rem, 1.6cqi, 1.375rem); }
+  .ek-stage__label { font-size: min(var(--fs-25), 1.9cqi); }
+  .ek-stage__value { font-size: min(var(--fs-46), 3.3cqi); }
+}

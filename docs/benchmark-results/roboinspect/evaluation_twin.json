@@ -1,0 +1,56 @@
+{
+ "is_desktop_twin": true,
+ "simulation": true,
+ "device": "MacBook Pro 13-inch 2020 (Intel Core i5-1038NG7), Docker, Gazebo software rendering",
+ "host_os": "Darwin 23.6.0",
+ "recorded_at": "2026-12-07T21:40:53Z",
+ "window_minutes": 10.0,
+ "receive_to_message_ms_median": 122.2,
+ "receive_to_message_ms_p95": 581.9,
+ "sim_age_ms_median": 68.0,
+ "position_error_mm_median": 4.6,
+ "position_error_mm_p95": 45.6,
+ "yaw_error_deg_median": 1.6,
+ "samples": 300,
+ "pick_rate": 0.81,
+ "no_action_rate": 0.003,
+ "frames": 554,
+ "dropped": 0,
+ "frames_at_start": 58,
+ "detector": {
+  "model": "parts_obb_416_fp32.onnx",
+  "dataset": "synthetic Gazebo conveyor images, auto-labelled from true poses",
+  "mAP50": 0.7857,
+  "mAP50-95": 0.6461,
+  "per_class_mAP50-95": {
+   "bracket": 0.6295,
+   "cap": 0.6187,
+   "block": 0.6902
+  },
+  "training": {
+   "base": "yolo11n-obb.pt",
+   "imgsz": 416,
+   "device": "CPU (Intel Core i5-1038NG7, Docker)",
+   "epochs_completed": 58,
+   "train_images": 221,
+   "train_parts": 492,
+   "val_images": 25,
+   "val_parts": 66,
+   "note": "Planned 1 h cap; training stopped after epoch 58 (50 min) when the Docker engine crashed. Metrics are the best checkpoint, validated again after the restart."
+  }
+ },
+ "notes": [
+  "Position error: pick point from the camera (pixel to belt plane) against the part's true pose from Gazebo.",
+  "Received to pose: wall-clock time from the image reaching the perception node to the published PoseStamped. Image age: simulation-clock time from the Gazebo image stamp to processing; Gazebo runs slower than real time here.",
+  "Statistics cover the last 300 processed frames (the bridge keeps a rolling window) at the end of the 10-minute run; the pick and no-action shares use the same window.",
+  "An earlier run the same day had leftover parts on the belt (a timed-out remove call); it was discarded and the spawner fixed."
+ ],
+ "pick_cycles": {
+  "picks": 10,
+  "succeeded": 10,
+  "cycle_s_min": 6.73,
+  "cycle_s_median": 8.04,
+  "cycle_s_max": 9.96,
+  "note": "Picks kept by the bridge (up to 30), read after the run; MoveIt 2 plan + execute on mock hardware."
+ }
+}

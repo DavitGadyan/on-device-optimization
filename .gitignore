@@ -1,0 +1,44 @@
+# model weights and exported artifacts are never committed (licensing + size);
+# the sidecar *.meta.json files and the export manifest are.
+artifacts/**
+!artifacts/.gitkeep
+!artifacts/manifest.json
+*.pt
+*.onnx
+*.tflite
+*.engine
+*.gguf
+*.bin
+*.param
+foundation/model-training/datasets/cache/
+runs/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Android
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+.idea/
+captures/
+.cxx/
+
+.DS_Store
+.env
+*.log
+*.sqlite
+*.db
+.playwright-mcp/
+.impeccable/review/
+.impeccable/config.local.json
+/assets/

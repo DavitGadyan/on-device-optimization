@@ -1,0 +1,16 @@
+# Export toolchain. Exact resolved versions are recorded per artifact in its
+# sidecar (exporter field) and in artifacts/manifest.json.
+ultralytics>=8.4
+onnx>=1.16
+onnxslim>=0.1.59
+onnxruntime>=1.20
+# LiteRT path: Ultralytics converts through litert-torch and quantises with
+# ai-edge-quantizer; the older TensorFlow / onnx2tf route is no longer needed.
+litert-torch>=0.10
+ai-edge-litert>=2.3
+# NCNN path
+ncnn
+pnnx
+# evaluation
+faster-coco-eval
+pyyaml

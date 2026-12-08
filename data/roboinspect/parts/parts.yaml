@@ -1,0 +1,7 @@
+path: /work/data/roboinspect/parts
+train: images/train
+val: images/val
+names:
+  0: bracket
+  1: cap
+  2: block

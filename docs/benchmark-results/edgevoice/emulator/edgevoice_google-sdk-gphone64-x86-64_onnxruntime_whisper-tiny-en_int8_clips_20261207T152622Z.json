@@ -1,0 +1,43 @@
+{
+    "schema_version": 1,
+    "record_id": "edgevoice_google-sdk-gphone64-x86-64_onnxruntime_whisper-tiny-en_int8_clips_20261207T152622Z",
+    "project": "edgevoice",
+    "kind": "end_to_end",
+    "is_desktop_twin": true,
+    "device": "Android Emulator (Google sdk_gphone64_x86_64, x86_64)",
+    "soc": "AOSP ranchu",
+    "ram_gb": 3.123421184,
+    "os": "Android",
+    "os_version": "14 (API 34)",
+    "runtime": "onnxruntime",
+    "runtime_version": "1.20.0",
+    "provider": "CPU",
+    "threads": 2,
+    "model_name": "whisper-tiny.en",
+    "model_version": "whisper-tiny.en",
+    "artifact_sha256": null,
+    "artifact_size_bytes": null,
+    "precision": "int8",
+    "input_desc": "16 kHz mono command clips (40), whole clip per call",
+    "warmup_iterations": 1,
+    "measured_iterations": 40,
+    "duration_s": null,
+    "latency": {
+        "median_ms": 2647.5157815000002,
+        "p90_ms": 3310.5978064,
+        "p95_ms": 3445.3833987499997,
+        "mean_ms": 2700.836043975001,
+        "min_ms": 1752.8987539999998,
+        "max_ms": 4526.593272
+    },
+    "throughput": 1.0223331056841016,
+    "throughput_unit": "rtf",
+    "accuracy": {
+        "intent_accuracy": 1.0
+    },
+    "accuracy_dataset": "EdgeVoice command clips (macOS say, 4 voices)",
+    "peak_rss_mb": 416.87109375,
+    "throttling_observed": null,
+    "notes": "Android emulator on a development machine; not a device result.",
+    "recorded_at": "2026-12-07T15:26:22.430866Z"
+}

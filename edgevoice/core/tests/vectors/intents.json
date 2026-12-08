@@ -1,0 +1,212 @@
+[
+ {
+  "text": "Start recording.",
+  "normalised": "start recording",
+  "intent": "start_recording",
+  "confidence": 1.0,
+  "runner_up": 0.828,
+  "scores": {
+   "start_recording": 1.0,
+   "stop_recording": 0.828,
+   "show_last_inspection": 0.467,
+   "count_boxes": 0.231,
+   "translate_sentence": 0.316,
+   "stop_process": 0.37
+  }
+ },
+ {
+  "text": "Show the last inspections",
+  "normalised": "show last inspections",
+  "intent": "show_last_inspection",
+  "confidence": 0.976,
+  "runner_up": 0.448,
+  "scores": {
+   "start_recording": 0.375,
+   "stop_recording": 0.424,
+   "show_last_inspection": 0.976,
+   "count_boxes": 0.343,
+   "translate_sentence": 0.448,
+   "stop_process": 0.364
+  }
+ },
+ {
+  "text": "count the box",
+  "normalised": "count box",
+  "intent": "count_boxes",
+  "confidence": 0.9,
+  "runner_up": 0.353,
+  "scores": {
+   "start_recording": 0.353,
+   "stop_recording": 0.273,
+   "show_last_inspection": 0.345,
+   "count_boxes": 0.9,
+   "translate_sentence": 0.277,
+   "stop_process": 0.286
+  }
+ },
+ {
+  "text": "Okay, please stop the process now",
+  "normalised": "stop process",
+  "intent": "stop_process",
+  "confidence": 1.0,
+  "runner_up": 0.538,
+  "scores": {
+   "start_recording": 0.298,
+   "stop_recording": 0.538,
+   "show_last_inspection": 0.222,
+   "count_boxes": 0.385,
+   "translate_sentence": 0.308,
+   "stop_process": 1.0
+  }
+ },
+ {
+  "text": "stop",
+  "normalised": "stop",
+  "intent": "stop_process",
+  "confidence": 0.5,
+  "runner_up": 0.444,
+  "scores": {
+   "start_recording": 0.316,
+   "stop_recording": 0.444,
+   "show_last_inspection": 0.316,
+   "count_boxes": 0.133,
+   "translate_sentence": 0.308,
+   "stop_process": 0.5
+  }
+ },
+ {
+  "text": "translate this",
+  "normalised": "translate this",
+  "intent": "translate_sentence",
+  "confidence": 1.0,
+  "runner_up": 0.345,
+  "scores": {
+   "start_recording": 0.259,
+   "stop_recording": 0.214,
+   "show_last_inspection": 0.345,
+   "count_boxes": 0.214,
+   "translate_sentence": 1.0,
+   "stop_process": 0.308
+  }
+ },
+ {
+  "text": "the weather is nice today",
+  "normalised": "weather is nice today",
+  "intent": "translate_sentence",
+  "confidence": 0.459,
+  "runner_up": 0.419,
+  "scores": {
+   "start_recording": 0.353,
+   "stop_recording": 0.373,
+   "show_last_inspection": 0.388,
+   "count_boxes": 0.201,
+   "translate_sentence": 0.459,
+   "stop_process": 0.419
+  }
+ },
+ {
+  "text": "Could you begin the recording?",
+  "normalised": "begin recording",
+  "intent": "start_recording",
+  "confidence": 1.0,
+  "runner_up": 0.857,
+  "scores": {
+   "start_recording": 1.0,
+   "stop_recording": 0.857,
+   "show_last_inspection": 0.4,
+   "count_boxes": 0.231,
+   "translate_sentence": 0.263,
+   "stop_process": 0.324
+  }
+ },
+ {
+  "text": "how many boxes are there",
+  "normalised": "how many boxes are there",
+  "intent": "count_boxes",
+  "confidence": 1.0,
+  "runner_up": 0.441,
+  "scores": {
+   "start_recording": 0.431,
+   "stop_recording": 0.353,
+   "show_last_inspection": 0.399,
+   "count_boxes": 1.0,
+   "translate_sentence": 0.426,
+   "stop_process": 0.441
+  }
+ },
+ {
+  "text": "show me the last inspection please",
+  "normalised": "show me last inspection",
+  "intent": "show_last_inspection",
+  "confidence": 1.0,
+  "runner_up": 0.522,
+  "scores": {
+   "start_recording": 0.388,
+   "stop_recording": 0.438,
+   "show_last_inspection": 1.0,
+   "count_boxes": 0.522,
+   "translate_sentence": 0.448,
+   "stop_process": 0.408
+  }
+ },
+ {
+  "text": "start recordings",
+  "normalised": "start recordings",
+  "intent": "start_recording",
+  "confidence": 0.968,
+  "runner_up": 0.8,
+  "scores": {
+   "start_recording": 0.968,
+   "stop_recording": 0.8,
+   "show_last_inspection": 0.452,
+   "count_boxes": 0.296,
+   "translate_sentence": 0.333,
+   "stop_process": 0.429
+  }
+ },
+ {
+  "text": "stop the process",
+  "normalised": "stop process",
+  "intent": "stop_process",
+  "confidence": 1.0,
+  "runner_up": 0.538,
+  "scores": {
+   "start_recording": 0.298,
+   "stop_recording": 0.538,
+   "show_last_inspection": 0.222,
+   "count_boxes": 0.385,
+   "translate_sentence": 0.308,
+   "stop_process": 1.0
+  }
+ },
+ {
+  "text": "yes",
+  "normalised": "yes",
+  "intent": "count_boxes",
+  "confidence": 0.353,
+  "runner_up": 0.267,
+  "scores": {
+   "start_recording": 0.222,
+   "stop_recording": 0.125,
+   "show_last_inspection": 0.174,
+   "count_boxes": 0.353,
+   "translate_sentence": 0.235,
+   "stop_process": 0.267
+  }
+ },
+ {
+  "text": "halt the process",
+  "normalised": "halt process",
+  "intent": "stop_process",
+  "confidence": 1.0,
+  "runner_up": 0.462,
+  "scores": {
+   "start_recording": 0.37,
+   "stop_recording": 0.308,
+   "show_last_inspection": 0.375,
+   "count_boxes": 0.462,
+   "translate_sentence": 0.448,
+   "stop_process": 1.0
+  }
+ }
+]

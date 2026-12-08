@@ -1,0 +1,179 @@
+{
+ "projects": {
+  "pocketvision": {
+   "map_fp32": {
+    "value": 0.4174,
+    "unit": "",
+    "label": "mAP50-95, LiteRT FP32",
+    "source": "docs/benchmark-results/accuracy/yolo26n_640_fp32.tflite.json"
+   },
+   "map_int8": {
+    "value": 0.411,
+    "unit": "",
+    "label": "mAP50-95, LiteRT INT8",
+    "source": "docs/benchmark-results/accuracy/yolo26n_640_int8.tflite.json"
+   },
+   "size_int8_mb": {
+    "value": 3.06,
+    "unit": "MB",
+    "label": "INT8 model size",
+    "source": "artifacts/yolo26n_640_int8.tflite.meta.json"
+   },
+   "device": {
+    "value": null,
+    "unit": "ms",
+    "label": "Phone inference (needs a physical phone)",
+    "source": null
+   }
+  },
+  "sentineledge": {
+   "e2e_ms": {
+    "value": 123.99808750342345,
+    "unit": "ms",
+    "label": "frame, ingest to rules, 2 streams (twin)",
+    "source": "docs/benchmark-results/sentineledge/twin/sentineledge_aisle-3_onnxruntime_yolo26n_fp32_416_end_to_end_20261207T132533Z.json"
+   },
+   "model_ms": {
+    "value": 71.79200600148761,
+    "unit": "ms",
+    "label": "YOLO26n 416 px model-only (twin)",
+    "source": "docs/benchmark-results/sentineledge/twin/sentineledge_macbook-pro-13-inch-2020-intel-c_onnxruntime_yolo26n_fp32_416_model_only_20261207T132228Z.json"
+   },
+   "map_416": {
+    "value": 0.3606,
+    "unit": "",
+    "label": "mAP50-95 at 416 px",
+    "source": "docs/benchmark-results/accuracy/yolo26n_416_fp32.onnx.json"
+   },
+   "jetson": {
+    "value": null,
+    "unit": "ms",
+    "label": "Jetson Orin Nano TensorRT",
+    "source": null
+   }
+  },
+  "edgevoice": {
+   "wer_int8": {
+    "value": 0.0554,
+    "unit": "",
+    "label": "WER, LibriSpeech test-clean (INT8)",
+    "source": "docs/benchmark-results/edgevoice/evaluation_twin.json"
+   },
+   "rtf_int8": {
+    "value": 0.1668,
+    "unit": "",
+    "label": "real-time factor (INT8, twin)",
+    "source": "docs/benchmark-results/edgevoice/evaluation_twin.json"
+   },
+   "intent": {
+    "value": 1.0,
+    "unit": "",
+    "label": "command accuracy",
+    "source": "docs/benchmark-results/edgevoice/evaluation_twin.json"
+   },
+   "npu": {
+    "value": 21.175,
+    "unit": "ms",
+    "label": "Whisper encoder, Galaxy S24 NPU (AI Hub)",
+    "source": "docs/benchmark-results/edgevoice/aihub/edgevoice_aihub-samsung-galaxy-s24-family_qnn_whisper-tiny-en-encoder_fp32_20261207T210902Z.json"
+   }
+  },
+  "localpilot": {
+   "recall4": {
+    "value": 1.0,
+    "unit": "",
+    "label": "right page in top 4",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   },
+   "answer": {
+    "value": 0.9,
+    "unit": "",
+    "label": "answers correct",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   },
+   "abstain": {
+    "value": 1.0,
+    "unit": "",
+    "label": "says not found when it should",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   },
+   "cite": {
+    "value": 0.9,
+    "unit": "",
+    "label": "answers citing the right page",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   },
+   "answer_s": {
+    "value": 9.5,
+    "unit": "s",
+    "label": "answer time, median (twin CPU)",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   },
+   "tps": {
+    "value": 12.47,
+    "unit": "tokens/s",
+    "label": "generation, CPU (twin)",
+    "source": "docs/benchmark-results/localpilot/evaluation_twin.json"
+   }
+  },
+  "roboinspect": {
+   "map": {
+    "value": 0.6461,
+    "unit": "",
+    "label": "parts OBB mAP50-95 (synthetic val)",
+    "source": "docs/benchmark-results/roboinspect/accuracy_parts_obb.json"
+   },
+   "pos_err": {
+    "value": 4.6,
+    "unit": "mm",
+    "label": "pick-point error, median",
+    "source": "docs/benchmark-results/roboinspect/evaluation_twin.json"
+   },
+   "c2m": {
+    "value": 122.2,
+    "unit": "ms",
+    "label": "image received to pose published",
+    "source": "docs/benchmark-results/roboinspect/evaluation_twin.json"
+   }
+  },
+  "aeroscan": {
+   "geotag": {
+    "value": 0.232,
+    "unit": "m",
+    "label": "geotag error, median (synced camera)",
+    "source": "docs/benchmark-results/aeroscan/evaluation_twin.json"
+   },
+   "recall": {
+    "value": 0.6512,
+    "unit": "",
+    "label": "objects found vs reference (twin)",
+    "source": "docs/benchmark-results/aeroscan/evaluation_twin.json"
+   },
+   "f2e": {
+    "value": 224.6,
+    "unit": "ms",
+    "label": "frame to stored event",
+    "source": "docs/benchmark-results/aeroscan/evaluation_twin.json"
+   }
+  }
+ },
+ "device_keys": {
+  "pocketvision": [
+   "device"
+  ],
+  "sentineledge": [
+   "jetson"
+  ],
+  "edgevoice": [
+   "npu"
+  ]
+ },
+ "media": {
+  "pocketvision": true,
+  "sentineledge": true,
+  "edgevoice": true,
+  "localpilot": true,
+  "roboinspect": true,
+  "aeroscan": false
+ }
+}

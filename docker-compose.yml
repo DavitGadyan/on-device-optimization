@@ -1,0 +1,175 @@
+# One service group per project. Everything Python runs in linux/amd64
+# containers; browsers on the host provide camera and microphone to the twins.
+services:
+  toolchain:
+    build:
+      context: .
+      dockerfile: foundation/model-training/Dockerfile
+    image: edge-portfolio/toolchain:latest
+    platform: linux/amd64
+    working_dir: /work
+    volumes:
+      - .:/work
+      - ultralytics-cache:/tmp/ultralytics
+    profiles: ["tools"]
+
+  # ---- PocketVision desktop twin (web UI runs on the host: pnpm --filter @edge/pocketvision-twin dev)
+  pocketvision-twin:
+    build:
+      context: .
+      dockerfile: pocketvision/twin/server/Dockerfile
+    image: edge-portfolio/pocketvision-twin:latest
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:8101:8101"
+    volumes:
+      - .:/work
+    environment:
+      TWIN_DEVICE_NAME: ${TWIN_DEVICE_NAME:-development machine (Docker linux/amd64)}
+      TWIN_NOTES: ${TWIN_NOTES:-Desktop twin inside Docker Desktop; not a target-device result.}
+      TWIN_THREADS: ${TWIN_THREADS:-4}
+    restart: unless-stopped
+
+  # ---- SentinelEdge (desktop twin). Agent has no network at all: detection and events must work offline.
+  sentineledge-agent:
+    profiles: ["sentineledge"]
+    build:
+      context: .
+      dockerfile: sentineledge/Dockerfile
+    image: edge-portfolio/sentineledge:latest
+    command: python -m sentinel_agent.main run --config sentineledge/configs/demo.json --data sentineledge/data
+    working_dir: /work
+    volumes:
+      - .:/work
+    network_mode: none
+    restart: unless-stopped
+    environment:
+      TWIN_DEVICE_NAME: ${TWIN_DEVICE_NAME:-desktop twin}
+
+  sentineledge-api:
+    profiles: ["sentineledge"]
+    image: edge-portfolio/sentineledge:latest
+    command: uvicorn sentinel_api.app:app --host 0.0.0.0 --port 8102
+    working_dir: /work
+    volumes:
+      - .:/work
+    ports:
+      - "127.0.0.1:8102:8102"
+    restart: unless-stopped
+
+  # ---- EdgeVoice desktop twin (web UI on the host: pnpm --filter @edge/edgevoice-twin dev)
+  edgevoice-twin:
+    profiles: ["edgevoice"]
+    build:
+      context: .
+      dockerfile: edgevoice/Dockerfile
+    image: edge-portfolio/edgevoice:latest
+    command: uvicorn app:app --host 0.0.0.0 --port 8103 --app-dir edgevoice/twin/server
+    working_dir: /work
+    volumes:
+      - .:/work
+      - hf-cache:/root/.cache/huggingface
+    ports:
+      - "127.0.0.1:8103:8103"
+    environment:
+      REPO_ROOT: /work
+      TWIN_DEVICE_NAME: ${TWIN_DEVICE_NAME:-desktop twin}
+      TWIN_THREADS: ${TWIN_THREADS:-2}
+      HF_HUB_OFFLINE: "1"
+    restart: unless-stopped
+
+  edgevoice-tools:
+    profiles: ["tools"]
+    image: edge-portfolio/edgevoice:latest
+    working_dir: /work
+    volumes:
+      - .:/work
+      - hf-cache:/root/.cache/huggingface
+    environment:
+      REPO_ROOT: /work
+      TWIN_DEVICE_NAME: ${TWIN_DEVICE_NAME:-desktop twin}
+
+  # ---- LocalPilot (UI on the host: pnpm --filter @edge/localpilot-ui dev). Models are local; HF_HUB_OFFLINE blocks downloads.
+  #      The evaluation runs with --network none to prove generation needs no network.
+  localpilot-api:
+    profiles: ["localpilot"]
+    build:
+      context: .
+      dockerfile: localpilot/Dockerfile
+    image: edge-portfolio/localpilot:latest
+    command: uvicorn localpilot.app:app --host 0.0.0.0 --port 8104
+    working_dir: /work
+    volumes:
+      - .:/work
+    ports:
+      - "127.0.0.1:8104:8104"
+    environment:
+      REPO_ROOT: /work
+      HF_HUB_OFFLINE: "1"
+      LP_THREADS: ${LP_THREADS:-4}
+      TWIN_DEVICE_NAME: ${TWIN_DEVICE_NAME:-desktop twin}
+    restart: unless-stopped
+
+  # ---- RoboInspect (simulation): Gazebo + MoveIt 2 + perception in one ROS 2 container; dashboard on the host.
+  roboinspect-cell:
+    profiles: ["roboinspect"]
+    build:
+      context: .
+      dockerfile: roboinspect/docker/Dockerfile
+    image: edge-portfolio/roboinspect:latest
+    command: ros2 launch roboinspect_perception cell.launch.py
+    working_dir: /work
+    volumes:
+      - .:/work
+    ports:
+      - "127.0.0.1:8105:8105"
+    shm_size: "1gb"
+
+  # ---- AeroScan (simulation): PX4 SITL headless, the companion computer, and the ground station.
+  aeroscan-px4:
+    profiles: ["aeroscan"]
+    image: jonasvautherin/px4-gazebo-headless:1.14.3
+    command: ["-v", "iris", "10.250.50.10", "10.250.50.10"]  # MAVLink to the companion (ground-control and API ports)
+    networks: [aeroscan]
+
+  aeroscan-companion:
+    profiles: ["aeroscan"]
+    build:
+      context: .
+      dockerfile: aeroscan/Dockerfile
+    image: edge-portfolio/aeroscan:latest
+    command: python -m aeroscan.main fly --px4 udp://:14540 --delay ${AEROSCAN_DELAY:-0.0}  # camera-to-telemetry lag for the sync sweep
+    working_dir: /work
+    volumes:
+      - .:/work
+    environment:
+      REPO_ROOT: /work
+      GROUND_URL: http://aeroscan-ground:8106
+    networks:
+      aeroscan:
+        ipv4_address: 10.250.50.10
+
+  aeroscan-ground:
+    profiles: ["aeroscan"]
+    image: edge-portfolio/aeroscan:latest
+    command: uvicorn app:app --host 0.0.0.0 --port 8106 --app-dir aeroscan/groundstation/server
+    working_dir: /work
+    volumes:
+      - .:/work
+    environment:
+      REPO_ROOT: /work
+    ports:
+      - "127.0.0.1:8106:8106"
+    networks: [aeroscan, aeroscan-ui]  # second network only so the browser on this machine can reach the UI
+
+volumes:
+  ultralytics-cache:
+  hf-cache:
+
+networks:
+  aeroscan:
+    internal: true  # no route to the internet: PX4, the companion and the ground station talk only to each other
+    ipam:
+      config:
+        - subnet: 10.250.50.0/24
+  aeroscan-ui: {}

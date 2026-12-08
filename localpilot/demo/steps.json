@@ -1,0 +1,95 @@
+{
+ "url": "http://127.0.0.1:5104/",
+ "name": "localpilot-assistant",
+ "viewport": [
+  1440,
+  900
+ ],
+ "seconds": 60,
+ "trimAfterStep": 2,
+ "steps": [
+  {
+   "waitFor": ".lp-suggest button:not([disabled])",
+   "timeout": 180000
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "wait": 400
+  },
+  {
+   "click": "text=What does fault F12 on the conveyor mean?"
+  },
+  {
+   "waitFor": ".lp-turns li:nth-child(1) .lp-meta",
+   "timeout": 90000
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "screenshot": "01-cited-answer"
+  },
+  {
+   "click": "#q"
+  },
+  {
+   "type": [
+    "#q",
+    "What is the warranty on the CV-200?"
+   ]
+  },
+  {
+   "press": "Enter"
+  },
+  {
+   "waitFor": ".lp-turns li:nth-child(2) .lp-meta",
+   "timeout": 60000
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "screenshot": "02-not-in-documents"
+  },
+  {
+   "scrollTo": "#wo-title",
+   "offset": 40,
+   "pause": 300
+  },
+  {
+   "type": [
+    "#note",
+    "CV-200 line 2 belt slipping again at full load, F12 twice this shift. Need tension check, maybe new belt."
+   ]
+  },
+  {
+   "click": "text=Draft work order"
+  },
+  {
+   "waitFor": "text=Confirm and save",
+   "timeout": 90000
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "screenshot": "03-work-order"
+  },
+  {
+   "click": "text=Confirm and save"
+  },
+  {
+   "wait": 1200
+  },
+  {
+   "scrollTo": "#eval-title",
+   "offset": 40,
+   "pause": 6000
+  },
+  {
+   "screenshot": "04-evaluation"
+  }
+ ]
+}

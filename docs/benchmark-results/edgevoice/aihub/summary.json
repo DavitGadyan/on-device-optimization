@@ -1,0 +1,23 @@
+{
+ "device": "Samsung Galaxy S24 (Family)",
+ "parts": {
+  "encoder": {
+   "compile_job": "https://app.aihub.qualcomm.com/jobs/jpxq71o35/",
+   "profile_job": "https://app.aihub.qualcomm.com/jobs/j5m7wzxd5/",
+   "ops": {
+    "NPU": 113
+   },
+   "npu_share": 1.0,
+   "median_ms": 21.175
+  },
+  "decoder": {
+   "compile_job": "https://app.aihub.qualcomm.com/jobs/j57mjdy95/",
+   "profile_job": "https://app.aihub.qualcomm.com/jobs/jp47xwl1p/",
+   "ops": {
+    "NPU": 192
+   },
+   "npu_share": 1.0,
+   "median_ms": 1.894
+  }
+ }
+}

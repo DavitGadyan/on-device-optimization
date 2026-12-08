@@ -1,0 +1,22 @@
+{
+ "model": "parts_obb_416_fp32.onnx",
+ "dataset": "synthetic Gazebo conveyor images, auto-labelled from true poses",
+ "mAP50": 0.7857,
+ "mAP50-95": 0.6461,
+ "per_class_mAP50-95": {
+  "bracket": 0.6295,
+  "cap": 0.6187,
+  "block": 0.6902
+ },
+ "training": {
+  "base": "yolo11n-obb.pt",
+  "imgsz": 416,
+  "device": "CPU (Intel Core i5-1038NG7, Docker)",
+  "epochs_completed": 58,
+  "train_images": 221,
+  "train_parts": 492,
+  "val_images": 25,
+  "val_parts": 66,
+  "note": "Planned 1 h cap; training stopped after epoch 58 (50 min) when the Docker engine crashed. Metrics are the best checkpoint, validated again after the restart."
+ }
+}

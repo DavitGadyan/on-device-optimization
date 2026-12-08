@@ -1,0 +1,123 @@
+[
+  {
+    "src_w": 1920,
+    "src_h": 1080,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 0.3333333333333333,
+    "new_w": 640,
+    "new_h": 360,
+    "pad_left": 0,
+    "pad_top": 140
+  },
+  {
+    "src_w": 1080,
+    "src_h": 1920,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 0.3333333333333333,
+    "new_w": 360,
+    "new_h": 640,
+    "pad_left": 140,
+    "pad_top": 0
+  },
+  {
+    "src_w": 640,
+    "src_h": 480,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 1.0,
+    "new_w": 640,
+    "new_h": 480,
+    "pad_left": 0,
+    "pad_top": 80
+  },
+  {
+    "src_w": 640,
+    "src_h": 640,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 1.0,
+    "new_w": 640,
+    "new_h": 640,
+    "pad_left": 0,
+    "pad_top": 0
+  },
+  {
+    "src_w": 1280,
+    "src_h": 720,
+    "dst_w": 320,
+    "dst_h": 320,
+    "scale": 0.25,
+    "new_w": 320,
+    "new_h": 180,
+    "pad_left": 0,
+    "pad_top": 70
+  },
+  {
+    "src_w": 720,
+    "src_h": 1280,
+    "dst_w": 416,
+    "dst_h": 416,
+    "scale": 0.325,
+    "new_w": 234,
+    "new_h": 416,
+    "pad_left": 91,
+    "pad_top": 0
+  },
+  {
+    "src_w": 4032,
+    "src_h": 3024,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 0.15873015873015872,
+    "new_w": 640,
+    "new_h": 480,
+    "pad_left": 0,
+    "pad_top": 80
+  },
+  {
+    "src_w": 333,
+    "src_h": 500,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 1.28,
+    "new_w": 426,
+    "new_h": 640,
+    "pad_left": 107,
+    "pad_top": 0
+  },
+  {
+    "src_w": 500,
+    "src_h": 333,
+    "dst_w": 320,
+    "dst_h": 320,
+    "scale": 0.64,
+    "new_w": 320,
+    "new_h": 213,
+    "pad_left": 0,
+    "pad_top": 53
+  },
+  {
+    "src_w": 1,
+    "src_h": 1,
+    "dst_w": 640,
+    "dst_h": 640,
+    "scale": 640.0,
+    "new_w": 640,
+    "new_h": 640,
+    "pad_left": 0,
+    "pad_top": 0
+  },
+  {
+    "src_w": 3840,
+    "src_h": 2160,
+    "dst_w": 416,
+    "dst_h": 416,
+    "scale": 0.10833333333333334,
+    "new_w": 416,
+    "new_h": 234,
+    "pad_left": 0,
+    "pad_top": 91
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "url": "http://127.0.0.1:5103/",
+  "name": "edgevoice-twin",
+  "viewport": [1440, 900],
+  "seconds": 60,
+  "permissions": ["microphone"],
+  "chromeArgs": ["--use-file-for-fake-audio-capture=edgevoice/demo/demo_commands.wav"],
+  "trimAfterStep": 1,
+  "steps": [
+    {"waitFor": "text=Start microphone", "timeout": 30000},
+    {"wait": 1500},
+    {"click": "text=Start microphone"},
+    {"wait": 16000},
+    {"screenshot": "01-transcript"},
+    {"wait": 13000},
+    {"scrollTo": ".ev-strip", "offset": 300, "pause": 3500},
+    {"scrollTo": "#acc-title", "offset": 40, "pause": 5000},
+    {"screenshot": "02-accuracy"},
+    {"scrollTo": "#stream-title", "offset": 40, "pause": 4000},
+    {"screenshot": "03-streaming"},
+    {"scrollTo": "#diag-title", "offset": 40, "pause": 3500},
+    {"scrollTo": "#npu-title", "offset": 40, "pause": 3000},
+    {"screenshot": "04-diagnostics-npu"},
+    {"scrollTo": "#root", "offset": 0, "pause": 3000}
+  ]
+}

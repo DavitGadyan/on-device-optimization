@@ -1,0 +1,129 @@
+{
+ "url": "http://127.0.0.1:5102/",
+ "name": "sentineledge-dashboard",
+ "viewport": [
+  1440,
+  900
+ ],
+ "seconds": 60,
+ "steps": [
+  {
+   "waitFor": ".se-feedcol .se-feed img",
+   "timeout": 20000
+  },
+  {
+   "wait": 2500
+  },
+  {
+   "wait": 5500
+  },
+  {
+   "screenshot": "01-live-dashboard"
+  },
+  {
+   "click": ".se-tab >> nth=1"
+  },
+  {
+   "wait": 6500
+  },
+  {
+   "click": ".se-tab >> nth=0"
+  },
+  {
+   "wait": 4000
+  },
+  {
+   "scrollTo": ".se-strip",
+   "offset": 380,
+   "pause": 4500
+  },
+  {
+   "scrollTo": "#log-title",
+   "offset": 40,
+   "pause": 5000
+  },
+  {
+   "screenshot": "02-event-log"
+  },
+  {
+   "scrollTo": "#zones-title",
+   "offset": 40,
+   "pause": 1800
+  },
+  {
+   "click": "text=Draw zone"
+  },
+  {
+   "clickAt": [
+    ".se-feed--editor svg",
+    0.18,
+    0.3
+   ],
+   "pause": 700
+  },
+  {
+   "clickAt": [
+    ".se-feed--editor svg",
+    0.42,
+    0.28
+   ],
+   "pause": 700
+  },
+  {
+   "clickAt": [
+    ".se-feed--editor svg",
+    0.46,
+    0.62
+   ],
+   "pause": 700
+  },
+  {
+   "clickAt": [
+    ".se-feed--editor svg",
+    0.16,
+    0.66
+   ],
+   "pause": 700
+  },
+  {
+   "type": [
+    ".se-field--inline input",
+    "Picking area"
+   ]
+  },
+  {
+   "wait": 1000
+  },
+  {
+   "click": "text=Close zone"
+  },
+  {
+   "wait": 2000
+  },
+  {
+   "screenshot": "03-zone-editor"
+  },
+  {
+   "wait": 1500
+  },
+  {
+   "scrollTo": "#perf-title",
+   "offset": 40,
+   "pause": 4500
+  },
+  {
+   "scrollTo": "#xdev-title",
+   "offset": 40,
+   "pause": 5000
+  },
+  {
+   "screenshot": "04-cross-device"
+  },
+  {
+   "scrollTo": "#root",
+   "offset": 0,
+   "pause": 4000
+  }
+ ],
+ "trimAfterStep": 1
+}

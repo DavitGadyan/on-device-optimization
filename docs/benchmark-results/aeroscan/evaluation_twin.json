@@ -1,0 +1,104 @@
+{
+ "reference": "aeroscan/sim/site/reference_objects.json",
+ "missions": [
+  {
+   "mission": "M20261207-215209",
+   "camera_delay_s": 0.0,
+   "alt_m": 20.0,
+   "speed_m_s": 4.0,
+   "objects": 87,
+   "reference_objects": 129,
+   "matched": 84,
+   "recall": 0.6512,
+   "unmatched_objects": 1,
+   "geotag_error_m_median": 0.232,
+   "geotag_error_m_p95": 1.503,
+   "frame_to_event_ms": {
+    "median": 224.6,
+    "p95": 390.7,
+    "n": 87
+   },
+   "detect_ms": {
+    "median": 152.3,
+    "p95": 294.3,
+    "n": 920
+   },
+   "render_ms": {
+    "median": 12.0,
+    "p95": 30.9,
+    "n": 920
+   },
+   "frames": 920,
+   "dropped": 414,
+   "dropped_rate": 0.45,
+   "sustained_fps": 5.0,
+   "crop_mb_per_flight_hour": 9.5
+  },
+  {
+   "mission": "M20261207-220844",
+   "camera_delay_s": 0.2,
+   "alt_m": 20.0,
+   "speed_m_s": 4.0,
+   "objects": 100,
+   "reference_objects": 129,
+   "matched": 87,
+   "recall": 0.6744,
+   "unmatched_objects": 3,
+   "geotag_error_m_median": 0.723,
+   "geotag_error_m_p95": 2.472,
+   "frame_to_event_ms": {
+    "median": 222.3,
+    "p95": 398.7,
+    "n": 100
+   },
+   "detect_ms": {
+    "median": 170.4,
+    "p95": 357.0,
+    "n": 888
+   },
+   "render_ms": {
+    "median": 15.4,
+    "p95": 41.7,
+    "n": 888
+   },
+   "frames": 888,
+   "dropped": 511,
+   "dropped_rate": 0.5755,
+   "sustained_fps": 5.0,
+   "crop_mb_per_flight_hour": 13.9
+  },
+  {
+   "mission": "M20261207-221440",
+   "camera_delay_s": 0.5,
+   "alt_m": 20.0,
+   "speed_m_s": 4.0,
+   "objects": 140,
+   "reference_objects": 129,
+   "matched": 93,
+   "recall": 0.7209,
+   "unmatched_objects": 5,
+   "geotag_error_m_median": 1.572,
+   "geotag_error_m_p95": 4.157,
+   "frame_to_event_ms": {
+    "median": 231.9,
+    "p95": 348.7,
+    "n": 140
+   },
+   "detect_ms": {
+    "median": 163.7,
+    "p95": 313.6,
+    "n": 923
+   },
+   "render_ms": {
+    "median": 14.4,
+    "p95": 34.5,
+    "n": 923
+   },
+   "frames": 923,
+   "dropped": 514,
+   "dropped_rate": 0.5569,
+   "sustained_fps": 5.0,
+   "crop_mb_per_flight_hour": 16.6
+  }
+ ]
+}

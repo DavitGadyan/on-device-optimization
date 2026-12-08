@@ -1,0 +1,150 @@
+{
+  "$defs": {
+    "Detection": {
+      "additionalProperties": false,
+      "description": "One detected object, in original-image pixel coordinates.",
+      "properties": {
+        "x1": {
+          "title": "X1",
+          "type": "number"
+        },
+        "y1": {
+          "title": "Y1",
+          "type": "number"
+        },
+        "x2": {
+          "title": "X2",
+          "type": "number"
+        },
+        "y2": {
+          "title": "Y2",
+          "type": "number"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "class_id": {
+          "minimum": 0,
+          "title": "Class Id",
+          "type": "integer"
+        },
+        "class_name": {
+          "title": "Class Name",
+          "type": "string"
+        },
+        "track_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Track Id"
+        }
+      },
+      "required": [
+        "x1",
+        "y1",
+        "x2",
+        "y2",
+        "confidence",
+        "class_id",
+        "class_name"
+      ],
+      "title": "Detection",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "model_name": {
+      "title": "Model Name",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "runtime": {
+      "title": "Runtime",
+      "type": "string"
+    },
+    "device": {
+      "title": "Device",
+      "type": "string"
+    },
+    "precision": {
+      "enum": [
+        "fp32",
+        "fp16",
+        "int8",
+        "w8a16",
+        "mixed"
+      ],
+      "title": "Precision",
+      "type": "string"
+    },
+    "input_shape": {
+      "items": {
+        "type": "integer"
+      },
+      "title": "Input Shape",
+      "type": "array"
+    },
+    "inference_latency_ms": {
+      "title": "Inference Latency Ms",
+      "type": "number"
+    },
+    "preprocess_latency_ms": {
+      "title": "Preprocess Latency Ms",
+      "type": "number"
+    },
+    "postprocess_latency_ms": {
+      "title": "Postprocess Latency Ms",
+      "type": "number"
+    },
+    "detections": {
+      "items": {
+        "$ref": "#/$defs/Detection"
+      },
+      "title": "Detections",
+      "type": "array"
+    },
+    "output": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Output"
+    },
+    "timestamp": {
+      "title": "Timestamp",
+      "type": "string"
+    }
+  },
+  "required": [
+    "model_name",
+    "model_version",
+    "runtime",
+    "device",
+    "precision",
+    "input_shape",
+    "inference_latency_ms",
+    "preprocess_latency_ms",
+    "postprocess_latency_ms"
+  ],
+  "title": "InferenceResult",
+  "type": "object"
+}

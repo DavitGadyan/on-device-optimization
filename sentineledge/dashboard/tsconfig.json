@@ -1,0 +1,5 @@
+{
+  "extends": "../../foundation/ui-kit/tsconfig.json",
+  "compilerOptions": { "types": ["vite/client"] },
+  "include": ["src", "../../foundation/ui-kit/src"]
+}

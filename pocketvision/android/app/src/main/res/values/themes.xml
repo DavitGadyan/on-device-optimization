@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PocketVision" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F6F6</item>
+        <item name="android:statusBarColor">#2B2C2F</item>
+    </style>
+</resources>

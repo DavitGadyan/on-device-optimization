@@ -1,0 +1,40 @@
+{
+  "title": "Choose the live-screen structure",
+  "question": "This is the PocketVision desktop twin, the first screen built. Its structure becomes the pattern for the live screens of all six apps. The look is fixed to davidgadyan.com (Rubik, charcoal and white, green status dots); you are choosing composition only.",
+  "options": [
+    {
+      "id": "pipeline",
+      "label": "Pipeline strip",
+      "kicker": "THE ROLL",
+      "thesis": "The frame's journey is the layout: capture, letterbox, inference, decode, overlay, each stage a column with its own latency.",
+      "palette": ["#212121", "#313131", "#ffffff", "#f6f6f6", "#1faa55"],
+      "materials": ["Rubik", "charcoal bars", "white cards", "tracked uppercase labels"],
+      "viewport": "Charcoal identity bar on top naming model, runtime, precision and device. Camera feed with boxes at left, class counts beside it. A five-stage pipeline band across the bottom with per-stage milliseconds.",
+      "risk": "The pipeline band can outweigh the camera feed if drawn too tall.",
+      "comp": ".impeccable/mocks/decision/pipeline.png"
+    },
+    {
+      "id": "variants",
+      "label": "Variant bench",
+      "thesis": "The optimization trade-off is the layout: FP32, FP16 and INT8 stand side by side, and picking one swaps the model running on the feed.",
+      "palette": ["#212121", "#313131", "#ffffff", "#f6f6f6", "#1faa55"],
+      "materials": ["Rubik", "charcoal bars", "white cards", "tracked uppercase labels"],
+      "viewport": "Camera feed with boxes across the top two thirds, counts down its right edge. Below it, three variant columns each listing file size, mAP50-95, median and p95 latency, with unmeasured cells reading 'not yet measured'.",
+      "risk": "Three half-empty columns look thin until device records exist.",
+      "comp": ".impeccable/mocks/decision/variants.png"
+    },
+    {
+      "id": "split",
+      "label": "Twin and device",
+      "thesis": "Twin is not device, so they never share a panel: live twin on the left, the phone's recorded run on the right.",
+      "palette": ["#212121", "#313131", "#ffffff", "#f6f6f6", "#1faa55"],
+      "materials": ["Rubik", "charcoal bars", "white cards", "tracked uppercase labels"],
+      "viewport": "Two equal halves under one identity bar. Left, white: live feed with boxes, counts and live latency, labelled 'Desktop twin'. Right, charcoal: the named phone, its recorded benchmark table and run conditions.",
+      "risk": "Halving the width shrinks the camera feed.",
+      "comp": ".impeccable/mocks/decision/split.png"
+    }
+  ],
+  "reroll": true,
+  "steer": true,
+  "buildPath": { "value": "comp", "toggle": true }
+}

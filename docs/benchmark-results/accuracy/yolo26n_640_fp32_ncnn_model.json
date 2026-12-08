@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "artifact": "yolo26n_640_fp32_ncnn_model",
+  "artifact_sha256": "84695ca240ac53ba27a986aa4767c271a4708107260ecf72dcccaa05a366a26f",
+  "model_name": "yolo26n",
+  "model_version": "yolo26n-coco-9b09cc8b",
+  "format": "ncnn",
+  "precision": "fp32",
+  "imgsz": 640,
+  "dataset": "coco_eval500 (frozen COCO val2017 subset)",
+  "dataset_images": 500,
+  "metrics": {
+    "mAP50": 0.5816,
+    "mAP50-95": 0.4174,
+    "precision": 0.6536,
+    "recall": 0.5315
+  },
+  "evaluator": {
+    "ultralytics": "8.4.228",
+    "torch": "2.14.1+cpu"
+  },
+  "evaluated_on": "x86_64 (export container, CPU)",
+  "recorded_at": "2026-12-07T09:22:11.946+00:00"
+}

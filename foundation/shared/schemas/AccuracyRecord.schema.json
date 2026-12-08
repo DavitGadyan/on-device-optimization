@@ -1,0 +1,92 @@
+{
+  "additionalProperties": false,
+  "description": "Accuracy of one exported artifact on a frozen dataset split.\n\nKept apart from latency records because it is a property of the artifact,\nnot of the device. UIs join the two on ``artifact_sha256``.",
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "artifact": {
+      "title": "Artifact",
+      "type": "string"
+    },
+    "artifact_sha256": {
+      "title": "Artifact Sha256",
+      "type": "string"
+    },
+    "model_name": {
+      "title": "Model Name",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "format": {
+      "title": "Format",
+      "type": "string"
+    },
+    "precision": {
+      "enum": [
+        "fp32",
+        "fp16",
+        "int8",
+        "w8a16",
+        "mixed"
+      ],
+      "title": "Precision",
+      "type": "string"
+    },
+    "imgsz": {
+      "title": "Imgsz",
+      "type": "integer"
+    },
+    "dataset": {
+      "title": "Dataset",
+      "type": "string"
+    },
+    "dataset_images": {
+      "title": "Dataset Images",
+      "type": "integer"
+    },
+    "metrics": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Metrics",
+      "type": "object"
+    },
+    "evaluator": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Evaluator",
+      "type": "object"
+    },
+    "evaluated_on": {
+      "title": "Evaluated On",
+      "type": "string"
+    },
+    "recorded_at": {
+      "title": "Recorded At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "artifact",
+    "artifact_sha256",
+    "model_name",
+    "model_version",
+    "format",
+    "precision",
+    "imgsz",
+    "dataset",
+    "dataset_images",
+    "metrics",
+    "evaluated_on"
+  ],
+  "title": "AccuracyRecord",
+  "type": "object"
+}
